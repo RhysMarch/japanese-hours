@@ -7967,5 +7967,395 @@
     ],
     "deck": "Vocab",
     "hook": "\"TSUI-KA: SWEET, CAR added to my cart!\" (tsui-ka)"
+  },
+  {
+    "id": "anki-1795885799881",
+    "word": "晴れ",
+    "kana": "はれ",
+    "meaning": "sunny weather / clear skies",
+    "examples": [
+      {
+        "jp": "きょうは はれです。",
+        "kanji": "今日は晴れです。",
+        "en": "It's sunny today."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795885799882",
+    "word": "曇り",
+    "kana": "くもり",
+    "meaning": "cloudy weather — くも (雲) = a cloud",
+    "examples": [
+      {
+        "jp": "あしたは くもりです。",
+        "kanji": "明日は曇りです。",
+        "en": "It'll be cloudy tomorrow."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795885799883",
+    "word": "雪",
+    "kana": "ゆき",
+    "meaning": "snow — it snows: ゆきが ふる (降る)",
+    "examples": [
+      {
+        "jp": "ふゆは ゆきが おおいです。",
+        "kanji": "冬は雪が多いです。",
+        "en": "There's a lot of snow in winter."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795885799884",
+    "word": "天気予報",
+    "kana": "てんきよほう",
+    "meaning": "weather forecast",
+    "examples": [
+      {
+        "jp": "まいあさ てんきよほうを みます。",
+        "kanji": "毎朝天気予報を見ます。",
+        "en": "I check the weather forecast every morning."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "天気 (weather, which you know) + 予報 (forecast)"
+  },
+  {
+    "id": "anki-1795885799885",
+    "word": "気温",
+    "kana": "きおん",
+    "meaning": "(air) temperature — high / low: きおんが たかい / ひくい",
+    "examples": [
+      {
+        "jp": "きょうは きおんが ひくいです。",
+        "kanji": "今日は気温が低いです。",
+        "en": "The temperature is low today."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "気 (air) + 温 (warm, as in 温めますか): how warm the air is"
+  },
+  {
+    "id": "anki-1795885799886",
+    "word": "夏",
+    "kana": "なつ",
+    "meaning": "summer",
+    "examples": [
+      {
+        "jp": "なつに うみに いきます。",
+        "kanji": "夏に海に行きます。",
+        "en": "I go to the sea in summer."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"NOT SO\" cold in summer (natsu)"
+  },
+  {
+    "id": "anki-1795885799887",
+    "word": "冬",
+    "kana": "ふゆ",
+    "meaning": "winter",
+    "examples": [
+      {
+        "jp": "ふゆは さむいです。",
+        "kanji": "冬は寒いです。",
+        "en": "Winter is cold."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"FOO, YOU\" must be freezing — it's winter (fuyu)"
+  },
+  {
+    "id": "anki-1795885799888",
+    "word": "今朝",
+    "kana": "けさ",
+    "meaning": "this morning — special reading, not いまあさ · no に",
+    "examples": [
+      {
+        "jp": "けさ コーヒーを のみました。",
+        "kanji": "今朝コーヒーを飲みました。",
+        "en": "I drank coffee this morning."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "今 (now) + 朝 (morning), read けさ"
+  },
+  {
+    "id": "anki-1795885799889",
+    "word": "所",
+    "kana": "ところ",
+    "meaning": "place — often written in kana: ところ",
+    "examples": [
+      {
+        "jp": "しずかな ところが すきです。",
+        "kanji": "静かな所が好きです。",
+        "en": "I like quiet places."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"TOKO-RO\": a toco bird has its own place"
+  },
+  {
+    "id": "anki-1795885799890",
+    "word": "お風呂",
+    "kana": "おふろ",
+    "meaning": "bath — take a bath: おふろに はいる",
+    "examples": [
+      {
+        "jp": "よる おふろに はいります。",
+        "kanji": "夜お風呂に入ります。",
+        "en": "I take a bath at night."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"OH, FRO-zen!\" — get in the hot bath (o-furo)"
+  },
+  {
+    "id": "anki-1795885799891",
+    "word": "上手",
+    "kana": "じょうず",
+    "meaning": "skilful / good at — な-adjective · X が じょうず · about yourself it sounds boastful",
+    "examples": [
+      {
+        "jp": "にほんごが じょうずですね。",
+        "kanji": "日本語が上手ですね。",
+        "en": "Your Japanese is good!"
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "上 (up) + 手 (hand): your hands are up there, skilled",
+    "adj": "na"
+  },
+  {
+    "id": "anki-1795885799892",
+    "word": "下手",
+    "kana": "へた",
+    "meaning": "clumsy / poor at — な-adjective · X が へた · opposite: じょうず",
+    "examples": [
+      {
+        "jp": "わたしは うたが へたです。",
+        "kanji": "私は歌が下手です。",
+        "en": "I'm bad at singing."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "下 (down) + 手 (hand): your hands are down low, clumsy",
+    "adj": "na"
+  },
+  {
+    "id": "anki-1795885799893",
+    "word": "有名",
+    "kana": "ゆうめい",
+    "meaning": "famous — な-adjective · ゆうめいな ひと = a famous person",
+    "examples": [
+      {
+        "jp": "きょうとは ゆうめいな まちです。",
+        "kanji": "京都は有名な町です。",
+        "en": "Kyoto is a famous city."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "有 (have) + 名 (name): someone who has a name",
+    "adj": "na"
+  },
+  {
+    "id": "anki-1795885799894",
+    "word": "洗う",
+    "kana": "あらう",
+    "masu": "洗います",
+    "masuKana": "あらいます",
+    "group": "u-verb",
+    "meaning": "to wash",
+    "examples": [
+      {
+        "jp": "てを あらいます。",
+        "kanji": "手を洗います。",
+        "en": "I wash my hands."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"ARA! Wash it!\" (ara-u)"
+  },
+  {
+    "id": "anki-1795885799895",
+    "word": "要る",
+    "kana": "いる",
+    "masu": "要ります",
+    "masuKana": "いります",
+    "group": "u-verb",
+    "groupNote": "ends in -iru but is NOT a ru-verb · the thing needed takes が · not いる (to exist, います)",
+    "meaning": "to need",
+    "examples": [
+      {
+        "jp": "かさが いりますか。",
+        "kanji": "傘が要りますか。",
+        "en": "Do you need an umbrella?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795885799896",
+    "word": "切る",
+    "kana": "きる",
+    "masu": "切ります",
+    "masuKana": "きります",
+    "group": "u-verb",
+    "groupNote": "ends in -iru but is NOT a ru-verb · not 着る (to wear: きます)",
+    "meaning": "to cut",
+    "examples": [
+      {
+        "jp": "パンを きります。",
+        "kanji": "パンを切ります。",
+        "en": "I cut the bread."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"KEY-RU\": cut a new key (ki-ru)"
+  },
+  {
+    "id": "anki-1795885799897",
+    "word": "持っていく",
+    "kana": "もっていく",
+    "masu": "持っていきます",
+    "masuKana": "もっていきます",
+    "group": "u-verb",
+    "groupNote": "て-form of 持つ (hold) + いく (go) · bring here: もってくる",
+    "meaning": "to take (a thing)",
+    "examples": [
+      {
+        "jp": "かさを もっていきます。",
+        "kanji": "傘を持っていきます。",
+        "en": "I'll take an umbrella."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795885799898",
+    "word": "捨てる",
+    "kana": "すてる",
+    "masu": "捨てます",
+    "masuKana": "すてます",
+    "group": "ru-verb",
+    "meaning": "to throw away",
+    "examples": [
+      {
+        "jp": "ゴミを すてます。",
+        "kanji": "ゴミを捨てます。",
+        "en": "I throw away the rubbish."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"STEady, throw it away!\" (sute-ru)"
+  },
+  {
+    "id": "anki-1795885799899",
+    "word": "運転する",
+    "kana": "うんてんする",
+    "masu": "運転します",
+    "masuKana": "うんてんします",
+    "group": "irregular",
+    "groupNote": "the vehicle takes を",
+    "meaning": "to drive",
+    "examples": [
+      {
+        "jp": "くるまを うんてんします。",
+        "kanji": "車を運転します。",
+        "en": "I drive a car."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "運 (carry) + 転 (turn, as in 自転車): carrying people round the turns"
+  },
+  {
+    "id": "anki-1795885799900",
+    "word": "洗濯する",
+    "kana": "せんたくする",
+    "masu": "洗濯します",
+    "masuKana": "せんたくします",
+    "group": "irregular",
+    "meaning": "to do laundry",
+    "examples": [
+      {
+        "jp": "しゅうまつに せんたくします。",
+        "kanji": "週末に洗濯します。",
+        "en": "I do the laundry at the weekend."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "洗 (wash) is the same kanji as 洗う"
+  },
+  {
+    "id": "anki-1795885799901",
+    "word": "掃除する",
+    "kana": "そうじする",
+    "masu": "掃除します",
+    "masuKana": "そうじします",
+    "group": "irregular",
+    "groupNote": "noun: そうじ (cleaning)",
+    "meaning": "to clean",
+    "examples": [
+      {
+        "jp": "へやを そうじします。",
+        "kanji": "部屋を掃除します。",
+        "en": "I clean my room."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"SO, JEEz, clean your room!\" (sou-ji)"
+  },
+  {
+    "id": "anki-1795885799902",
+    "word": "料理する",
+    "kana": "りょうりする",
+    "masu": "料理します",
+    "masuKana": "りょうりします",
+    "group": "irregular",
+    "groupNote": "noun: りょうり = cooking / a dish",
+    "meaning": "to cook",
+    "examples": [
+      {
+        "jp": "うちで りょうりします。",
+        "kanji": "家で料理します。",
+        "en": "I cook at home."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "料 (ingredients) + 理 (method): working ingredients into a dish"
+  },
+  {
+    "id": "anki-1795885799903",
+    "word": "乾杯",
+    "kana": "かんぱい",
+    "meaning": "Cheers! (a toast)",
+    "examples": [
+      {
+        "jp": "みんなで かんぱい！",
+        "kanji": "皆で乾杯！",
+        "en": "Cheers, everyone!"
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "乾 (dry) + 杯 (cup): dry your cup — bottoms up!"
+  },
+  {
+    "id": "anki-1795885799904",
+    "word": "",
+    "kana": "みんなで",
+    "meaning": "all together (everyone) — みんな + で (how many people do it) · on your own: ひとりで",
+    "examples": [
+      {
+        "jp": "みんなで ばんごはんを たべます。",
+        "kanji": "皆で晩ご飯を食べます。",
+        "en": "We all eat dinner together."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
