@@ -31,7 +31,9 @@
     "k": "五",
     "reading": "ご / いつ",
     "meaning": "Five",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "二 (two lines) + a zig-zag",
+    "story": "Two lines (二) linked by a zig-zag: fingers spread on one hand, all five. Reading ご: \"Go!\" on five."
   },
   {
     "k": "六",
@@ -55,7 +57,9 @@
     "k": "九",
     "reading": "きゅう / く",
     "meaning": "Nine",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "ノ (arm) + 乙 (hook)",
+    "story": "An arm (ノ) swinging a hook (乙): it looks like 力 (power), but the hook curls out. Reading きゅう sounds like \"queue\": nine people in the queue."
   },
   {
     "k": "十",
@@ -194,28 +198,36 @@
     "reading": "えい",
     "meaning": "Manage / run (a business)",
     "added": "2026-10-03",
-    "id": "PZ{I5#Bik4"
+    "id": "PZ{I5#Bik4",
+    "parts": "⺍冖 (schoolhouse) + 呂 (spine)",
+    "story": "Running a business: under the schoolhouse roof (⺍冖) stands a spine (呂), two vertebrae stacked up. The manager is the backbone that keeps the place running."
   },
   {
     "k": "業",
     "reading": "ぎょう",
     "meaning": "Business / work",
     "added": "2026-10-03",
-    "id": "NdefJtdNWz"
+    "id": "NdefJtdNWz",
+    "parts": "busy top (业 + 丷) + 木 (tree)",
+    "story": "A tree (木) with a big pile of busy branches stacked on top: all that work piled up. Business. 授業, 作業."
   },
   {
     "k": "中",
     "reading": "なか / ちゅう",
     "meaning": "Middle / inside",
     "added": "2026-10-03",
-    "id": "y6KCrtlpM7"
+    "id": "y6KCrtlpM7",
+    "parts": "口 (box) + 丨 (line)",
+    "story": "A box (口) with a line stuck straight through the middle. Middle / inside."
   },
   {
     "k": "入",
     "reading": "い / はい",
     "meaning": "Enter — as in 入口 (いりぐち), 入ります (はいります)",
     "added": "2026-10-03",
-    "id": "lDD-Jd(?I9"
+    "id": "lDD-Jd(?I9",
+    "parts": "like 人 (person) with the right leg leading",
+    "story": "Stepping through a doorway, leading with the right leg. 人 is a person standing; 入 is a person going in."
   },
   {
     "k": "口",
@@ -271,32 +283,42 @@
     "reading": "とき / じ",
     "meaning": "Time / o'clock",
     "added": "2026-10-03",
-    "id": "zi>fWAimh)"
+    "id": "zi>fWAimh)",
+    "parts": "日 (sun) + 寺 (temple)",
+    "story": "Before clocks, the temple (寺) rang its bell by watching the sun (日). That's how the town knew what time it was."
   },
   {
     "k": "東",
     "reading": "ひがし / とう",
     "meaning": "East",
     "added": "2026-10-03",
-    "id": "j%Tu@I;1IJ"
+    "id": "j%Tu@I;1IJ",
+    "parts": "木 (tree) + 日 (sun)",
+    "story": "The sun (日) rising behind a tree (木). Where does the sun come up? The east."
   },
   {
     "k": "西",
     "reading": "にし / せい",
     "meaning": "West",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "一 (lid) + 口 (box) + 儿 (legs)",
+    "story": "At sunset the sun gets packed into a box (口) with a lid (一), and you can see its little legs (儿) sticking up inside. The sun goes to bed in the west."
   },
   {
     "k": "南",
     "reading": "みなみ / なん",
     "meaning": "South",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "十 (cross) + 冂 (hut) + 丷 + 干 (dry)",
+    "story": "Heading south: a signpost (十) points the way to a hut (冂) where everything is dried out (干) by the heat, and two drops of sweat (丷) are falling."
   },
   {
     "k": "北",
     "reading": "きた / ほく",
     "meaning": "North",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "two people back to back (匕 + its mirror)",
+    "story": "Two people sitting back to back, both turning away from the freezing north wind."
   },
   {
     "k": "今",
@@ -332,13 +354,17 @@
     "k": "行",
     "reading": "い / こう",
     "meaning": "Go — as in 行きます (いきます)",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "彳 (left half of a street) + 亍 (right half)",
+    "story": "A crossroads: the two halves of a street. Which way do you go?"
   },
   {
     "k": "来",
     "reading": "き / く",
     "meaning": "Come — as in 来ます (きます), 来る (くる)",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "一 + 米 (rice)",
+    "story": "Looks like rice (米) with a lid (一) on top. Someone's coming over, so put the rice on."
   },
   {
     "k": "水",
@@ -350,7 +376,9 @@
     "k": "名",
     "reading": "な / めい",
     "meaning": "Name",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "夕 (evening) + 口 (mouth)",
+    "story": "In the evening (夕) it's too dark to see faces, so you open your mouth (口) and call out your name."
   },
   {
     "k": "白",
@@ -362,7 +390,9 @@
     "k": "誰",
     "reading": "だれ",
     "meaning": "Who",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "言 (say) + 隹 (bird)",
+    "story": "A bird (隹) that talks (言), saying \"Who? Who?\" all night. It's an owl asking who's there."
   },
   {
     "k": "開",
@@ -403,19 +433,25 @@
     "k": "発",
     "reading": "はつ / はっ",
     "meaning": "Depart / emit (as in 開発, development)",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "癶 (feet) + 二 + 儿 (legs)",
+    "story": "Feet (癶) jumping up off two (二) legs (儿): blast off! Depart. 出発 (しゅっぱつ)."
   },
   {
     "k": "者",
     "reading": "しゃ / もの",
     "meaning": "Person (someone who…)",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "耂 (old man) + 日 (sun)",
+    "story": "An old man (耂) sitting in the sun (日) all day, the kind of someone who's always there. 者 = a person who… (学者, 医者)."
   },
   {
     "k": "月",
     "reading": "つき / げつ",
     "meaning": "Moon / month",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "a moon with two clouds across it",
+    "story": "A moon with two thin clouds across it. On the left or bottom of a kanji, 月 usually means flesh / a body part (胃, 胆, 体), not moon."
   },
   {
     "k": "火",
@@ -439,13 +475,17 @@
     "k": "曜",
     "reading": "よう",
     "meaning": "Day of the week",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "日 (sun) + 羽 (wings) + 隹 (bird)",
+    "story": "The days of the week fly by: the sun (日) grows wings (羽) and flies off like a bird (隹). 日曜日, 月曜日…"
   },
   {
     "k": "医",
     "reading": "い",
     "meaning": "Medicine / healing",
-    "added": "2026-10-03"
+    "added": "2026-10-03",
+    "parts": "匚 (box) + 矢 (arrow)",
+    "story": "The doctor pulls out the arrow (矢) and drops it in the box (匚). That's medicine."
   },
   {
     "k": "目",
@@ -457,7 +497,9 @@
     "k": "上",
     "reading": "うえ / じょう / あ",
     "meaning": "Up / above · 上がる (あがる) = to go up",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "a line pointing up from 一 (ground)",
+    "story": "A stick standing up from the ground (一), with a flag pointing up. Up. (下 is the opposite: hanging down.)"
   },
   {
     "k": "下",
@@ -481,19 +523,25 @@
     "k": "子",
     "reading": "こ / し",
     "meaning": "Child",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "了 + 一 (arms)",
+    "story": "A baby wrapped up: the head on top, arms out (一), and legs bundled into one (了)."
   },
   {
     "k": "先",
     "reading": "せん / さき",
     "meaning": "Ahead / previous",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "⺧ (cow) + 儿 (legs)",
+    "story": "A cow (⺧, like 牛) walking on human legs (儿) out in front of the herd. It goes ahead, first. 先生 = the one born ahead of you."
   },
   {
     "k": "生",
     "reading": "せい / い",
     "meaning": "Life / birth — as in 先生 (せんせい), 学生 (がくせい), 生きる (いきる, to live)",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "牛 (cow) + 一 (ground)",
+    "story": "A cow (牛) standing on the ground (一) giving birth: life. 先生, 学生, 生きる."
   },
   {
     "k": "朝",
@@ -505,25 +553,33 @@
     "k": "夜",
     "reading": "よる / や",
     "meaning": "Night",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "亠 (top hat) + 亻 (person) + 夕 (evening)",
+    "story": "A person (亻) puts on a top hat (亠) and goes out in the evening (夕). A night out."
   },
   {
     "k": "書",
     "reading": "か / しょ",
     "meaning": "Write — as in 書きます (かきます)",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "聿 (brush) + 日 (sun)",
+    "story": "A hand holding a brush (聿) over the day's (日) page: writing."
   },
   {
     "k": "読",
     "reading": "よ / どく",
     "meaning": "Read — as in 読みます (よみます)",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "言 (words) + 売 (sell)",
+    "story": "Words (言) for sale (売): a bookshop, where you stand and read before you buy."
   },
   {
     "k": "話",
     "reading": "はな / わ",
     "meaning": "Talk / story — as in 話します (はなします), 電話 (でんわ, phone)",
-    "added": "2026-10-09"
+    "added": "2026-10-09",
+    "parts": "言 (words) + 舌 (tongue)",
+    "story": "Words (言) + tongue (舌): talking. 話します, 電話."
   },
   {
     "k": "好",
@@ -559,7 +615,9 @@
     "k": "年",
     "reading": "とし / ねん",
     "meaning": "Year",
-    "added": "2026-10-10"
+    "added": "2026-10-10",
+    "parts": "ノ + 一 + 干-shape (looks like 午, noon)",
+    "story": "A farmer carrying a tall stack of harvested rice on his back. The harvest only comes once a year. (Don't mix it up with 午, noon, which has one bar fewer.)"
   },
   {
     "k": "国",
@@ -571,7 +629,9 @@
     "k": "前",
     "reading": "まえ / ぜん",
     "meaning": "Before / in front",
-    "added": "2026-10-10"
+    "added": "2026-10-10",
+    "parts": "丷 (horns) + 一 + 月 (meat) + 刂 (sword)",
+    "story": "The butcher holds up the meat (月) and cuts it with his knife (刂) right in front of you, before you eat."
   },
   {
     "k": "古",
@@ -596,7 +656,7 @@
     "reading": "おか / ぼう",
     "meaning": "Risk — as in 冒険 (ぼうけん, adventure)",
     "parts": "日 + 目",
-    "story": "Don't risk looking into the sun (日) with your eye (目).",
+    "story": "Don't risk looking into the sun (日) with your eye (目). ⚠️ Don't confuse with 胃 (stomach): 冒 = sun 日 on top of an EYE 目; 胃 = rice field 田 on top of flesh 月.",
     "added": "2026-10-10",
     "id": "anki-1791647887618"
   },
@@ -623,7 +683,7 @@
     "reading": "とな / しょう",
     "meaning": "Chant — as in 唱える (となえる)",
     "parts": "口 + 昌",
-    "story": "A bunch of mouths (口 + the two 日 of 昌) all going at once. Chanting.",
+    "story": "A bunch of mouths (口 + the two 日 of 昌) all going at once. Chanting. ⚠️ Mouth 口 + 昌 = 唱 chant. 昌 alone (2 suns) = prosperous, 晶 (3 suns) = sparkle.",
     "added": "2026-10-10",
     "id": "anki-1791647887621"
   },
@@ -632,7 +692,7 @@
     "reading": "しょう",
     "meaning": "Sparkle",
     "parts": "日 + 日 + 日",
-    "story": "Three suns: so much light it sparkles.",
+    "story": "Three suns: so much light it sparkles. ⚠️ Count the suns: 3 suns = 晶 sparkle, 2 suns = 昌 prosperous, mouth 口 + 昌 = 唱 chant.",
     "added": "2026-10-10",
     "id": "anki-1791647887622"
   },
@@ -659,7 +719,7 @@
     "reading": "しょう",
     "meaning": "Prosperous",
     "parts": "日 + 日",
-    "story": "Two suns: double the sunshine, double the harvest. Prosperous.",
+    "story": "Two suns: double the sunshine, double the harvest. Prosperous. ⚠️ Count the suns: 2 suns = 昌 prosperous, 3 suns = 晶 sparkle, mouth 口 + 昌 = 唱 chant.",
     "added": "2026-10-10",
     "id": "anki-1791647887625"
   },
@@ -695,7 +755,7 @@
     "reading": "い",
     "meaning": "Stomach",
     "parts": "田 + 月",
-    "story": "The rice field (田) is like the brain, and the stomach is what keeps the brain working. (月 at the bottom or left of a kanji usually means a body part, not moon.)",
+    "story": "The rice field (田) is like the brain, and the stomach is what keeps the brain working. (月 at the bottom or left of a kanji usually means a body part, not moon.) ⚠️ Don't confuse with 冒 (risk): 胃 = rice field 田 on top of flesh 月; 冒 = sun 日 on top of an eye 目.",
     "added": "2026-10-10",
     "id": "anki-1791647887629"
   },
@@ -704,7 +764,7 @@
     "reading": "たん / だん",
     "meaning": "Nightbreak",
     "parts": "日 + 一",
-    "story": "The sun (日) coming up over the horizon (一). Nightbreak / dawn.",
+    "story": "The sun (日) coming up over the horizon (一). Nightbreak / dawn. ⚠️ Don't confuse with 胆: 旦 is just sun over horizon (nightbreak); add flesh 月 on the left and it becomes 胆 (gall bladder).",
     "added": "2026-10-10",
     "id": "anki-1791647887630"
   },
@@ -713,7 +773,7 @@
     "reading": "たん",
     "meaning": "Gall bladder",
     "parts": "月 + 旦",
-    "story": "月 on the left means a body part, not moon. A body part + nightbreak (旦): it takes real gall to get up at nightbreak.",
+    "story": "月 on the left means a body part, not moon. A body part + nightbreak (旦): it takes real gall to get up at nightbreak. ⚠️ Don't confuse with 旦: 胆 = flesh 月 + 旦. Without the 月 it's just 旦, nightbreak.",
     "added": "2026-10-10",
     "id": "anki-1791647887631"
   },
