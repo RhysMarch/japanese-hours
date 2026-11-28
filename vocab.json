@@ -7927,5 +7927,26 @@
     "deck": "Vocab",
     "hook": "残 (remain) + 念 (feeling): a feeling that stays with you, regret",
     "adj": "na"
+  },
+  {
+    "id": "anki-1795885093585",
+    "word": "遅い",
+    "kana": "おそい",
+    "meaning": "late / slow — as an adverb: おそく (よる おそく = late at night) · opposite: はやい / はやく",
+    "examples": [
+      {
+        "jp": "おそく なって すみません。",
+        "kanji": "遅くなってすみません。",
+        "en": "Sorry I'm late."
+      },
+      {
+        "jp": "よる おそく ねます。",
+        "kanji": "夜遅く寝ます。",
+        "en": "I go to bed late at night."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"OH, SO EASY to be late\" (oso-i)",
+    "adj": "i"
   }
 ]
