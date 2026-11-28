@@ -7911,5 +7911,21 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1795884668295",
+    "word": "残念",
+    "kana": "ざんねん",
+    "meaning": "a shame / too bad / disappointing — な-adjective · sympathising: ざんねんですね · unfortunately: ざんねんながら",
+    "examples": [
+      {
+        "jp": "あしたは いきません。— ざんねんですね。",
+        "kanji": "明日は行きません。— 残念ですね。",
+        "en": "I'm not going tomorrow. — That's a shame."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "残 (remain) + 念 (feeling): a feeling that stays with you, regret",
+    "adj": "na"
   }
 ]
