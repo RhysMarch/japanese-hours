@@ -9,9 +9,9 @@
   :root {
     --bg: #faf7f2; --card: #ffffff; --ink: #1f1d1a; --muted: #77716a; --line: #e7e1d8;
     --accent: #c8102e; --accent-soft: #fbe9ec;
-    --great: #2e8b57; --neutral: #b9b0a4; --bad: #c8102e;  }
+    --strong: #2e8b57; --young: #d08a1e; --new: #b9b0a4;  }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20; --great: #4caf7a; --neutral: #5f5a52; }
+    :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20; --strong: #4caf7a; --young: #e0a040; --new: #5f5a52; }
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
@@ -78,11 +78,6 @@
   .t-btns { display: flex; gap: 10px; justify-content: center; }
   .t-btns { align-items: center; flex-wrap: wrap; }
   .t-btns > button { min-width: 90px; }
-  .t-btns .rate button { min-width: 84px; }
-  .t-btns .rate button.now { outline: 2px solid var(--ink); outline-offset: 1px; }
-  .t-btns .rate button[data-rate="great"] { border-color: var(--great); color: var(--great); }
-  .t-btns .rate button[data-rate="neutral"] { border-color: var(--neutral); color: var(--neutral); }
-  .t-btns .rate button[data-rate="bad"] { border-color: var(--bad); color: var(--bad); }
   .d-h { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 6px; }
   .d-words { background: var(--bg); border-radius: 8px; padding: 6px 12px; }
   .d-words a { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
@@ -95,18 +90,13 @@
   .kbox .rm:hover { color: var(--accent); }
   .empty { color: var(--muted); padding: 20px 0; text-align: center; grid-column: 1 / -1; }
   .search { margin: 0 0 10px; }
-  .kbox.great { border-top-color: var(--great); }
-  .kbox.neutral { border-top-color: var(--neutral); }
-  .kbox.bad { border-top-color: var(--bad); }
+  .kbox.strong { border-top-color: var(--strong); }
+  .kbox.young { border-top-color: var(--young); }
+  .kbox.new { border-top-color: var(--new); }
   .levels { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 14px; }
   .levels button { padding: 3px 12px; border-radius: 999px; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
   .levels button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .levels .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-  .rate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 14px; }
-  .rate button { padding: 8px 6px; font-weight: 600; border-width: 2px; }
-  .rate button[data-level="great"].on { background: var(--great); border-color: var(--great); color: #fff; }
-  .rate button[data-level="neutral"].on { background: var(--neutral); border-color: var(--neutral); color: #fff; }
-  .rate button[data-level="bad"].on { background: var(--bad); border-color: var(--bad); color: #fff; }
   .lvl-tag { display: block; text-align: center; font-size: 12px; font-weight: 600; margin: -8px 0 14px; }
   .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 16px; border-radius: 8px; opacity: 0; transition: opacity .2s; pointer-events: none; }
   .toast.show { opacity: 1; }
@@ -179,14 +169,16 @@ let vocab = [];        // from vocab.json, for "used in your vocab"
 let prims = [];        // from primitives.json: [{ p, m (meaning), n (note), seen: [kanji you have], later: [kanji coming up] }]
 let token = store.get(TOKEN_KEY);
 let levelFilter = 'all';
+let ankiState = {};    // from anki-stats.json: { 漢: 'strong' | 'young' | 'new' } — Claude refreshes it from Anki
+let ankiUpdated = '';
 
-// How well you know each kanji. Unrated counts as neutral.
+// How well you know each kanji, from its card in Anki's Kanji deck (same as the vocab counts).
 const LEVELS = [
-  { id: 'great', name: 'Great' },
-  { id: 'neutral', name: 'Neutral' },
-  { id: 'bad', name: 'Bad' },
+  { id: 'strong', name: 'Strong', tip: 'Anki review interval 3+ weeks' },
+  { id: 'young', name: 'Young', tip: 'Studied, interval under 3 weeks' },
+  { id: 'new', name: 'New', tip: 'Not studied in Anki yet' },
 ];
-const levelOf = x => x.level || 'neutral';
+const levelOf = x => ankiState[x.k] || 'new';
 
 function toast(msg) {
   const t = $('toast'); t.textContent = msg; t.classList.add('show');
@@ -201,10 +193,11 @@ function render() {
   const q = $('q').value;
   const counts = Object.fromEntries(LEVELS.map(l => [l.id, kanji.filter(x => levelOf(x) === l.id).length]));
   $('levels').innerHTML = [{ id: 'all', name: 'All' }, ...LEVELS].map(l => `<button type="button" data-filter="${l.id}" class="${levelFilter === l.id ? 'on' : ''}">
-    ${l.id === 'all' ? '' : `<span class="dot" style="background:var(--${l.id})"></span>`}${l.name} <span class="muted">${l.id === 'all' ? kanji.length : counts[l.id]}</span></button>`).join('');
+    ${l.id === 'all' ? '' : `<span class="dot" style="background:var(--${l.id})"></span>`}${l.name} <span class="muted">${l.id === 'all' ? kanji.length : counts[l.id]}</span></button>`).join('')
+    + (ankiUpdated ? `<span class="muted" style="font-size:12px;align-self:center;margin-left:auto">From Anki · ${esc(ankiUpdated)}</span>` : '');
   const shown = visibleKanji();
   $('grid').innerHTML = shown.length ? shown.map(x => `
-    <div class="kbox ${levelOf(x)}" data-k="${esc(x.k)}" title="${LEVELS.find(l => l.id === levelOf(x)).name}">
+    <div class="kbox ${levelOf(x)}" data-k="${esc(x.k)}" title="${LEVELS.find(l => l.id === levelOf(x)).name} in Anki">
       <div class="r" lang="ja">${esc(x.reading)}</div>
       <div class="k" lang="ja">${esc(x.k)}</div>
       <div class="m">${esc(x.meaning)}</div>
@@ -258,9 +251,7 @@ function showKanji(char) {
     ${x ? `<div class="d-r" lang="ja">${esc(x.reading)}</div><div class="d-m">${esc(x.meaning)}</div>
       ${x.parts || x.story ? `<div class="d-story">${x.parts ? `<div class="parts" lang="ja">${esc(x.parts)}</div>` : ''}${esc(x.story)}</div>` : ''}`
         : '<div class="d-m muted" style="font-weight:400">Not in your kanji list yet</div>'}
-    ${x && token ? `<div class="d-h">How well do you know it?</div>
-      <div class="rate">${LEVELS.map(l => `<button type="button" data-level="${l.id}" class="${levelOf(x) === l.id ? 'on' : ''}">${l.name}</button>`).join('')}</div>`
-      : x ? `<span class="lvl-tag" style="color:var(--${levelOf(x)})">${LEVELS.find(l => l.id === levelOf(x)).name}</span>` : ''}
+    ${x ? `<span class="lvl-tag" style="color:var(--${levelOf(x)})" title="${esc(LEVELS.find(l => l.id === levelOf(x)).tip)}">${LEVELS.find(l => l.id === levelOf(x)).name} in Anki</span>` : ''}
     <div class="d-h">In your vocab</div>
     <div class="d-words">${words.length ? words.map(v => `<a href="vocab.html#${encodeURIComponent(v.id)}">
         <span class="dw" lang="ja">${esc(v.word)}</span><span class="dk" lang="ja">${esc(v.kana)}</span><span class="dm">${esc(v.meaning)}</span></a>`).join('')
@@ -301,32 +292,17 @@ $('detail').addEventListener('click', async ev => {
   if (ev.target === $('detail')) return $('detail').close();   // clicked the backdrop
   const pk = ev.target.closest('.chip[data-k]')?.dataset.k;
   if (pk) return showKanji(pk);   // a kanji inside a primitive popup
-  const level = ev.target.dataset.level;
-  if (level) return rate($('d-body').querySelector('.d-k').textContent, level);
   const rm = ev.target.dataset.rm;
   if (rm && confirm(`Remove ${rm} from your kanji list?`)) {
     $('detail').close();
     await save(list => list.filter(x => x.k !== rm), 'Remove kanji ' + rm, 'Removed ' + rm);
   }
 });
-// Set a rating: show it straight away, then save; put it back if the save fails
-async function rate(char, level) {
-  const x = kanji.find(y => y.k === char);
-  if (!x || levelOf(x) === level) return;
-  const before = x.level;
-  x.level = level; render(); showKanji(char);
-  const ok = await save(list => { const y = list.find(z => z.k === char); if (y) y.level = level; },
-    `Rate ${char}: ${level}`, `${char} → ${LEVELS.find(l => l.id === level).name}`);
-  if (!ok) { const y = kanji.find(z => z.k === char); if (y) y.level = before; render(); }
-  if ($('detail').open) showKanji(char);
-}
-
 // --- Test: random kanji, no repeats in a session; timed mode reveals the answer after 5 seconds.
-// After the answer you rate it Great / Neutral / Bad, which saves its level and moves on.
+// Pick which Anki group to test (all / strong / young / new).
 const TEST_SECONDS = 5;
-let test = null;        // { mode: 'timed' | 'untimed', queue: [kanji], i, revealed, timer, rated }
+let test = null;        // { mode: 'timed' | 'untimed', queue: [kanji], i, revealed, timer, seen }
 let testPool = 'all';   // which kanji to test: 'all' or a level id
-let rateChain = Promise.resolve();   // ratings save one after another in the background
 
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const poolKanji = pool => kanji.filter(x => pool === 'all' || levelOf(x) === pool);
@@ -336,7 +312,7 @@ function testSetup() {
   if (testPool !== 'all' && !poolKanji(testPool).length) testPool = 'all';
   $('t-body').innerHTML = `
     <h2 style="margin:0">Test yourself</h2>
-    <div class="muted" style="font-size:14px">A random kanji each time, no repeats. Rate each one to update its level.</div>
+    <div class="muted" style="font-size:14px">A random kanji each time, no repeats.</div>
     <div class="d-h" style="margin-top:16px">Which kanji</div>
     <div class="levels" style="justify-content:center">${[{ id: 'all', name: 'All' }, ...LEVELS].map(l => {
       const n = poolKanji(l.id).length;
@@ -346,15 +322,14 @@ function testSetup() {
     <div class="t-modes">
       <button type="button" data-mode="untimed"><b>Untimed</b><small>Reveal when you're ready</small></button>
       <button type="button" data-mode="timed"><b>Timed</b><small>${TEST_SECONDS} seconds each</small></button>
-    </div>
-    ${token ? '' : '<div class="muted" style="font-size:13px">Not signed in, so ratings won\'t be saved.</div>'}`;
+    </div>`;
   if (!$('test').open) $('test').showModal();
 }
 
 function testStart(mode) {
   const pool = poolKanji(testPool);
   if (!pool.length) return toast('No kanji in that group');
-  test = { mode, queue: shuffle([...pool]), i: 0, revealed: false, timer: null, rated: 0 };
+  test = { mode, queue: shuffle([...pool]), i: 0, revealed: false, timer: null, seen: 0 };
   testShow();
 }
 
@@ -386,37 +361,30 @@ function testReveal() {
   clearTimeout(test.timer);
   const x = test.queue[test.i];
   test.revealed = true;
-  $('t-ans').innerHTML = `<div class="r" lang="ja">${esc(x.reading)}</div><div class="m">${esc(x.meaning)}</div>`;
+  test.seen++;
+  $('t-ans').innerHTML = `<div class="r" lang="ja">${esc(x.reading)}</div><div class="m">${esc(x.meaning)}</div>
+    <div style="font-size:12px;font-weight:600;color:var(--${levelOf(x)})">${LEVELS.find(l => l.id === levelOf(x)).name} in Anki</div>`;
   $('t-btns').innerHTML = `
     <button type="button" data-t="end">End</button>
-    <div class="rate" style="margin:0">${LEVELS.map((l, n) => `<button type="button" data-rate="${l.id}" class="${levelOf(x) === l.id ? 'now' : ''}" title="Key ${n + 1}">${l.name}</button>`).join('')}</div>`;
-  document.activeElement?.blur();
+    <button type="button" class="primary" data-t="next" id="t-main">Next</button>`;
+  $('t-main').focus();
 }
 
-// Rate the current kanji, save it in the background, and go to the next one
-function testRate(level) {
+function testNext() {
   if (!test || !test.revealed) return;
-  const x = test.queue[test.i];
-  test.rated++;
-  if (levelOf(x) !== level) {
-    x.level = level; render();
-    if (token) rateChain = rateChain
-      .then(() => ghWrite(FILE, list => { const y = list.find(z => z.k === x.k); if (y) y.level = level; }, `Rate ${x.k}: ${level} (test)`, token, { empty: [] }))
-      .catch(e => toast(`Couldn't save ${x.k}: ${e.message}`));
-  }
   if (++test.i < test.queue.length) testShow(); else testEnd(true);
 }
 
 function testEnd(finished) {
   if (!test) return $('test').close();
   clearTimeout(test.timer);
-  const { rated } = test, total = test.queue.length;
+  const { seen } = test, total = test.queue.length;
   test = null;
   const counts = LEVELS.map(l => `<span><span class="dot" style="background:var(--${l.id})"></span> ${l.name} ${poolKanji(l.id).length}</span>`).join(' &nbsp; ');
   $('t-body').innerHTML = `
     <h2 style="margin:0 0 6px">${finished ? 'That\'s all of them!' : 'Test ended'}</h2>
-    <div class="muted" style="margin-bottom:6px">You rated <b style="color:var(--ink)">${rated}</b> of ${total} kanji.</div>
-    <div class="muted" style="font-size:13px;margin-bottom:16px">Now: ${counts}</div>
+    <div class="muted" style="margin-bottom:6px">You went through <b style="color:var(--ink)">${seen}</b> of ${total} kanji.</div>
+    <div class="muted" style="font-size:13px;margin-bottom:16px">In Anki: ${counts}</div>
     <div class="t-btns">
       <button type="button" data-t="close">Close</button>
       <button type="button" class="primary" data-t="again">Test again</button>
@@ -431,20 +399,19 @@ $('t-body').addEventListener('click', ev => {
   if (pool) { testPool = pool; return testSetup(); }
   const mode = ev.target.closest('[data-mode]')?.dataset.mode;
   if (mode) return testStart(mode);
-  const level = ev.target.closest('[data-rate]')?.dataset.rate;
-  if (level) return testRate(level);
   const act = ev.target.closest('[data-t]')?.dataset.t;
   if (act === 'reveal') testReveal();
+  else if (act === 'next') testNext();
   else if (act === 'end') testEnd(false);
   else if (act === 'again') testSetup();
   else if (act === 'close') $('test').close();
 });
-// Keys: Space / Enter shows the answer (untimed); 1 / 2 / 3 rate Great / Neutral / Bad
+// Keys: Space / Enter shows the answer (untimed), then goes to the next kanji
 document.addEventListener('keydown', ev => {
   if (!test || !$('test').open || ev.target.closest('button')) return;
-  const n = '123'.indexOf(ev.key);
-  if (test.revealed && n >= 0) { ev.preventDefault(); return testRate(LEVELS[n].id); }
-  if (!test.revealed && test.mode === 'untimed' && (ev.key === ' ' || ev.key === 'Enter')) { ev.preventDefault(); testReveal(); }
+  if (ev.key !== ' ' && ev.key !== 'Enter') return;
+  if (test.revealed) { ev.preventDefault(); testNext(); }
+  else if (test.mode === 'untimed') { ev.preventDefault(); testReveal(); }
 });
 
 // kanji.html#日 opens that kanji (links from the vocab page)
@@ -473,8 +440,8 @@ $('auth-form').addEventListener('submit', async ev => {
 });
 
 applyAuth();
-Promise.all([ghRead(FILE, [], token), loadJson('vocab.json'), loadJson('primitives.json').catch(() => [])])
-  .then(([r, v, p]) => { kanji = r.data; vocab = v; prims = p; render(); openFromHash(); $('status').textContent = 'Hover for the meaning, tap a kanji for the words that use it.'; })
+Promise.all([ghRead(FILE, [], token), loadJson('vocab.json'), loadJson('primitives.json').catch(() => []), loadJson('anki-stats.json').catch(() => ({}))])
+  .then(([r, v, p, st]) => { kanji = r.data; vocab = v; prims = p; ankiState = st.kanjiState || {}; ankiUpdated = st.updated || ''; render(); openFromHash(); $('status').textContent = 'Hover for the meaning, tap a kanji for the words that use it.'; })
   .catch(e => { $('status').textContent = 'Couldn\'t load kanji: ' + e.message; });
 </script>
 </body>

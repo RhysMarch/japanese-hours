@@ -4,218 +4,190 @@
     "reading": "いち / ひと",
     "meaning": "One",
     "added": "2026-10-03",
-    "id": "XxkHciP83R",
-    "level": "great"
+    "id": "XxkHciP83R"
   },
   {
     "k": "二",
     "reading": "に / ふた",
     "meaning": "Two",
     "added": "2026-10-03",
-    "id": "f5u99kyT2d",
-    "level": "great"
+    "id": "f5u99kyT2d"
   },
   {
     "k": "三",
     "reading": "さん / みっ",
     "meaning": "Three",
     "added": "2026-10-03",
-    "id": "VVYGexpT8P",
-    "level": "great"
+    "id": "VVYGexpT8P"
   },
   {
     "k": "四",
     "reading": "よん / し / よ",
     "meaning": "Four",
     "added": "2026-10-03",
-    "id": "8GS8RTmoXA",
-    "level": "great"
+    "id": "8GS8RTmoXA"
   },
   {
     "k": "五",
     "reading": "ご / いつ",
     "meaning": "Five",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "六",
     "reading": "ろく / むっ",
     "meaning": "Six",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "七",
     "reading": "なな / しち",
     "meaning": "Seven",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "八",
     "reading": "はち / やっ",
     "meaning": "Eight",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "九",
     "reading": "きゅう / く",
     "meaning": "Nine",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "十",
     "reading": "じゅう / とお",
     "meaning": "Ten",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "薬",
     "reading": "くすり / やく",
     "meaning": "Medicine",
     "added": "2026-10-03",
-    "id": "f%><t)5l&%",
-    "level": "great"
+    "id": "f%><t)5l&%"
   },
   {
     "k": "円",
     "reading": "えん / まる",
     "meaning": "Yen",
     "added": "2026-10-03",
-    "id": "I;M]:Lp4s7",
-    "level": "great"
+    "id": "I;M]:Lp4s7"
   },
   {
     "k": "女",
     "reading": "おんな / じょ",
     "meaning": "Woman",
     "added": "2026-10-03",
-    "id": "kp57shUbO9",
-    "level": "great"
+    "id": "kp57shUbO9"
   },
   {
     "k": "男",
     "reading": "おとこ / だん",
     "meaning": "Man",
     "added": "2026-10-03",
-    "id": "i7$dDf;L&;",
-    "level": "great"
+    "id": "i7$dDf;L&;"
   },
   {
     "k": "車",
     "reading": "くるま / しゃ",
     "meaning": "Car",
     "added": "2026-10-03",
-    "id": "tW=p-N;/k^",
-    "level": "great"
+    "id": "tW=p-N;/k^"
   },
   {
     "k": "人",
     "reading": "ひと / じん / にん",
     "meaning": "Person",
     "added": "2026-10-03",
-    "id": "8DsoszGPlQ",
-    "level": "great"
+    "id": "8DsoszGPlQ"
   },
   {
     "k": "酒",
     "reading": "さけ / しゅ",
     "meaning": "Sake / alcohol",
     "added": "2026-10-03",
-    "id": "of1vVhbq/?",
-    "level": "great"
+    "id": "of1vVhbq/?"
   },
   {
     "k": "駅",
     "reading": "えき",
     "meaning": "Station",
     "added": "2026-10-03",
-    "id": "cf05P=./]`",
-    "level": "great"
+    "id": "cf05P=./]`"
   },
   {
     "k": "木",
     "reading": "き / もく",
     "meaning": "Tree",
     "added": "2026-10-03",
-    "id": "Zr3bAbdWob",
-    "level": "great"
+    "id": "Zr3bAbdWob"
   },
   {
     "k": "山",
     "reading": "やま / さん",
     "meaning": "Mountain",
     "added": "2026-10-03",
-    "id": "I4ua7M4VEn",
-    "level": "great"
+    "id": "I4ua7M4VEn"
   },
   {
     "k": "川",
     "reading": "かわ / せん",
     "meaning": "River",
     "added": "2026-10-03",
-    "id": "5DxLG3Fvkn",
-    "level": "great"
+    "id": "5DxLG3Fvkn"
   },
   {
     "k": "囚",
     "reading": "しゅう",
     "meaning": "Prisoner",
     "added": "2026-10-03",
-    "id": "P7hYYuiwcF",
-    "level": "great"
+    "id": "P7hYYuiwcF"
   },
   {
     "k": "大",
     "reading": "おお / だい",
     "meaning": "Big",
     "added": "2026-10-03",
-    "id": "Fk2NCcrRyf",
-    "level": "great"
+    "id": "Fk2NCcrRyf"
   },
   {
     "k": "学",
     "reading": "がく / まな",
     "meaning": "Study / learning",
     "added": "2026-10-03",
-    "id": "pV6leXHeCW",
-    "level": "great"
+    "id": "pV6leXHeCW"
   },
   {
     "k": "本",
     "reading": "ほん / もと",
     "meaning": "Book",
     "added": "2026-10-03",
-    "id": "dtdhGrnbis",
-    "level": "great"
+    "id": "dtdhGrnbis"
   },
   {
     "k": "私",
     "reading": "わたし / し",
     "meaning": "I / me",
     "added": "2026-10-03",
-    "id": "7fC6sam4nw",
-    "level": "great"
+    "id": "7fC6sam4nw"
   },
   {
     "k": "田",
     "reading": "た / でん",
     "meaning": "Rice field",
     "added": "2026-10-03",
-    "id": "SI4Gi58RGP",
-    "level": "great"
+    "id": "SI4Gi58RGP"
   },
   {
     "k": "日",
     "reading": "ひ / にち / び",
     "meaning": "Sun / day",
     "added": "2026-10-03",
-    "id": "Yk9AtTQbj2",
-    "level": "great"
+    "id": "Yk9AtTQbj2"
   },
   {
     "k": "営",
@@ -229,194 +201,168 @@
     "reading": "ぎょう",
     "meaning": "Business / work",
     "added": "2026-10-03",
-    "id": "NdefJtdNWz",
-    "level": "great"
+    "id": "NdefJtdNWz"
   },
   {
     "k": "中",
     "reading": "なか / ちゅう",
     "meaning": "Middle / inside",
     "added": "2026-10-03",
-    "id": "y6KCrtlpM7",
-    "level": "great"
+    "id": "y6KCrtlpM7"
   },
   {
     "k": "入",
     "reading": "い / はい",
     "meaning": "Enter — as in 入口 (いりぐち), 入ります (はいります)",
     "added": "2026-10-03",
-    "id": "lDD-Jd(?I9",
-    "level": "great"
+    "id": "lDD-Jd(?I9"
   },
   {
     "k": "口",
     "reading": "くち / ぐち",
     "meaning": "Mouth / opening",
     "added": "2026-10-03",
-    "id": "xNA3ftnfH6",
-    "level": "great"
+    "id": "xNA3ftnfH6"
   },
   {
     "k": "出",
     "reading": "で / しゅつ",
     "meaning": "Exit / go out — as in 出口 (でぐち)",
     "added": "2026-10-03",
-    "id": "SGpe3Dws5w",
-    "level": "great"
+    "id": "SGpe3Dws5w"
   },
   {
     "k": "止",
     "reading": "と / し",
     "meaning": "Stop (as in 止まれ)",
     "added": "2026-10-03",
-    "id": "i2)@EhSm|a",
-    "level": "great"
+    "id": "i2)@EhSm|a"
   },
   {
     "k": "肉",
     "reading": "にく",
     "meaning": "Meat / beef",
     "added": "2026-10-03",
-    "id": "CZ)hi=5m}I",
-    "level": "great"
+    "id": "CZ)hi=5m}I"
   },
   {
     "k": "鳥",
     "reading": "とり / ちょう",
     "meaning": "Chicken",
     "added": "2026-10-03",
-    "id": "DHS5ueX@RB",
-    "level": "great"
+    "id": "DHS5ueX@RB"
   },
   {
     "k": "魚",
     "reading": "さかな / ぎょ",
     "meaning": "Fish",
     "added": "2026-10-03",
-    "id": "JR;`7z=@Bk",
-    "level": "great"
+    "id": "JR;`7z=@Bk"
   },
   {
     "k": "分",
     "reading": "ぷん / ふん / わ",
     "meaning": "Minute",
     "added": "2026-10-03",
-    "id": "bhU[co{d2.",
-    "level": "great"
+    "id": "bhU[co{d2."
   },
   {
     "k": "時",
     "reading": "とき / じ",
     "meaning": "Time / o'clock",
     "added": "2026-10-03",
-    "id": "zi>fWAimh)",
-    "level": "great"
+    "id": "zi>fWAimh)"
   },
   {
     "k": "東",
     "reading": "ひがし / とう",
     "meaning": "East",
     "added": "2026-10-03",
-    "id": "j%Tu@I;1IJ",
-    "level": "great"
+    "id": "j%Tu@I;1IJ"
   },
   {
     "k": "西",
     "reading": "にし / せい",
     "meaning": "West",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "南",
     "reading": "みなみ / なん",
     "meaning": "South",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "北",
     "reading": "きた / ほく",
     "meaning": "North",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "今",
     "reading": "いま / こん",
     "meaning": "Now",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "何",
     "reading": "なに / なん",
     "meaning": "What",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "食",
     "reading": "た / しょく",
     "meaning": "Eat — as in 食べます (たべます)",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "飲",
     "reading": "の / いん",
     "meaning": "Drink — as in 飲みます (のみます)",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "見",
     "reading": "み / けん",
     "meaning": "See / look — as in 見ます (みます)",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "行",
     "reading": "い / こう",
     "meaning": "Go — as in 行きます (いきます)",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "来",
     "reading": "き / く",
     "meaning": "Come — as in 来ます (きます), 来る (くる)",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "水",
     "reading": "みず / すい",
     "meaning": "Water",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "名",
     "reading": "な / めい",
     "meaning": "Name",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "白",
     "reading": "しろ / はく",
     "meaning": "White",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "誰",
     "reading": "だれ",
     "meaning": "Who",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "開",
@@ -451,8 +397,7 @@
     "parts": "門 + 耳",
     "story": "An ear (耳) pressed against the gate (門): listening.",
     "added": "2026-11-22",
-    "id": "anki-1795370164873",
-    "level": "great"
+    "id": "anki-1795370164873"
   },
   {
     "k": "発",
@@ -470,8 +415,7 @@
     "k": "月",
     "reading": "つき / げつ",
     "meaning": "Moon / month",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "火",
@@ -483,8 +427,7 @@
     "k": "金",
     "reading": "かね / きん",
     "meaning": "Gold / money",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "土",
@@ -508,15 +451,13 @@
     "k": "目",
     "reading": "め / もく",
     "meaning": "Eye",
-    "added": "2026-10-03",
-    "level": "great"
+    "added": "2026-10-03"
   },
   {
     "k": "上",
     "reading": "うえ / じょう / あ",
     "meaning": "Up / above · 上がる (あがる) = to go up",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "下",
@@ -528,43 +469,37 @@
     "k": "左",
     "reading": "ひだり / さ",
     "meaning": "Left",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "右",
     "reading": "みぎ / ゆう",
     "meaning": "Right",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "子",
     "reading": "こ / し",
     "meaning": "Child",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "先",
     "reading": "せん / さき",
     "meaning": "Ahead / previous",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "生",
     "reading": "せい / い",
     "meaning": "Life / birth — as in 先生 (せんせい), 学生 (がくせい), 生きる (いきる, to live)",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "朝",
     "reading": "あさ / ちょう",
     "meaning": "Morning",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "夜",
@@ -576,78 +511,67 @@
     "k": "書",
     "reading": "か / しょ",
     "meaning": "Write — as in 書きます (かきます)",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "読",
     "reading": "よ / どく",
     "meaning": "Read — as in 読みます (よみます)",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "話",
     "reading": "はな / わ",
     "meaning": "Talk / story — as in 話します (はなします), 電話 (でんわ, phone)",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "好",
     "reading": "す / こう",
     "meaning": "Like / fond of — as in 好き (すき), 大好き (だいすき)",
-    "added": "2026-10-09",
-    "level": "great"
+    "added": "2026-10-09"
   },
   {
     "k": "母",
     "reading": "はは / ぼ",
     "meaning": "Mother",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "父",
     "reading": "ちち / ふ",
     "meaning": "Father",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "友",
     "reading": "とも / ゆう",
     "meaning": "Friend",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "雨",
     "reading": "あめ / う",
     "meaning": "Rain",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "年",
     "reading": "とし / ねん",
     "meaning": "Year",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "国",
     "reading": "くに / こく",
     "meaning": "Country",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "前",
     "reading": "まえ / ぜん",
     "meaning": "Before / in front",
-    "added": "2026-10-10",
-    "level": "great"
+    "added": "2026-10-10"
   },
   {
     "k": "古",
@@ -656,8 +580,7 @@
     "parts": "十 + 口",
     "story": "Looks like a tombstone: a cross (十) standing over a grave (口). Old.",
     "added": "2026-10-10",
-    "id": "anki-1791647887616",
-    "level": "great"
+    "id": "anki-1791647887616"
   },
   {
     "k": "吾",
@@ -666,8 +589,7 @@
     "parts": "五 + 口",
     "story": "The five (五) senses are concentrated in the head, where the mouth (口) is. That's \"I\".",
     "added": "2026-10-10",
-    "id": "anki-1791647887617",
-    "level": "great"
+    "id": "anki-1791647887617"
   },
   {
     "k": "冒",
@@ -694,8 +616,7 @@
     "parts": "日 + 月",
     "story": "The sun and the moon together: the two brightest things in the sky.",
     "added": "2026-10-10",
-    "id": "anki-1791647887620",
-    "level": "great"
+    "id": "anki-1791647887620"
   },
   {
     "k": "唱",
@@ -749,8 +670,7 @@
     "parts": "日 + 十",
     "story": "Looks like a flower: the sun (日) as its head on a stem (十). Flowers rise early to face the sun.",
     "added": "2026-10-10",
-    "id": "anki-1791647887626",
-    "level": "great"
+    "id": "anki-1791647887626"
   },
   {
     "k": "旭",
@@ -777,8 +697,7 @@
     "parts": "田 + 月",
     "story": "The rice field (田) is like the brain, and the stomach is what keeps the brain working. (月 at the bottom or left of a kanji usually means a body part, not moon.)",
     "added": "2026-10-10",
-    "id": "anki-1791647887629",
-    "level": "great"
+    "id": "anki-1791647887629"
   },
   {
     "k": "旦",
@@ -787,8 +706,7 @@
     "parts": "日 + 一",
     "story": "The sun (日) coming up over the horizon (一). Nightbreak / dawn.",
     "added": "2026-10-10",
-    "id": "anki-1791647887630",
-    "level": "great"
+    "id": "anki-1791647887630"
   },
   {
     "k": "胆",
@@ -831,8 +749,7 @@
     "parts": "𠆢 + 人人人人 + 十",
     "story": "A roof (𠆢) with four people (人) huddled underneath, all held up by one handle (十). Umbrella.",
     "added": "2026-10-29",
-    "id": "anki-1793233631149",
-    "level": "great"
+    "id": "anki-1793233631149"
   },
   {
     "k": "百",
@@ -841,8 +758,7 @@
     "parts": "一 + 白",
     "story": "One (一) line over white (白): a hundred white sheets of paper.",
     "added": "2026-11-08",
-    "id": "anki-1794178272162",
-    "level": "great"
+    "id": "anki-1794178272162"
   },
   {
     "k": "千",
@@ -851,8 +767,7 @@
     "parts": "ノ + 十",
     "story": "Ten (十) wearing a little hat (ノ) — ten got promoted to a thousand.",
     "added": "2026-11-08",
-    "id": "anki-1794178272163",
-    "level": "great"
+    "id": "anki-1794178272163"
   },
   {
     "k": "万",
@@ -870,8 +785,7 @@
     "parts": "丷 + 二 + 丨",
     "story": "Two horns (丷) on a cow, sliced straight down the middle (丨). Half.",
     "added": "2026-11-08",
-    "id": "anki-1794178272165",
-    "level": "great"
+    "id": "anki-1794178272165"
   },
   {
     "k": "小",
@@ -880,8 +794,7 @@
     "parts": "亅 + 八",
     "story": "A tiny hook (亅) with a little drop on each side. Small.",
     "added": "2026-11-08",
-    "id": "anki-1794178272166",
-    "level": "great"
+    "id": "anki-1794178272166"
   },
   {
     "k": "高",
@@ -890,8 +803,7 @@
     "parts": "亠 + 口 + 冂 + 口",
     "story": "A lid (亠) on a mouth (口), on a big frame (冂) with another mouth (口) — a tall tower. Tall things are expensive.",
     "added": "2026-11-08",
-    "id": "anki-1794178272167",
-    "level": "great"
+    "id": "anki-1794178272167"
   },
   {
     "k": "安",
@@ -900,8 +812,7 @@
     "parts": "宀 + 女",
     "story": "A woman (女) safe under a roof (宀) — and the rent is cheap.",
     "added": "2026-11-08",
-    "id": "anki-1794178272168",
-    "level": "great"
+    "id": "anki-1794178272168"
   },
   {
     "k": "休",
@@ -910,8 +821,7 @@
     "parts": "亻 + 木",
     "story": "A person (亻) leaning against a tree (木). Taking a rest.",
     "added": "2026-11-08",
-    "id": "anki-1794178272169",
-    "level": "great"
+    "id": "anki-1794178272169"
   },
   {
     "k": "店",
@@ -920,8 +830,7 @@
     "parts": "广 + 占",
     "story": "A building (广) where someone tells fortunes (占) — a little shop.",
     "added": "2026-11-08",
-    "id": "anki-1794178272170",
-    "level": "great"
+    "id": "anki-1794178272170"
   },
   {
     "k": "後",
@@ -930,8 +839,7 @@
     "parts": "彳 + 幺 + 夂",
     "story": "Walking (彳) with a short thread (幺) tied round your dragging feet (夂) — you fall behind.",
     "added": "2026-11-08",
-    "id": "anki-1794178272171",
-    "level": "great"
+    "id": "anki-1794178272171"
   },
   {
     "k": "犬",
@@ -940,8 +848,7 @@
     "parts": "大 + 丶",
     "story": "A big (大) animal with one ear flopped up (丶) — a dog.",
     "added": "2026-11-14",
-    "id": "anki-1794621579330",
-    "level": "great"
+    "id": "anki-1794621579330"
   },
   {
     "k": "手",
@@ -950,8 +857,7 @@
     "parts": "pictograph",
     "story": "An arm with three fingers spread out across it — a hand.",
     "added": "2026-11-14",
-    "id": "anki-1794621579331",
-    "level": "great"
+    "id": "anki-1794621579331"
   },
   {
     "k": "耳",
@@ -960,8 +866,7 @@
     "parts": "pictograph",
     "story": "The outline of an ear, with lines inside for its folds.",
     "added": "2026-11-14",
-    "id": "anki-1794621579332",
-    "level": "great"
+    "id": "anki-1794621579332"
   },
   {
     "k": "足",
@@ -979,8 +884,7 @@
     "parts": "pictograph",
     "story": "A bug with a big round body (口), a line down the middle and a little tail flick.",
     "added": "2026-11-14",
-    "id": "anki-1794621579334",
-    "level": "great"
+    "id": "anki-1794621579334"
   },
   {
     "k": "牛",
@@ -989,8 +893,7 @@
     "parts": "pictograph",
     "story": "A cow from the front: one horn sticking up, a long face and legs.",
     "added": "2026-11-14",
-    "id": "anki-1794621579335",
-    "level": "great"
+    "id": "anki-1794621579335"
   },
   {
     "k": "米",
@@ -999,8 +902,7 @@
     "parts": "pictograph",
     "story": "Grains of rice scattered around a stalk.",
     "added": "2026-11-14",
-    "id": "anki-1794621579336",
-    "level": "great"
+    "id": "anki-1794621579336"
   },
   {
     "k": "花",
@@ -1009,8 +911,7 @@
     "parts": "艹 + 化",
     "story": "Grass (艹) that changes (化) into something pretty — a flower.",
     "added": "2026-11-14",
-    "id": "anki-1794621579337",
-    "level": "great"
+    "id": "anki-1794621579337"
   },
   {
     "k": "天",
@@ -1019,8 +920,7 @@
     "parts": "一 + 大",
     "story": "One (一) line above a big (大) person — the sky over his head.",
     "added": "2026-11-14",
-    "id": "anki-1794621579338",
-    "level": "great"
+    "id": "anki-1794621579338"
   },
   {
     "k": "心",
@@ -1029,8 +929,7 @@
     "parts": "pictograph",
     "story": "A heart with drops around it — four strokes, beating.",
     "added": "2026-11-14",
-    "id": "anki-1794621579339",
-    "level": "great"
+    "id": "anki-1794621579339"
   },
   {
     "k": "夕",
@@ -1039,8 +938,7 @@
     "parts": "pictograph",
     "story": "The moon (月) with a stroke missing — half-risen in the evening.",
     "added": "2026-11-14",
-    "id": "anki-1794622665509",
-    "level": "great"
+    "id": "anki-1794622665509"
   },
   {
     "k": "外",
@@ -1076,8 +974,7 @@
     "parts": "丆 + 口",
     "story": "A rock (口) tumbling down under a cliff (丆).",
     "added": "2026-11-14",
-    "id": "anki-1794622665513",
-    "level": "great"
+    "id": "anki-1794622665513"
   },
   {
     "k": "空",
@@ -1122,8 +1019,7 @@
     "parts": "𠂉 + 母",
     "story": "Mother (母) puts on her hat (𠂉) every day.",
     "added": "2026-11-14",
-    "id": "anki-1794622665518",
-    "level": "great"
+    "id": "anki-1794622665518"
   },
   {
     "k": "声",
@@ -1132,8 +1028,7 @@
     "parts": "士 + 𠂆 + ⺍",
     "story": "A samurai (士) shouting from under a roof — his voice carries all the way out.",
     "added": "2026-11-20",
-    "id": "anki-1795199926956",
-    "level": "great"
+    "id": "anki-1795199926956"
   },
   {
     "k": "飯",
@@ -1160,8 +1055,7 @@
     "parts": "雨 + 申",
     "story": "Rain (雨) clouds with a bolt of lightning striking down: electricity.",
     "added": "2026-11-22",
-    "id": "anki-1795370164850",
-    "level": "great"
+    "id": "anki-1795370164850"
   },
   {
     "k": "会",
@@ -1197,8 +1091,7 @@
     "parts": "白 + 木 + ⺍",
     "story": "A white (白) drum on a wooden (木) stand: music makes things fun.",
     "added": "2026-11-22",
-    "id": "anki-1795370164854",
-    "level": "great"
+    "id": "anki-1795370164854"
   },
   {
     "k": "社",
@@ -1288,8 +1181,7 @@
     "parts": "宀 + 豕",
     "story": "A pig (豕) under a roof (宀): in old China the pig lived in the house.",
     "added": "2026-11-22",
-    "id": "anki-1795370164864",
-    "level": "great"
+    "id": "anki-1795370164864"
   },
   {
     "k": "猫",
@@ -1298,8 +1190,7 @@
     "parts": "犭 + 苗",
     "story": "An animal (犭) hiding in the seedlings (苗): a cat.",
     "added": "2026-11-22",
-    "id": "anki-1795370164865",
-    "level": "great"
+    "id": "anki-1795370164865"
   },
   {
     "k": "道",
@@ -1317,8 +1208,7 @@
     "parts": "月 + 卩 + 又",
     "story": "月 on the left means body: something that goes on the body. Clothes.",
     "added": "2026-11-22",
-    "id": "anki-1795370164867",
-    "level": "great"
+    "id": "anki-1795370164867"
   },
   {
     "k": "窓",
@@ -1336,8 +1226,7 @@
     "parts": "木 + 几",
     "story": "A wooden (木) table (几): a desk.",
     "added": "2026-11-22",
-    "id": "anki-1795370164869",
-    "level": "great"
+    "id": "anki-1795370164869"
   },
   {
     "k": "席",
@@ -1355,8 +1244,7 @@
     "parts": "言 + 吾",
     "story": "Words (言) that I (吾) speak: language. (吾 is from RTK lesson 2.)",
     "added": "2026-11-22",
-    "id": "anki-1795370164871",
-    "level": "great"
+    "id": "anki-1795370164871"
   },
   {
     "k": "言",
@@ -1365,8 +1253,7 @@
     "parts": "pictograph",
     "story": "Words coming out of a mouth (口) in lines.",
     "added": "2026-11-22",
-    "id": "anki-1795370164874",
-    "level": "great"
+    "id": "anki-1795370164874"
   },
   {
     "k": "校",
@@ -1384,8 +1271,7 @@
     "parts": "气 + 㐅",
     "story": "Steam (气) rising: the energy or mood in the air.",
     "added": "2026-11-22",
-    "id": "anki-1795370164876",
-    "level": "great"
+    "id": "anki-1795370164876"
   },
   {
     "k": "新",
@@ -1502,8 +1388,7 @@
     "parts": "亻 + 主",
     "story": "The person (亻) who is master (主) of the house: they live there.",
     "added": "2026-11-23",
-    "id": "anki-1795471168432",
-    "level": "great"
+    "id": "anki-1795471168432"
   },
   {
     "k": "持",
@@ -1512,8 +1397,7 @@
     "parts": "扌 + 寺",
     "story": "A hand (扌) holding the temple (寺) offerings: to hold.",
     "added": "2026-11-23",
-    "id": "anki-1795471168433",
-    "level": "great"
+    "id": "anki-1795471168433"
   },
   {
     "k": "仕",
@@ -1531,8 +1415,7 @@
     "parts": "⺕ + 亅",
     "story": "A hand (⺕) holding a brush on a pole: a thing to get done.",
     "added": "2026-11-23",
-    "id": "anki-1795471168435",
-    "level": "great"
+    "id": "anki-1795471168435"
   },
   {
     "k": "同",
@@ -1550,8 +1433,7 @@
     "parts": "二 + 儿",
     "story": "Two (二) lines on top of legs (儿): a person standing where they started, at their origin.",
     "added": "2026-11-23",
-    "id": "anki-1795471995581",
-    "level": "great"
+    "id": "anki-1795471995581"
   },
   {
     "k": "運",
@@ -1596,8 +1478,7 @@
     "parts": "夕 + 夕",
     "story": "Two evenings (夕) stacked up: many nights.",
     "added": "2026-11-23",
-    "id": "anki-1795472310527",
-    "level": "great"
+    "id": "anki-1795472310527"
   },
   {
     "k": "少",
@@ -1606,8 +1487,7 @@
     "parts": "小 + 丿",
     "story": "Something small (小) with a slice (丿) cut off: even less.",
     "added": "2026-11-23",
-    "id": "anki-1795472310528",
-    "level": "great"
+    "id": "anki-1795472310528"
   },
   {
     "k": "立",
@@ -1616,8 +1496,7 @@
     "parts": "亠 + 丷 + 一",
     "story": "A person with a head (亠) and arms out (丷), standing on the ground (一).",
     "added": "2026-11-23",
-    "id": "anki-1795472310529",
-    "level": "great"
+    "id": "anki-1795472310529"
   },
   {
     "k": "押",
@@ -1680,8 +1559,7 @@
     "parts": "丿 + 二 + 乚",
     "story": "A single hair with little strands sticking out and a curl at the end.",
     "id": "anki-1795472480840",
-    "added": "2026-11-23",
-    "level": "great"
+    "added": "2026-11-23"
   },
   {
     "k": "正",
