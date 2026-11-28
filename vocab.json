@@ -7948,5 +7948,24 @@
     "deck": "Vocab",
     "hook": "\"OH, SO EASY to be late\" (oso-i)",
     "adj": "i"
+  },
+  {
+    "id": "anki-1795885247006",
+    "word": "追加する",
+    "kana": "ついかする",
+    "masu": "追加します",
+    "masuKana": "ついかします",
+    "group": "irregular",
+    "groupNote": "numbers / sugar: たす (足す) · put in: いれる",
+    "meaning": "to add (to a list, app or order)",
+    "examples": [
+      {
+        "jp": "「おそい」を ついかして ください。",
+        "kanji": "「遅い」を追加してください。",
+        "en": "Please add \"おそい\"."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"TSUI-KA: SWEET, CAR added to my cart!\" (tsui-ka)"
   }
 ]
