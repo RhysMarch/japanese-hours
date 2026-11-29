@@ -8,7 +8,7 @@
   "kanji": {
     "strong": 70,
     "young": 131,
-    "new": 0
+    "new": 15
   },
   "kanjiState": {
     "一": "strong",
@@ -211,6 +211,21 @@
     "毛": "young",
     "正": "young",
     "茶": "young",
-    "若": "young"
+    "若": "young",
+    "作": "new",
+    "使": "new",
+    "帰": "new",
+    "写": "new",
+    "真": "new",
+    "音": "new",
+    "歌": "new",
+    "切": "new",
+    "地": "new",
+    "転": "new",
+    "動": "new",
+    "当": "new",
+    "着": "new",
+    "風": "new",
+    "理": "new"
   }
 }

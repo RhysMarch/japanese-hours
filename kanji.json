@@ -1647,5 +1647,140 @@
     "story": "Your right hand (右) picking the fresh new grass (艹) shoots: young.",
     "id": "anki-1795566759048",
     "added": "2026-11-25"
+  },
+  {
+    "k": "作",
+    "reading": "つく / さく",
+    "meaning": "Make — as in 作る (つくる)",
+    "parts": "亻 (person) + 乍 (saw)",
+    "story": "A person (亻) with a saw (乍), making something.",
+    "id": "anki-1795976484445",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "使",
+    "reading": "つか / し",
+    "meaning": "Use — as in 使う (つかう)",
+    "parts": "亻 (person) + 吏 (officer)",
+    "story": "A person (亻) using an officer (吏) to get things done.",
+    "id": "anki-1795976484446",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "帰",
+    "reading": "かえ / き",
+    "meaning": "Return home — as in 帰る (かえる)",
+    "parts": "丨丿 (walking stick) + ⺕ (broom) + 冖 + 巾 (towel)",
+    "story": "Coming home: you lean your walking stick (丨丿) by the door, and someone's waiting with a broom (⺕) and a towel (巾) to clean you up.",
+    "id": "anki-1795976484447",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "写",
+    "reading": "うつ / しゃ",
+    "meaning": "Copy / photograph — as in 写真 (しゃしん)",
+    "parts": "冖 (cover) + 与 (give)",
+    "story": "Hiding under a cloth (冖) like an old-fashioned camera and giving (与) people a copy of themselves: a photo.",
+    "id": "anki-1795976484448",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "真",
+    "reading": "ま / しん",
+    "meaning": "True — as in 写真 (しゃしん)",
+    "parts": "十 (ten) + 目 (eye) + 一 + 八 (legs)",
+    "story": "Ten (十) eyes (目) staring at it on a table (一 on its 八 legs): with that many eyes checking, it must be true.",
+    "id": "anki-1795976484449",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "音",
+    "reading": "おと / おん",
+    "meaning": "Sound — as in 音楽 (おんがく)",
+    "parts": "立 (stand) + 日 (sun)",
+    "story": "Stand (立) out in the morning sun (日) and the birds start up: sound.",
+    "id": "anki-1795976484450",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "歌",
+    "reading": "うた / か",
+    "meaning": "Song — as in 歌う (うたう)",
+    "parts": "可 + 可 (can!) + 欠 (yawn)",
+    "story": "Shouting \"I can! I can!\" (可 + 可) with your mouth wide open like a yawn (欠): singing.",
+    "id": "anki-1795976484451",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "切",
+    "reading": "き / せつ",
+    "meaning": "Cut — as in 切る (きる)",
+    "parts": "七 (seven) + 刀 (sword)",
+    "story": "Seven (七) slashes of a sword (刀): cut. ⚠️ 切る (cut) and 着る (wear) both read きる, but 切る is a u-verb: きります.",
+    "id": "anki-1795976484452",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "地",
+    "reading": "ち / じ",
+    "meaning": "Ground — as in 地図 (ちず)",
+    "parts": "土 (soil) + 也 (scorpion)",
+    "story": "A scorpion (也) crawling across the soil (土): the ground.",
+    "id": "anki-1795976484453",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "転",
+    "reading": "ころ / てん",
+    "meaning": "Turn / roll — as in 自転車 (じてんしゃ)",
+    "parts": "車 (car) + 云 (rising cloud)",
+    "story": "A car's (車) wheels turning, kicking up a rising cloud (云) of dust.",
+    "id": "anki-1795976484454",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "動",
+    "reading": "うご / どう",
+    "meaning": "Move — as in 動物 (どうぶつ)",
+    "parts": "重 (heavy) + 力 (power)",
+    "story": "It takes power (力) to move something heavy (重).",
+    "id": "anki-1795976484455",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "当",
+    "reading": "あ / とう",
+    "meaning": "Hit / correct — as in 本当 (ほんとう)",
+    "parts": "⺌ (little) + ⺕ (broom)",
+    "story": "A little (⺌) broom (⺕) thrown straight at the target: a hit, spot on. 本当!",
+    "id": "anki-1795976484456",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "着",
+    "reading": "き / つ / ちゃく",
+    "meaning": "Wear / arrive — as in 着る (きる)",
+    "parts": "𦍌 (sheep) + ノ + 目 (eye)",
+    "story": "You pull a sheep's (𦍌) wool jumper on right up over your eyes (目): you're wearing it (着る), and you arrive (着く) all cosy. ⚠️ 着る is a ru-verb: きます (切る is きります).",
+    "id": "anki-1795976484457",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "風",
+    "reading": "かぜ / ふう / ふ",
+    "meaning": "Wind — as in お風呂 (おふろ)",
+    "parts": "几 (wind) + 虫 (insect)",
+    "story": "Insects (虫) blown around inside a gust of wind (几).",
+    "id": "anki-1795976484458",
+    "added": "2026-11-29"
+  },
+  {
+    "k": "理",
+    "reading": "り",
+    "meaning": "Reason / logic — as in 料理 (りょうり)",
+    "parts": "王 (king) + 里 (village)",
+    "story": "The king (王) runs the village (里) with reason and logic.",
+    "id": "anki-1795976484459",
+    "added": "2026-11-29"
   }
 ]
