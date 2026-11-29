@@ -284,5 +284,128 @@
         "a": "{五匹|ごひき}{来|き}ます。"
       }
     ]
+  },
+  {
+    "id": "yuki-no-hi-no-paatii",
+    "title": "{雪|ゆき}の{日|ひ}のパーティー",
+    "en": "The Snow Day Party",
+    "author": "まり",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-11-29",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}はまりです。{大学生|だいがくせい}です。{今日|きょう}は{土曜日|どようび}です。{今朝|けさ}、テレビで{天気予報|てんきよほう}を{見|み}ました。「{今日|きょう}はとても{寒|さむ}いです。{!午後|ごご}から{雪|ゆき}が{降|ふ}ります」と{言|い}っていました。",
+        "en": "I'm Mari. I'm a university student. Today is Saturday. This morning I watched the weather forecast on TV. It said, \"It's very cold today. It will snow from the afternoon.\""
+      },
+      {
+        "jp": "{今晩|こんばん}、{私|わたし}のアパートでパーティーがあります。{友達|ともだち}が{三人|さんにん}{来|き}ます。ケンさんとジョンさんとゆいさんです。とても{楽|たの}しいと{思|おも}います。",
+        "en": "Tonight there's a party at my apartment. Three friends are coming: Ken, John and Yui. I think it'll be really fun."
+      },
+      {
+        "jp": "でも、{!部屋|へや}はちょっと{汚|きたな}かったです。だから、{朝|あさ}{部屋|へや}を{掃除|そうじ}して、{洗濯|せんたく}もしました。",
+        "en": "But my room was a bit dirty. So in the morning I cleaned my room and did the laundry too."
+      },
+      {
+        "jp": "{私|わたし}は{料理|りょうり}が{下手|へた}です。でも、ゆいさんは{料理|りょうり}がとても{上手|じょうず}です。{三時|さんじ}にゆいさんが{来|き}て、{一緒|いっしょ}にカレーを{作|つく}りました。ゆいさんは「まりさん、{野菜|やさい}を{切|き}ってください。でも、{手|て}を{切|き}らないでくださいね」と{言|い}いました。",
+        "en": "I'm bad at cooking. But Yui is really good at it. Yui came at three, and we made curry together. Yui said, \"Mari, please cut the vegetables. But don't cut your hand, okay?\""
+      },
+      {
+        "jp": "{六時|ろくじ}ごろ、{雪|ゆき}が{降|ふ}りました。ケンさんから{電話|でんわ}がありました。「{雪|ゆき}で{電車|でんしゃ}が{動|うご}いていない。だから、ジョンと{自転車|じてんしゃ}で{行|い}く」",
+        "en": "Around six, it snowed. I got a phone call from Ken. \"The trains aren't running because of the snow. So I'll come by bike with John.\""
+      },
+      {
+        "jp": "{私|わたし}は「{雪|ゆき}の{日|ひ}に{自転車|じてんしゃ}に{乗|の}らないでください！{!危|あぶ}ないですよ」と{言|い}いました。",
+        "en": "I said, \"Please don't ride a bike on a snowy day! It's dangerous!\""
+      },
+      {
+        "jp": "{七時|しちじ}に、ケンさんとジョンさんがアパートに{着|つ}きました。{二人|ふたり}は{駅|えき}から{歩|ある}いて{来|き}ました。{頭|あたま}も{服|ふく}も{雪|ゆき}で{!真|ま}っ{白|しろ}でした！",
+        "en": "At seven, Ken and John arrived at the apartment. The two of them had walked from the station. Their heads and clothes were completely white with snow!"
+      },
+      {
+        "jp": "みんなでカレーを{食|た}べました。ケンさんは「このカレー、{本当|ほんとう}においしい！」と{言|い}いました。{私|わたし}は「ゆいさんが{作|つく}りました。{私|わたし}は{野菜|やさい}を{切|き}りました。それだけです」と{言|い}いました。",
+        "en": "We all ate curry together. Ken said, \"This curry is really delicious!\" I said, \"Yui made it. I cut the vegetables. That's all.\""
+      },
+      {
+        "jp": "{晩|ばん}ご{飯|はん}を{食|た}べてから、{日本|にほん}の{歌|うた}を{歌|うた}って、{写真|しゃしん}をたくさん{撮|と}りました。ジョンさんは「{日本|にほん}の{冬|ふゆ}はきれいだ」と{言|い}っていました。",
+        "en": "After eating dinner, we sang Japanese songs and took lots of photos. John said that Japanese winters are beautiful."
+      },
+      {
+        "jp": "{!外|そと}はまだ{雪|ゆき}です。でも、{明日|あした}は{晴|は}れだと{思|おも}います。",
+        "en": "It's still snowing outside. But I think it'll be sunny tomorrow."
+      }
+    ],
+    "words": [
+      {
+        "w": "降る",
+        "k": "ふる",
+        "en": "to fall (rain / snow)"
+      },
+      {
+        "w": "汚い",
+        "k": "きたない",
+        "en": "dirty"
+      },
+      {
+        "w": "野菜",
+        "k": "やさい",
+        "en": "vegetables"
+      },
+      {
+        "w": "動く",
+        "k": "うごく",
+        "en": "to move / run (trains)"
+      },
+      {
+        "w": "危ない",
+        "k": "あぶない",
+        "en": "dangerous"
+      },
+      {
+        "w": "歩く",
+        "k": "あるく",
+        "en": "to walk"
+      },
+      {
+        "w": "真っ白",
+        "k": "まっしろ",
+        "en": "pure white"
+      },
+      {
+        "w": "外",
+        "k": "そと",
+        "en": "outside"
+      },
+      {
+        "w": "それだけ",
+        "k": "",
+        "en": "that's all"
+      }
+    ],
+    "questions": [
+      {
+        "q": "{天気予報|てんきよほう}は{何|なん}と{言|い}っていましたか。",
+        "a": "とても{寒|さむ}くて、{!午後|ごご}から{雪|ゆき}が{降|ふ}ると{言|い}っていました。"
+      },
+      {
+        "q": "どうしてまりさんは{朝|あさ}{掃除|そうじ}をしましたか。",
+        "a": "{!部屋|へや}が{汚|きたな}かったですから。"
+      },
+      {
+        "q": "まりさんとゆいさんは{何|なに}を{作|つく}りましたか。",
+        "a": "カレーを{作|つく}りました。"
+      },
+      {
+        "q": "どうして{電車|でんしゃ}が{動|うご}いていませんでしたか。",
+        "a": "{雪|ゆき}が{降|ふ}っていましたから。"
+      },
+      {
+        "q": "ケンさんとジョンさんは{自転車|じてんしゃ}で{来|き}ましたか。",
+        "a": "いいえ、{駅|えき}から{歩|ある}いて{来|き}ました。"
+      },
+      {
+        "q": "まりさんはカレーを{作|つく}りましたか。",
+        "a": "いいえ、ゆいさんが{作|つく}りました。まりさんは{野菜|やさい}を{切|き}りました。"
+      }
+    ]
   }
 ]
