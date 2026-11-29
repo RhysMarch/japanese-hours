@@ -509,5 +509,12 @@
     "reading": 0.5,
     "listening": 0.5,
     "duolingo": 0.25
+  },
+  "2026-11-29": {
+    "genki": 1.5,
+    "anki_kanji": 0.25,
+    "anki_vocab": 0.25,
+    "listening": 1.5,
+    "duolingo": 0.25
   }
 }
