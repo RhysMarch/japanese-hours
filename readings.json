@@ -407,5 +407,157 @@
         "a": "いいえ、ゆいさんが{作|つく}りました。まりさんは{野菜|やさい}を{切|き}りました。"
       }
     ]
+  },
+  {
+    "id": "jlpt-n5-set-1",
+    "type": "jlpt",
+    "title": "{読解|どっかい}　れんしゅう　1",
+    "en": "JLPT N5 reading practice 1",
+    "level": "N5 style · Genki 1 up to lesson 8",
+    "added": "2026-11-29",
+    "minutes": 10,
+    "instructions": "つぎの ぶんを {読|よ}んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを {一|ひと}つ えらんで ください。",
+    "items": [
+      {
+        "label": "Short text · a note",
+        "text": [
+          "たろうへ",
+          "{今日|きょう}は {会社|かいしゃ}で {仕事|しごと}が たくさん あります。{晩|ばん}ご{飯|はん}は れいぞうこの {中|なか}です。{食|た}べてから、おさらを {洗|あら}って ください。テレビは {九時|くじ}までですよ。しゅくだいを わすれないで ください。"
+        ],
+        "sign": "{母|はは}より",
+        "en": "To Taro — I have lots of work at the office today. Dinner is in the fridge. After you eat, please wash the dishes. TV only until nine, okay? Don't forget your homework. — Mum",
+        "questions": [
+          {
+            "q": "たろうくんは {晩|ばん}ご{飯|はん}を {食|た}べてから、{何|なに}を しますか。",
+            "options": [
+              "{会社|かいしゃ}で {仕事|しごと}を します。",
+              "おさらを {洗|あら}います。",
+              "{九時|くじ}から テレビを {見|み}ます。",
+              "れいぞうこを {洗|あら}います。"
+            ],
+            "answer": 1,
+            "why": "食べてから、おさらを洗ってください = after eating, wash the dishes. The TV option is a trap: TV is until (まで) nine, not from (から) nine."
+          }
+        ]
+      },
+      {
+        "label": "Short text · a diary",
+        "text": [
+          "{先週|せんしゅう}の {土曜日|どようび}、{友達|ともだち}と {海|うみ}へ {行|い}きました。{天気|てんき}は よかったですが、{水|みず}は とても つめたかったです。だから、わたしは およぎませんでした。{友達|ともだち}は およぎました。わたしは {海|うみ}の {写真|しゃしん}を たくさん とりました。"
+        ],
+        "en": "Last Saturday I went to the sea with a friend. The weather was good, but the water was really cold. So I didn't swim. My friend swam. I took lots of photos of the sea.",
+        "questions": [
+          {
+            "q": "「わたし」は {海|うみ}で {何|なに}を しましたか。",
+            "options": [
+              "およぎました。",
+              "つめたい {水|みず}を {飲|の}みました。",
+              "{友達|ともだち}と およぎました。",
+              "{写真|しゃしん}を とりました。"
+            ],
+            "answer": 3,
+            "why": "わたしは…写真をたくさんとりました. The swimming options are traps: the friend swam, but 「わたし」 didn't (およぎませんでした)."
+          }
+        ]
+      },
+      {
+        "label": "Medium text · an essay",
+        "text": [
+          "{私|わたし}の {町|まち}　　ジョン・スミス",
+          "{私|わたし}は アメリカから {来|き}ました。{今|いま}、{日本|にほん}の {小|ちい}さい {町|まち}に {住|す}んで います。{町|まち}には {大|おお}きい スーパーが ありませんが、{駅|えき}の {前|まえ}に {古|ふる}い {店|みせ}が たくさん あります。",
+          "{私|わたし}は {毎週|まいしゅう} {日曜日|にちようび}に、{駅|えき}の {近|ちか}くの パンやへ {行|い}きます。{店|みせ}の おばあさんは とても やさしいです。{私|わたし}は {日本語|にほんご}が {下手|へた}ですが、おばあさんは いつも ゆっくり {話|はな}します。",
+          "{先月|せんげつ}、{私|わたし}は びょうきでした。それで、{一週間|いっしゅうかん} {店|みせ}へ {行|い}きませんでした。つぎの {日曜日|にちようび}に {行|い}きました。おばあさんは「{大丈夫|だいじょうぶ}ですか。これ、どうぞ」と {言|い}いました。あたたかい パンでした。",
+          "{私|わたし}は この {町|まち}が {大好|だいす}きです。"
+        ],
+        "en": "My Town — John Smith. I came from America. Now I live in a small town in Japan. There's no big supermarket in the town, but there are lots of old shops in front of the station. Every Sunday I go to the bakery near the station. The old lady at the shop is very kind. My Japanese is bad, but she always speaks slowly. Last month I was ill, so I didn't go to the shop for a week. I went the next Sunday. The old lady said, \"Are you okay? Here, have this.\" It was warm bread. I love this town.",
+        "questions": [
+          {
+            "q": "ジョンさんは {毎週|まいしゅう} {日曜日|にちようび}に {何|なに}を しますか。",
+            "options": [
+              "{駅|えき}の {近|ちか}くの パンやへ {行|い}きます。",
+              "スーパーで {買|か}い{物|もの}を します。",
+              "おばあさんに {日本語|にほんご}を おしえます。",
+              "{古|ふる}い {店|みせ}で はたらきます。"
+            ],
+            "answer": 0,
+            "why": "毎週日曜日に、駅の近くのパンやへ行きます. There's no big supermarket in the town (ありません)."
+          },
+          {
+            "q": "どうして ジョンさんは {一週間|いっしゅうかん} パンやへ {行|い}きませんでしたか。",
+            "options": [
+              "{店|みせ}が {休|やす}みでしたから。",
+              "パンが {高|たか}かったですから。",
+              "ジョンさんが びょうきでしたから。",
+              "おばあさんが びょうきでしたから。"
+            ],
+            "answer": 2,
+            "why": "先月、私はびょうきでした。それで… = I was ill, so (それで) I didn't go. It was John who was ill, not the old lady."
+          }
+        ]
+      },
+      {
+        "label": "Information · a notice",
+        "info": {
+          "title": "みどり{市|し}　スポーツセンター",
+          "head": [
+            "",
+            "プール",
+            "テニス"
+          ],
+          "rows": [
+            [
+              "{月|げつ}",
+              "{休|やす}み",
+              "{休|やす}み"
+            ],
+            [
+              "{火|か}〜{金|きん}",
+              "10:00〜20:00",
+              "9:00〜17:00"
+            ],
+            [
+              "{土|ど}",
+              "9:00〜18:00",
+              "9:00〜12:00"
+            ],
+            [
+              "{日|にち}",
+              "9:00〜17:00",
+              "{休|やす}み"
+            ]
+          ],
+          "notes": [
+            "・プール　{一回|いっかい}　300{円|えん}",
+            "・テニス　{一時間|いちじかん}　500{円|えん}",
+            "・12:00〜13:00は プールも {休|やす}みです。"
+          ]
+        },
+        "en": "Midori City Sports Centre. Pool / Tennis: Mon closed / closed; Tue–Fri 10:00–20:00 / 9:00–17:00; Sat 9:00–18:00 / 9:00–12:00; Sun 9:00–17:00 / closed. Pool ¥300 per visit. Tennis ¥500 per hour. The pool is also closed 12:00–13:00.",
+        "questions": [
+          {
+            "q": "やまださんは {土曜日|どようび}に テニスを {二時間|にじかん} して、プールにも {一回|いっかい} {行|い}きます。ぜんぶで いくらですか。",
+            "options": [
+              "800{円|えん}",
+              "1000{円|えん}",
+              "1300{円|えん}",
+              "1500{円|えん}"
+            ],
+            "answer": 2,
+            "why": "Tennis is ¥500 an hour × 2 hours = ¥1000, plus the pool once = ¥300. ¥1300 in total."
+          },
+          {
+            "q": "{日曜日|にちようび}に テニスを したいです。どう しますか。",
+            "options": [
+              "9:00に {行|い}きます。",
+              "12:00に {行|い}きます。",
+              "17:00ごろ {行|い}きます。",
+              "{日曜日|にちようび}は できません。"
+            ],
+            "answer": 3,
+            "why": "On Sunday (日) tennis is 休み, closed. Only the pool is open."
+          }
+        ]
+      }
+    ]
   }
 ]

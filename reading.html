@@ -13,10 +13,12 @@
     --bg: #faf7f2; --card: #ffffff; --ink: #1f1d1a; --muted: #77716a; --line: #e7e1d8;
     --accent: #c8102e; --accent-soft: #fbe9ec;
     --paper: #fffdf7; --paper-ink: #2a2620; --rule: #e9e2d2; --margin: #f0c9cf; --furi: #8a8378; --done: #2f8a57;
+    --jlpt: #2f6f9f; --jlpt-soft: #e6eff7; --done-soft: #e5f3ea;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20;
-      --paper: #23211d; --paper-ink: #e8e2d5; --rule: #2f2c26; --margin: #4a2a2f; --furi: #a39b8e; --done: #4fae78; }
+      --paper: #23211d; --paper-ink: #e8e2d5; --rule: #2f2c26; --margin: #4a2a2f; --furi: #a39b8e; --done: #4fae78;
+      --jlpt: #5a9bd0; --jlpt-soft: #1c2a36; --done-soft: #1a2e22; }
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
@@ -76,6 +78,41 @@
   details:first-of-type { border-top: none; }
   summary { cursor: pointer; font-size: 19px; line-height: 2.2; }
   details .a { font-size: 18px; line-height: 2.2; padding-left: 18px; color: var(--accent); }
+  /* JLPT practice sets */
+  .item.jlpt { border-left-color: var(--jlpt); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #fff; background: var(--jlpt); border-radius: 4px; padding: 1px 7px; margin-right: 8px; vertical-align: middle; }
+  .score-tag { float: right; font-size: 13px; color: var(--jlpt); border: 1px solid currentColor; border-radius: 999px; padding: 1px 10px; margin-left: 6px; }
+  .j-intro { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+  .j-intro .t { font-size: 22px; }
+  .j-timer { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .j-timer.over { color: var(--accent); }
+  .j-item { margin-bottom: 18px; }
+  .j-item .paper { padding-top: 26px; padding-bottom: 26px; }
+  .j-label { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--jlpt); text-transform: uppercase; margin-bottom: 6px; }
+  .j-text { font-size: var(--fs); line-height: 2.1; }
+  .j-text p { margin: 0; }
+  .j-text .sign { text-align: right; }
+  .j-info h3 { text-align: center; font-size: calc(var(--fs) * 1.1); margin: 0 0 10px; }
+  .j-info table { border-collapse: collapse; margin: 0 auto 10px; font-size: calc(var(--fs) * .85); }
+  .j-info td, .j-info th { border: 1px solid var(--rule); padding: 4px 12px; text-align: center; }
+  .j-info th { background: var(--bg); font-weight: 600; }
+  .j-info .note { font-size: calc(var(--fs) * .8); line-height: 1.9; }
+  .j-q { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin-top: 10px; }
+  .j-q .qt { font-size: 18px; line-height: 2; margin-bottom: 6px; }
+  .opts { display: grid; gap: 6px; }
+  .opt { font: inherit; font-size: 17px; text-align: left; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px; padding: 6px 12px; cursor: pointer; line-height: 1.9; }
+  .opt .n { display: inline-block; width: 1.6em; color: var(--muted); font-family: system-ui, sans-serif; }
+  .opt:hover { border-color: var(--jlpt); }
+  .opt.sel { border-color: var(--jlpt); background: var(--jlpt-soft); }
+  .opt.right { border-color: var(--done); background: var(--done-soft); }
+  .opt.wrong { border-color: var(--accent); background: var(--accent-soft); }
+  .checked .opt { cursor: default; }
+  .why { font-size: 14px; margin-top: 8px; color: var(--muted); }
+  .why b { color: var(--ink); }
+  .j-en { font-size: 14px; color: var(--muted); margin-top: 8px; font-family: system-ui, sans-serif; }
+  .j-score { text-align: center; font-size: 18px; margin: 4px 0 0; }
+  .j-score b { font-size: 26px; }
+  .j-actions { text-align: center; margin-top: 18px; display: flex; gap: 10px; justify-content: center; }
   @media (max-width: 600px) {
     .paper { padding: 24px 18px 28px 30px; }
     .paper::before { left: 18px; }
@@ -137,12 +174,16 @@ const strip = s => s.replace(/\{!?([^|{}]+)\|[^{}]+\}/g, '$1');
 
 function renderList() {
   const n = readings.filter(r => done[r.id]).length;
-  $('content').innerHTML = `<p class="muted">${n} of ${readings.length} read</p><div class="list">${readings.map(r => `
-    <a class="item${done[r.id] ? ' done' : ''}" href="#${esc(r.id)}">
-      ${done[r.id] ? '<span class="tick">✓ Read</span>' : ''}
-      <div class="t jp" lang="ja">${esc(strip(r.title))}</div>
-      <div class="s">${esc(r.en)} · ${esc(r.level)} · ${strip(r.paragraphs.map(p => p.jp).join('')).length} characters</div>
-    </a>`).join('')}</div>`;
+  $('content').innerHTML = `<p class="muted">${n} of ${readings.length} read</p><div class="list">${readings.map(r => {
+    const jl = r.type === 'jlpt', best = jl ? lastScore(r.id) : null;
+    const info = jl ? `${r.items.length} texts · ${r.items.reduce((a, it) => a + it.questions.length, 0)} questions · aim for ${r.minutes} min`
+      : `${strip(r.paragraphs.map(p => p.jp).join('')).length} characters`;
+    return `
+    <a class="item${done[r.id] ? ' done' : ''}${jl ? ' jlpt' : ''}" href="#${esc(r.id)}">
+      ${done[r.id] ? '<span class="tick">✓ Read</span>' : ''}${best ? `<span class="score-tag">Last ${best.score}/${best.total}</span>` : ''}
+      <div class="t jp" lang="ja">${jl ? '<span class="badge">JLPT</span>' : ''}${esc(strip(r.title))}</div>
+      <div class="s">${esc(r.en)} · ${esc(r.level)} · ${info}</div>
+    </a>`; }).join('')}</div>`;
 }
 
 function seg(name, value, options) {
@@ -176,12 +217,91 @@ function renderReading(r) {
 
 function route() {
   const r = readings.find(x => x.id === location.hash.slice(1));
-  r ? renderReading(r) : renderList();
+  if (!r || r.type !== 'jlpt') { clearInterval(jt); jl = null; }
+  if (!r) renderList(); else if (r.type === 'jlpt') renderJlpt(r); else renderReading(r);
+}
+
+// --- JLPT practice sets: { type: 'jlpt', items: [{ label, text?: [lines], sign?, info?: { title, head, rows, notes }, en, questions: [{ q, options: [4], answer: 0-3, why }] }] }
+// The timer starts when you open the set and stops when you check your answers.
+let jl = null, jt = null;   // jl = { id, picks: { 'i-j': option }, checked, start, secs }
+const lastScore = id => { try { return JSON.parse(pref.get('jlpt.' + id, 'null')); } catch { return null; } };
+const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+function tickTimer(r) {
+  const el = $('jt'); if (!el || !jl) return;
+  const secs = jl.checked ? jl.secs : Math.floor((Date.now() - jl.start) / 1000);
+  el.textContent = `${mmss(secs)} / ${r.minutes}:00`;
+  el.classList.toggle('over', secs > r.minutes * 60);
+}
+function renderJlpt(r) {
+  if (!jl || jl.id !== r.id) {
+    jl = { id: r.id, picks: {}, checked: false, start: Date.now(), secs: 0 };
+    clearInterval(jt); jt = setInterval(() => tickTimer(r), 1000);
+  }
+  const total = r.items.reduce((a, it) => a + it.questions.length, 0);
+  const score = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] === q.answer).length, 0);
+  const scoreLine = jl.checked ? `<p class="j-score">Score <b>${score}/${total}</b> · time ${mmss(jl.secs)} (aim ${r.minutes}:00)</p>` : '';
+  const text = it => it.info ? `<div class="j-info">
+      <h3>${rubyText(it.info.title)}</h3>
+      <table>${it.info.head ? `<tr>${it.info.head.map(h => `<th>${rubyText(h)}</th>`).join('')}</tr>` : ''}${it.info.rows.map(row => `<tr>${row.map(c => `<td>${rubyText(c)}</td>`).join('')}</tr>`).join('')}</table>
+      ${(it.info.notes || []).map(n => `<div class="note">${rubyText(n)}</div>`).join('')}</div>`
+    : `<div class="j-text">${it.text.map(l => `<p>${rubyText(l)}</p>`).join('')}${it.sign ? `<p class="sign">${rubyText(it.sign)}</p>` : ''}</div>`;
+  $('content').innerHTML = `
+    <div class="bar">
+      <a class="back" href="#">← All readings</a>
+      <span>Furigana ${seg('furi', furi, [['unknown', 'New kanji'], ['all', 'All'], ['off', 'Off']])}</span>
+      <span>Size ${seg('size', size, [[19, 'S'], [22, 'M'], [26, 'L']])}</span>
+      <span>⏱ <span class="j-timer" id="jt"></span></span>
+    </div>
+    <div class="j-intro">
+      <div class="t jp" lang="ja"><span class="badge">JLPT</span>${rubyText(r.title)}</div>
+      <div class="muted" style="font-size:14px">${esc(r.en)} · ${esc(r.level)} · ${total} questions · aim for ${r.minutes} minutes</div>
+      <div class="jp" lang="ja" style="margin-top:8px;font-size:16px;line-height:2">${rubyText(r.instructions || '')}</div>
+      ${scoreLine}
+    </div>
+    <div class="${jl.checked ? 'checked' : ''}">${r.items.map((it, i) => `
+      <section class="j-item">
+        <article class="paper jp" lang="ja" style="--fs:${size}px">
+          <div class="j-label">${esc(it.label)}</div>
+          ${text(it)}
+        </article>
+        ${jl.checked && it.en ? `<div class="j-en">${esc(it.en)}</div>` : ''}
+        ${it.questions.map((q, j) => {
+          const key = `${i}-${j}`, pick = jl.picks[key];
+          return `<div class="j-q">
+            <div class="qt jp" lang="ja">${rubyText(q.q)}</div>
+            <div class="opts">${q.options.map((o, k) => {
+              const cls = !jl.checked ? (pick === k ? 'sel' : '') : k === q.answer ? 'right' : pick === k ? 'wrong' : '';
+              return `<button type="button" class="opt jp ${cls}" lang="ja" data-q="${key}" data-o="${k}"><span class="n">${k + 1}</span>${rubyText(o)}</button>`;
+            }).join('')}</div>
+            ${jl.checked ? `<div class="why">${pick === q.answer ? '<b>✓ Correct.</b>' : pick == null ? `<b>Not answered.</b> Answer: ${q.answer + 1}.` : `<b>✗ Answer: ${q.answer + 1}.</b>`} ${esc(q.why)}</div>` : ''}
+          </div>`; }).join('')}
+      </section>`).join('')}</div>
+    ${scoreLine}
+    <div class="j-actions">${jl.checked
+      ? `<button type="button" class="readbtn" data-j="again">Try again</button>`
+      : `<button type="button" class="readbtn on" data-j="check">Check answers</button>`}</div>`;
+  tickTimer(r);
+}
+function jlptCheck(r) {
+  const unanswered = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] == null).length, 0);
+  if (unanswered && !confirm(`${unanswered} question${unanswered > 1 ? 's' : ''} not answered. Check anyway?`)) return;
+  jl.checked = true; jl.secs = Math.floor((Date.now() - jl.start) / 1000); clearInterval(jt);
+  const total = r.items.reduce((a, it) => a + it.questions.length, 0);
+  const score = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] === q.answer).length, 0);
+  pref.set('jlpt.' + r.id, JSON.stringify({ score, total, secs: jl.secs, date: new Date().toLocaleDateString('en-CA') }));
+  if (!done[r.id]) toggleRead(r.id); else route();
+  scrollTo(0, 0);
 }
 
 $('content').addEventListener('click', ev => {
   const rb = ev.target.closest('[data-read]');
   if (rb) return toggleRead(rb.dataset.read);
+  const r = readings.find(x => x.id === location.hash.slice(1));
+  const opt = ev.target.closest('.opt');
+  if (opt && jl && !jl.checked) { jl.picks[opt.dataset.q] = +opt.dataset.o; return route(); }
+  const ja = ev.target.closest('[data-j]')?.dataset.j;
+  if (ja === 'check') return jlptCheck(r);
+  if (ja === 'again') { jl = null; route(); return scrollTo(0, 0); }
   const b = ev.target.closest('.seg button');
   if (!b) return;
   const name = b.parentElement.dataset.name, v = b.dataset.v;
