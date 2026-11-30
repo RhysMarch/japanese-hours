@@ -1,14 +1,14 @@
 {
   "updated": "2026-11-30",
   "vocab": {
-    "strong": 339,
-    "young": 215,
-    "new": 23
+    "strong": 361,
+    "young": 203,
+    "new": 13
   },
   "kanji": {
-    "strong": 74,
-    "young": 132,
-    "new": 10
+    "strong": 78,
+    "young": 133,
+    "new": 5
   },
   "kanjiState": {
     "一": "strong",
@@ -58,7 +58,7 @@
     "今": "strong",
     "何": "strong",
     "食": "strong",
-    "飲": "young",
+    "飲": "strong",
     "見": "strong",
     "行": "strong",
     "来": "young",
@@ -166,7 +166,7 @@
     "計": "young",
     "買": "young",
     "教": "young",
-    "家": "young",
+    "家": "strong",
     "猫": "young",
     "道": "young",
     "服": "young",
@@ -176,7 +176,7 @@
     "語": "young",
     "言": "young",
     "校": "young",
-    "気": "young",
+    "気": "strong",
     "新": "young",
     "週": "young",
     "晩": "young",
@@ -203,7 +203,7 @@
     "少": "young",
     "立": "young",
     "押": "young",
-    "引": "young",
+    "引": "strong",
     "階": "young",
     "無": "young",
     "料": "young",
@@ -213,19 +213,19 @@
     "茶": "young",
     "若": "young",
     "作": "new",
-    "使": "new",
-    "帰": "new",
+    "使": "young",
+    "帰": "young",
     "写": "young",
     "真": "new",
     "音": "young",
     "歌": "new",
     "切": "young",
     "地": "young",
-    "転": "new",
-    "動": "new",
+    "転": "young",
+    "動": "young",
     "当": "young",
     "着": "new",
-    "風": "new",
+    "風": "young",
     "理": "new"
   },
   "grammar": {
