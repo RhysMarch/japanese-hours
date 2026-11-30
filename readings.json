@@ -759,5 +759,316 @@
         ]
       }
     ]
+  },
+  {
+    "id": "jlpt-n5-set-2",
+    "type": "jlpt",
+    "title": "{読解|どっかい}　れんしゅう　2",
+    "en": "JLPT N5 reading practice 2",
+    "level": "N5 style · Genki 1 up to lesson 8",
+    "added": "2026-11-30",
+    "minutes": 10,
+    "instructions": "つぎの ぶんを {読|よ}んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを {一|ひと}つ えらんで ください。",
+    "items": [
+      {
+        "label": "Short text · a work memo",
+        "text": [
+          "マリアさん",
+          "あしたの かいぎは {十時|じゅうじ}からでしたが、{十一時|じゅういちじ}からに なりました。ばしょは {三階|さんがい}の {会議室|かいぎしつ}です。かいぎの {前|まえ}に、つくえの {上|うえ}の しりょうを {読|よ}んで ください。"
+        ],
+        "sign": "たなか",
+        "en": "Maria — Tomorrow's meeting was going to be from 10, but it's now from 11. It's in the meeting room on the 3rd floor. Before the meeting, please read the documents on your desk. — Tanaka",
+        "questions": [
+          {
+            "q": "あしたの かいぎは {何時|なんじ}からですか。",
+            "options": [
+              "{十時|じゅうじ}から",
+              "{三時|さんじ}から",
+              "{十一時|じゅういちじ}から",
+              "{十時半|じゅうじはん}から"
+            ],
+            "answer": 2,
+            "why": "十時からでしたが、十一時からになりました = it was going to be 10, but it became 11. 三階 is the floor, not the time."
+          }
+        ]
+      },
+      {
+        "label": "Short text · a diary",
+        "text": [
+          "きのうは {雨|あめ}でした。わたしは うちで ケーキを つくりました。{妹|いもうと}も てつだいました。ケーキは すこし {小|ちい}さかったですが、とても おいしかったです。{夜|よる}、{父|ちち}と {母|はは}と いっしょに {食|た}べました。"
+        ],
+        "en": "Yesterday it rained. I made a cake at home. My little sister helped too. The cake was a bit small, but it was really tasty. In the evening, we ate it with Dad and Mum.",
+        "questions": [
+          {
+            "q": "だれが ケーキを つくりましたか。",
+            "options": [
+              "「わたし」だけ",
+              "「わたし」と {妹|いもうと}",
+              "{父|ちち}と {母|はは}",
+              "{妹|いもうと}だけ"
+            ],
+            "answer": 1,
+            "why": "わたしは…つくりました。妹もてつだいました = I made it, and my sister helped too (も). Mum and Dad only ate it."
+          }
+        ]
+      },
+      {
+        "label": "Medium text · an essay",
+        "text": [
+          "わたしの しゅみ　　キム・ミンジュ",
+          "わたしは かんこくから {来|き}た りゅうがくせいです。わたしの しゅみは さんぽです。{毎朝|まいあさ} {六時|ろくじ}に おきて、{大学|だいがく}の {近|ちか}くの こうえんを さんぽします。",
+          "さんぽの とき、いつも カメラを もって {行|い}きます。こうえんには {花|はな}が たくさん あって、{鳥|とり}も たくさん います。わたしは {鳥|とり}の しゃしんを とるのが {好|す}きです。",
+          "{先週|せんしゅう}の {土曜日|どようび}、こうえんで {白|しろ}くて {大|おお}きい {鳥|とり}を {見|み}ました。はじめて {見|み}る {鳥|とり}でした。しゃしんを とって、{大学|だいがく}の {先生|せんせい}に {見|み}せました。{先生|せんせい}は「それは めずらしい {鳥|とり}ですよ」と {言|い}いました。とても うれしかったです。"
+        ],
+        "en": "My Hobby — Kim Minju. I'm an exchange student from Korea. My hobby is walking. Every morning I get up at 6 and walk in the park near the university. When I walk, I always take my camera. The park has lots of flowers and lots of birds. I like taking photos of birds. Last Saturday, I saw a big white bird in the park. It was a bird I'd never seen before. I took a photo and showed it to my teacher at the university. The teacher said, \"That's a rare bird.\" I was really happy.",
+        "questions": [
+          {
+            "q": "ミンジュさんは {毎朝|まいあさ} {何|なに}を しますか。",
+            "options": [
+              "こうえんを さんぽします。",
+              "{大学|だいがく}で しゃしんの べんきょうを します。",
+              "{先生|せんせい}と いっしょに さんぽします。",
+              "{鳥|とり}に ごはんを あげます。"
+            ],
+            "answer": 0,
+            "why": "毎朝六時におきて…こうえんをさんぽします. She shows the photo to her teacher, but she doesn’t walk with them."
+          },
+          {
+            "q": "どうして ミンジュさんは うれしかったですか。",
+            "options": [
+              "{先生|せんせい}が しゃしんを とりましたから。",
+              "{新|あたら}しい カメラを {買|か}いましたから。",
+              "{花|はな}の しゃしんが きれいでしたから。",
+              "めずらしい {鳥|とり}を {見|み}ましたから。"
+            ],
+            "answer": 3,
+            "why": "She saw a bird she’d never seen (はじめて見る鳥), and the teacher said it was めずらしい (rare). She took the photo, not the teacher."
+          }
+        ]
+      },
+      {
+        "label": "Information · a menu",
+        "info": {
+          "title": "カフェ さくら　ランチメニュー",
+          "head": [
+            "",
+            "",
+            "{円|えん}"
+          ],
+          "rows": [
+            [
+              "ランチ",
+              "カレー",
+              "800"
+            ],
+            [
+              "",
+              "ラーメン",
+              "750"
+            ],
+            [
+              "",
+              "サンドイッチ",
+              "600"
+            ],
+            [
+              "のみもの",
+              "コーヒー",
+              "300"
+            ],
+            [
+              "",
+              "こうちゃ",
+              "300"
+            ],
+            [
+              "",
+              "ジュース",
+              "250"
+            ]
+          ],
+          "notes": [
+            "・ランチの じかん：11:00〜14:00",
+            "・ランチの {人|ひと}は、のみものが 100{円|えん} やすく なります。"
+          ]
+        },
+        "en": "Café Sakura lunch menu. Lunch: curry ¥800, ramen ¥750, sandwich ¥600. Drinks: coffee ¥300, tea ¥300, juice ¥250. Lunch hours 11:00–14:00. If you order lunch, drinks are ¥100 cheaper.",
+        "questions": [
+          {
+            "q": "12{時|じ}に カレーと コーヒーを たのみます。いくらですか。",
+            "options": [
+              "1100{円|えん}",
+              "1000{円|えん}",
+              "900{円|えん}",
+              "800{円|えん}"
+            ],
+            "answer": 1,
+            "why": "Curry ¥800 + coffee ¥300 = ¥1100, but lunch customers get ¥100 off the drink, so ¥1000."
+          },
+          {
+            "q": "1{時|じ}に サンドイッチと ジュースを たのみます。いくらですか。",
+            "options": [
+              "600{円|えん}",
+              "700{円|えん}",
+              "850{円|えん}",
+              "750{円|えん}"
+            ],
+            "answer": 3,
+            "why": "Sandwich ¥600 + juice ¥250 − ¥100 = ¥750. 1 o’clock is inside lunch hours (11:00–14:00), so the discount counts."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jlpt-n5-set-3",
+    "type": "jlpt",
+    "title": "{読解|どっかい}　れんしゅう　3",
+    "en": "JLPT N5 reading practice 3",
+    "level": "N5 style · Genki 1 up to lesson 8",
+    "added": "2026-11-30",
+    "minutes": 10,
+    "instructions": "つぎの ぶんを {読|よ}んで、しつもんに こたえて ください。こたえは、1・2・3・4から いちばん いい ものを {一|ひと}つ えらんで ください。",
+    "items": [
+      {
+        "label": "Short text · a notice",
+        "text": [
+          "おしらせ",
+          "あしたは {水曜日|すいようび}ですから、{図書館|としょかん}は {休|やす}みです。{本|ほん}を かえす {人|ひと}は、ドアの {右|みぎ}の はこに {入|い}れて ください。"
+        ],
+        "en": "Notice. Tomorrow is Wednesday, so the library is closed. If you're returning books, please put them in the box to the right of the door.",
+        "questions": [
+          {
+            "q": "あした {本|ほん}を かえしたいです。どう しますか。",
+            "options": [
+              "{図書館|としょかん}の {中|なか}に {入|はい}ります。",
+              "ドアの {右|みぎ}の はこに {入|い}れます。",
+              "{図書館|としょかん}の {人|ひと}に わたします。",
+              "あさってまで まちます。"
+            ],
+            "answer": 1,
+            "why": "本をかえす人は、ドアの右のはこに入れてください. The library is closed (休み), so you can’t go inside."
+          }
+        ]
+      },
+      {
+        "label": "Short text · a message",
+        "text": [
+          "ケンさんへ",
+          "あしたの パーティーですが、わたしは すこし おそく なります。{六時|ろくじ}まで しごとが ありますから。{七時|しちじ}ごろ {行|い}きます。のみものを {買|か}って {行|い}きますね。"
+        ],
+        "sign": "ゆみ",
+        "en": "To Ken — About tomorrow's party, I'll be a bit late. I have work until six. I'll come around seven. I'll buy drinks on the way. — Yumi",
+        "questions": [
+          {
+            "q": "ゆみさんは パーティーに {何時|なんじ}ごろ {行|い}きますか。",
+            "options": [
+              "{七時|しちじ}ごろ",
+              "{六時|ろくじ}ごろ",
+              "{六時|ろくじ}まで",
+              "{八時|はちじ}ごろ"
+            ],
+            "answer": 0,
+            "why": "七時ごろ行きます. Six is when her work finishes (六時まで), not when she arrives."
+          }
+        ]
+      },
+      {
+        "label": "Medium text · an essay",
+        "text": [
+          "はじめての ひとり たび　　ルーカス・シルバ",
+          "わたしは {先月|せんげつ}、はじめて ひとりで {京都|きょうと}へ {行|い}きました。{東京|とうきょう}から しんかんせんで {行|い}きました。{二時間|にじかん}ぐらい かかりました。",
+          "{京都|きょうと}の {駅|えき}から ふるい おてらへ {行|い}きたかったです。でも、{道|みち}が わかりませんでした。ちずを {見|み}ましたが、ぜんぜん わかりませんでした。",
+          "そのとき、こうこうせいが「だいじょうぶですか」と {言|い}いました。わたしは {日本語|にほんご}で「おてらは どこですか」と ききました。こうこうせいは いっしょに おてらまで {歩|ある}いて くれました。",
+          "わたしは {日本語|にほんご}で「ありがとうございます」と {言|い}いました。とても いい たびでした。"
+        ],
+        "en": "My First Solo Trip — Lucas Silva. Last month, I went to Kyoto alone for the first time. I went from Tokyo by shinkansen. It took about two hours. From Kyoto station I wanted to go to an old temple. But I didn't know the way. I looked at a map, but I didn't understand it at all. Then a high school student said, \"Are you okay?\" I asked in Japanese, \"Where is the temple?\" The student walked with me all the way to the temple. I said \"Thank you very much\" in Japanese. It was a really good trip.",
+        "questions": [
+          {
+            "q": "ルーカスさんは {何|なに}で {京都|きょうと}へ {行|い}きましたか。",
+            "options": [
+              "しんかんせんで",
+              "バスで",
+              "ともだちの くるまで",
+              "ひこうきで"
+            ],
+            "answer": 0,
+            "why": "東京からしんかんせんで行きました. He went alone (ひとりで), so not in a friend’s car."
+          },
+          {
+            "q": "だれが ルーカスさんを たすけましたか。",
+            "options": [
+              "{駅|えき}の {人|ひと}",
+              "おてらの {人|ひと}",
+              "こうこうせい",
+              "ホテルの {人|ひと}"
+            ],
+            "answer": 2,
+            "why": "こうこうせいが「だいじょうぶですか」と言いました…いっしょにおてらまで歩いてくれました. The high school student walked him there."
+          }
+        ]
+      },
+      {
+        "label": "Information · a bus timetable",
+        "info": {
+          "title": "バス じこくひょう　さくら{駅|えき} → みどり{大学|だいがく}",
+          "head": [
+            "さくら{駅|えき}",
+            "みどり{大学|だいがく}"
+          ],
+          "rows": [
+            [
+              "7:10",
+              "7:35"
+            ],
+            [
+              "7:40",
+              "8:05"
+            ],
+            [
+              "8:10",
+              "8:35"
+            ],
+            [
+              "8:40",
+              "9:05"
+            ],
+            [
+              "9:10",
+              "9:35"
+            ]
+          ],
+          "notes": [
+            "・{土|ど}・{日|にち}は 8:10の バスは ありません。",
+            "・バスは 220{円|えん}です。"
+          ]
+        },
+        "en": "Bus timetable, Sakura Station → Midori University. Departs 7:10 arrives 7:35; 7:40→8:05; 8:10→8:35; 8:40→9:05; 9:10→9:35. On Saturday and Sunday there is no 8:10 bus. The bus costs ¥220.",
+        "questions": [
+          {
+            "q": "じゅぎょうは 9:00からです。8:45までに {大学|だいがく}に つきたいです。いちばん おそい バスは どれですか。",
+            "options": [
+              "7:10の バス",
+              "7:40の バス",
+              "8:10の バス",
+              "8:40の バス"
+            ],
+            "answer": 2,
+            "why": "The 8:10 bus arrives at 8:35, before 8:45. The 8:40 bus arrives at 9:05, which is too late."
+          },
+          {
+            "q": "{土曜日|どようび}の 8:00に {駅|えき}に つきました。つぎの バスは {何時|なんじ}ですか。",
+            "options": [
+              "8:10",
+              "8:40",
+              "9:10",
+              "7:40"
+            ],
+            "answer": 1,
+            "why": "On Saturday (土) there’s no 8:10 bus, so the next one is 8:40. That’s the trap!"
+          }
+        ]
+      }
+    ]
   }
 ]
