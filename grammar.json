@@ -9,7 +9,6 @@
           "id": "wa",
           "title": "は",
           "reading": "wa",
-          "covered": true,
           "gist": "Topic — \"as for…\"",
           "note": "Says what the sentence is about. Written は, said \"wa\".",
           "uses": [
@@ -36,7 +35,6 @@
           "id": "ga",
           "title": "が",
           "reading": "ga",
-          "covered": true,
           "gist": "Subject — \"the one that…\"",
           "note": "Points at who or what does / is something. Used with あります・います, すき, ほしい, and after question words (だれが, なにが).",
           "uses": [
@@ -69,7 +67,6 @@
           "id": "o",
           "title": "を",
           "reading": "o",
-          "covered": true,
           "gist": "Object — the thing the action is done to",
           "note": "Written を (wo), said \"o\".",
           "uses": [
@@ -96,7 +93,6 @@
           "id": "ka",
           "title": "か",
           "reading": "ka",
-          "covered": true,
           "gist": "Question — goes at the end",
           "note": "Turns a polite sentence into a question. No ? needed.",
           "uses": [
@@ -123,7 +119,6 @@
           "id": "ni",
           "title": "に",
           "reading": "ni",
-          "covered": true,
           "gist": "A point — where to, where something is, when, what for",
           "uses": [
             {
@@ -203,7 +198,6 @@
           "id": "he",
           "title": "へ",
           "reading": "e",
-          "covered": true,
           "gist": "Towards — the direction of movement",
           "note": "Written へ, said \"e\". Only with movement verbs: いきます, きます, かえります.",
           "uses": [
@@ -242,7 +236,6 @@
           "id": "de",
           "title": "で",
           "reading": "de",
-          "covered": true,
           "gist": "Where an action happens, or what you use",
           "uses": [
             {
@@ -286,7 +279,6 @@
           "id": "mo",
           "title": "も",
           "reading": "mo",
-          "covered": true,
           "gist": "Too / also",
           "note": "Six rules — the first is the one you'll use most.",
           "uses": [
@@ -400,7 +392,6 @@
           "id": "ne",
           "title": "ね",
           "reading": "ne",
-          "covered": true,
           "gist": "…, right? / isn't it?",
           "note": "You expect the listener to already know or agree — shared feelings, checking, agreeing.",
           "uses": [
@@ -439,7 +430,6 @@
           "id": "yo",
           "title": "よ",
           "reading": "yo",
-          "covered": true,
           "gist": "…, you know / I'm telling you",
           "note": "You're telling the listener something new — informing, reassuring, correcting, recommending.",
           "uses": [
@@ -487,7 +477,6 @@
           "id": "no",
           "title": "の",
           "reading": "no",
-          "covered": true,
           "gist": "Links two nouns — in A の B, B is the main thing and A describes it",
           "note": "Four rules. の only ever joins nouns.",
           "uses": [
@@ -579,7 +568,6 @@
           "id": "to",
           "title": "と",
           "reading": "to",
-          "covered": true,
           "gist": "Joins two things — \"and\" between nouns, \"with\" after a person",
           "uses": [
             {
@@ -667,7 +655,6 @@
           "id": "ya",
           "title": "や",
           "reading": "ya",
-          "covered": true,
           "gist": "X, Y, and so on — a list of examples",
           "note": "Nouns only. The particle (が, を…) goes after the whole list. Add など at the end for \"etc.\"",
           "uses": [
@@ -712,7 +699,6 @@
           "id": "kara",
           "title": "から",
           "reading": "kara",
-          "covered": true,
           "gist": "From — a starting point",
           "note": "Goes after the word: くじから, never からくじ.",
           "uses": [
@@ -825,7 +811,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497017
           ]
@@ -846,7 +831,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497018
           ]
@@ -887,7 +871,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1792888052153
           ]
@@ -895,7 +878,6 @@
         {
           "id": "kosoado",
           "title": "こ・そ・あ・ど words",
-          "covered": true,
           "gist": "this / that / that over there / which",
           "note": "こ = near me · そ = near you · あ = far from both of us · ど = question.",
           "uses": [
@@ -954,7 +936,6 @@
         {
           "id": "dareno",
           "title": "だれの + noun",
-          "covered": true,
           "gist": "Whose …?",
           "note": "Answer with person + の: わたしのです (it's mine), リースさんのです (it's Rhys's).",
           "uses": [
@@ -1003,7 +984,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1793313906808
           ]
@@ -1011,7 +991,6 @@
         {
           "id": "kudasai",
           "title": "〜を ください vs 〜を おねがいします",
-          "covered": true,
           "gist": "Please give me… vs I'd like…, please",
           "note": "ください is direct — “give me (a thing)”. おねがいします is softer and more polite (best for ordering), and also works for services and abstract things, and for accepting an offer. To ask someone to DO something, use 〜てください.",
           "uses": [
@@ -1083,7 +1062,6 @@
         {
           "id": "kara-because",
           "title": "〜から、〜 (because / so)",
-          "covered": true,
           "gist": "[reason] から、[result] — \"X, so Y\"",
           "note": "The reason comes first — the opposite order to English \"because\".",
           "uses": [
@@ -1150,7 +1128,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1792890306809
           ]
@@ -1182,7 +1159,6 @@
         {
           "id": "verb-groups",
           "title": "Verb groups: ru / u / irregular",
-          "covered": true,
           "gist": "How a verb changes depends on its group",
           "note": "ru-verbs end in an e or i sound + る: drop る, add ます (たべる → たべます). u-verbs: change the last u sound to i, add ます (のむ → のみます, はなす → はなします, かえる → かえります). Irregular: する → します, くる → きます. Watch out: かえる ends in -eru but is a u-verb.",
           "uses": [
@@ -1213,7 +1189,6 @@
         {
           "id": "masenka",
           "title": "〜ませんか",
-          "covered": true,
           "gist": "Won't you…? / Would you like to…? (invitation)",
           "note": "Turn the ません form into a question to invite someone. Accept with ええ、いいですね; turn it down softly with ちょっと…",
           "uses": [
@@ -1239,7 +1214,6 @@
         {
           "id": "frequency",
           "title": "How often: よく・ときどき・あまり・ぜんぜん",
-          "covered": true,
           "gist": "often / sometimes / not much / not at all",
           "note": "まいにち (every day), よく (often), たいてい (usually), ときどき (sometimes) go with a positive verb. あまり (not much) and ぜんぜん (not at all) need a negative verb.",
           "uses": [
@@ -1292,7 +1266,6 @@
               ]
             }
           ],
-          "covered": true,
           "note": "Present: ます / ません → Past: ました / ませんでした",
           "anki": [
             1791049497021
@@ -1339,7 +1312,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497029,
             1791049497030,
@@ -1393,7 +1365,6 @@
               ]
             }
           ],
-          "covered": true,
           "tip": "となり = two of the same kind side by side (people, buildings). よこ = beside, for anything.",
           "anki": [
             1792796575277,
@@ -1473,7 +1444,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497031,
             1791049497032,
@@ -1618,7 +1588,6 @@
             }
           ],
           "tip": "て turns into で after a voiced sound (ん, ぐ): のんで, およいで.",
-          "covered": true,
           "anki": [
             1794439561012,
             1794439561013,
@@ -1675,7 +1644,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497036
           ]
@@ -1701,7 +1669,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795391535648
           ]
@@ -1727,7 +1694,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795391535649
           ]
@@ -1748,7 +1714,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795391535650
           ]
@@ -1773,7 +1738,6 @@
               ]
             }
           ],
-          "covered": true,
           "note": "て form + います, with activity verbs (たべる, よむ, べんきょうする). いる conjugates like a ru-verb: います · いません · いました · いませんでした.",
           "anki": [
             1791049497037
@@ -1805,7 +1769,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795393325144
           ]
@@ -1836,7 +1799,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1793313874100
           ]
@@ -1892,7 +1854,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1793405995444
           ]
@@ -1923,7 +1884,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1793406454265
           ]
@@ -1954,7 +1914,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1793406712076
           ]
@@ -2047,7 +2006,6 @@
               ]
             }
           ],
-          "covered": true,
           "tip": "Casual: drop です. な-adjectives use だ / だった instead (しずかだ, しずかだった).",
           "anki": [
             1791049497038,
@@ -2084,7 +2042,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795393325145
           ]
@@ -2115,7 +2072,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795393325146
           ]
@@ -2141,7 +2097,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1795393325147,
             1791049497033
@@ -2192,7 +2147,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1791049497041,
             1794435831927
@@ -2219,7 +2173,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1794435831928
           ]
@@ -2256,7 +2209,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1794014603735
           ]
@@ -2297,7 +2249,6 @@
               ]
             }
           ],
-          "covered": true,
           "anki": [
             1794172534820
           ]

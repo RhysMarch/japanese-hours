@@ -157,7 +157,7 @@
     <div class="stat"><small>Days logged</small><b id="s-days">0</b></div>
     <a class="stat stat-link" href="kanji.html"><small>Kanji →</small><b id="s-kanji">–</b><small class="vstats" id="s-kanji-anki"></small></a>
     <a class="stat stat-link" href="vocab.html"><small>Vocab →</small><b id="s-vocab">–</b><small class="vstats" id="s-vocab-anki"></small></a>
-    <a class="stat stat-link stat-wide" href="grammar.html" title="Grammar points covered in lessons, out of roughly 80 for JLPT N5. The line below is from your Anki Grammar deck."><small>Grammar →</small><b id="s-grammar">–</b><div class="mini"><i id="s-grammar-bar"></i></div><small>of ~80 N5 points</small><small class="vstats" id="s-grammar-anki"></small></a>
+    <a class="stat stat-link stat-wide" href="grammar.html" title="Grammar points you've started in your Anki Grammar deck, out of roughly 80 for JLPT N5. Updated from Anki."><small>Grammar →</small><b id="s-grammar">–</b><div class="mini"><i id="s-grammar-bar"></i></div><small>of ~80 N5 points</small><small class="vstats" id="s-grammar-anki"></small></a>
   </div>
 
   <div class="card owner-only" hidden>
@@ -559,12 +559,12 @@ fetch('anki-stats.json?t=' + Date.now(), { cache: 'no-store' })
     }
   })
   .catch(() => {});
-// Grammar: points marked covered on the grammar page, against roughly 80 for JLPT N5
+// Grammar: points with at least one studied card in the Anki Grammar deck (anki-stats.json), against roughly 80 for JLPT N5
 const N5_GRAMMAR = 80;
-fetch('grammar.json?t=' + Date.now(), { cache: 'no-store' })
-  .then(r => r.ok ? r.json() : { sections: [] })
-  .then(g => {
-    const covered = g.sections.flatMap(s => s.items).filter(x => x.covered).length;
+fetch('anki-stats.json?t=' + Date.now(), { cache: 'no-store' })
+  .then(r => r.ok ? r.json() : {})
+  .then(st => {
+    const covered = (st.grammarCovered || []).length;
     $('s-grammar').textContent = covered;
     $('s-grammar-bar').style.width = Math.min(100, covered / N5_GRAMMAR * 100) + '%';
   })
