@@ -9,9 +9,10 @@
   :root {
     --bg: #faf7f2; --card: #ffffff; --ink: #1f1d1a; --muted: #77716a; --line: #e7e1d8;
     --accent: #c8102e; --accent-soft: #fbe9ec; --great: #2e8b57;
+    --strong: #2e8b57; --young: #d08a1e; --new: #b9b0a4;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20; --great: #4caf7a; }
+    :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20; --great: #4caf7a; --strong: #4caf7a; --young: #e0a040; --new: #5f5a52; }
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
@@ -42,6 +43,13 @@
   button.covered.off { color: var(--muted); border-color: var(--line); }
   button.covered.off:hover { color: var(--great); border-color: var(--great); }
   button.covered:disabled { opacity: .5; cursor: wait; }
+  .g.strong { border-left-color: var(--strong); }
+  .g.young { border-left-color: var(--young); }
+  .g.new { border-left-color: var(--new); }
+  .anki { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 1px 9px; border: 1px solid currentColor; }
+  .anki.strong { color: var(--strong); } .anki.young { color: var(--young); } .anki.new { color: var(--muted); }
+  .summary { font-size: 14px; margin: 10px 0 0; }
+  .summary b.strong { color: var(--strong); } .summary b.young { color: var(--young); }
   .g-note { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
   .use { margin-top: 12px; }
   .use-label { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
@@ -93,6 +101,11 @@ function itemText(it) {
     ...it.uses.flatMap(u => [u.label, u.note, ...u.examples.flatMap(e => [plain(e.jp), plain(e.kj), e.en])])].join(' ').toLowerCase();
 }
 
+// Anki state per point (strong / young / new) from anki-stats.json: the weakest of the point's cards in the Grammar deck
+let ankiState = {}, ankiUpdated = '';
+const ANKI_TIP = { strong: 'All its Anki cards have a review interval of 3+ weeks', young: 'Studied in Anki, interval under 3 weeks', new: 'At least one of its Anki cards is not studied yet' };
+const ankiTag = it => ankiState[it.id] ? `<span class="anki ${ankiState[it.id]}" title="${ANKI_TIP[ankiState[it.id]]} (${(it.anki || []).length} card${(it.anki || []).length === 1 ? '' : 's'}). Updated ${ankiUpdated}.">${ankiState[it.id][0].toUpperCase() + ankiState[it.id].slice(1)}</span>` : '';
+
 function render() {
   const q = $('q').value.trim().toLowerCase();
   $('jump').innerHTML = data.sections.map(s => s.items.map(it =>
@@ -104,11 +117,12 @@ function render() {
     return `<section class="${s.id}">
       <h2>${esc(s.title)}</h2><p class="intro muted">${esc(s.intro)}</p>
       ${items.map(it => `
-        <article class="g" id="${it.id}">
+        <article class="g ${ankiState[it.id] || ''}" id="${it.id}">
           <div class="g-head">
             <span class="g-title" lang="ja">${esc(it.title)}</span>
             ${it.reading ? `<span class="g-reading">${esc(it.reading)}</span>` : ''}
             <span class="g-gist">${esc(it.gist)}</span>
+            ${ankiTag(it)}
             ${token ? `<button class="covered${it.covered ? '' : ' off'}" data-id="${esc(it.id)}" title="Click to ${it.covered ? 'untick' : 'mark as covered'}">${it.covered ? '✓ Covered' : '+ Mark covered'}</button>`
               : it.covered ? '<span class="covered" title="Covered in your lessons">✓ Covered</span>' : ''}
           </div>
@@ -125,7 +139,9 @@ function render() {
         </article>`).join('')}
     </section>`;
   }).join('');
-  $('content').innerHTML = html || '<p class="empty">Nothing matches.</p>';
+  const all = data.sections.flatMap(s => s.items), n = k => all.filter(it => ankiState[it.id] === k).length;
+  $('content').innerHTML = (Object.keys(ankiState).length ? `<p class="summary muted">From Anki: <b class="strong">${n('strong')}</b> strong · <b class="young">${n('young')}</b> young · <b>${n('new')}</b> new · updated ${esc(ankiUpdated)}</p>` : '')
+    + (html || '<p class="empty">Nothing matches.</p>');
 }
 
 $('q').addEventListener('input', render);
@@ -145,9 +161,11 @@ $('content').addEventListener('click', async ev => {
     render();
   } catch (e) { btn.disabled = false; alert(e.message); }
 });
-fetch('grammar.json?t=' + Date.now(), { cache: 'no-store' })
-  .then(r => r.json())
-  .then(d => { data = d; render(); if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); })
+Promise.all([
+  fetch('grammar.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()),
+  fetch('anki-stats.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+])
+  .then(([d, st]) => { data = d; ankiState = st.grammarState || {}; ankiUpdated = st.updated || ''; render(); if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); })
   .catch(() => { $('content').innerHTML = '<p class="empty">Couldn\'t load grammar.</p>'; });
 </script>
 </body>

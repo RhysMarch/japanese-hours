@@ -27,6 +27,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049669195
           ]
         },
         {
@@ -57,7 +60,10 @@
               ]
             }
           ],
-          "tip": "は vs が: は = \"talking about X…\", が = \"it's X (that…)\". Question words always take が, never は."
+          "tip": "は vs が: は = \"talking about X…\", が = \"it's X (that…)\". Question words always take が, never は.",
+          "anki": [
+            1791049669196
+          ]
         },
         {
           "id": "o",
@@ -81,6 +87,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497024
           ]
         },
         {
@@ -105,6 +114,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497019
           ]
         },
         {
@@ -181,6 +193,10 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497027,
+            1791049497028
           ]
         },
         {
@@ -217,7 +233,10 @@
               ]
             }
           ],
-          "tip": "へ can only replace に's destination use — not existence, time or purpose. With も: へも. When in doubt, use に."
+          "tip": "へ can only replace に's destination use — not existence, time or purpose. With も: へも. When in doubt, use に.",
+          "anki": [
+            1791837583225
+          ]
         },
         {
           "id": "de",
@@ -257,7 +276,11 @@
               ]
             }
           ],
-          "tip": "に vs で for places: に = where something IS or where you GO. で = where you DO something."
+          "tip": "に vs で for places: に = where something IS or where you GO. で = where you DO something.",
+          "anki": [
+            1791049497025,
+            1791049497026
+          ]
         },
         {
           "id": "mo",
@@ -362,6 +385,15 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791566609596,
+            1791570088774,
+            1791570088775,
+            1791570088776,
+            1791570088777,
+            1791652880825,
+            1791570651415
           ]
         },
         {
@@ -397,7 +429,11 @@
               ]
             }
           ],
-          "tip": "か is a real question; ね expects a \"yes\". Don't use ね for things the listener can't know."
+          "tip": "か is a real question; ね expects a \"yes\". Don't use ね for things the listener can't know.",
+          "anki": [
+            1791310055187,
+            1791837583228
+          ]
         },
         {
           "id": "yo",
@@ -442,7 +478,10 @@
               ]
             }
           ],
-          "tip": "ね vs よ: ね = we both already feel this (agreement). よ = I'm telling you something you might not know. Don't overuse よ — it can sound pushy."
+          "tip": "ね vs よ: ね = we both already feel this (agreement). よ = I'm telling you something you might not know. Don't overuse よ — it can sound pushy.",
+          "anki": [
+            1791310055188
+          ]
         },
         {
           "id": "no",
@@ -527,7 +566,14 @@
               ]
             }
           ],
-          "tip": "Common mistake: no の with adjectives. \"A fun game\" is たのしい ゲーム, not たのしいの ゲーム."
+          "tip": "Common mistake: no の with adjectives. \"A fun game\" is たのしい ゲーム, not たのしいの ゲーム.",
+          "anki": [
+            1791049497022,
+            1791652375316,
+            1791652375317,
+            1791652375318,
+            1791652375319
+          ]
         },
         {
           "id": "to",
@@ -610,6 +656,11 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497023,
+            1791652880823,
+            1791652880824
           ]
         },
         {
@@ -651,7 +702,11 @@
               ]
             }
           ],
-          "tip": "や can't mean \"with\": ともだちと いきます, never ともだちや."
+          "tip": "や can't mean \"with\": ともだちと いきます, never ともだちや.",
+          "anki": [
+            1791837583226,
+            1791837583227
+          ]
         },
         {
           "id": "kara",
@@ -723,7 +778,10 @@
               ]
             }
           ],
-          "tip": "After a whole sentence, から means \"because\" — see 〜から under Patterns."
+          "tip": "After a whole sentence, から means \"because\" — see 〜から under Patterns.",
+          "anki": [
+            1792104891307
+          ]
         },
         {
           "id": "made",
@@ -740,6 +798,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497034
           ]
         }
       ]
@@ -764,7 +825,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497017
+          ]
         },
         {
           "id": "janai",
@@ -782,7 +846,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497018
+          ]
         },
         {
           "id": "deshita",
@@ -820,7 +887,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1792888052153
+          ]
         },
         {
           "id": "kosoado",
@@ -874,6 +944,11 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791566609592,
+            1791566609593,
+            1791566609594
           ]
         },
         {
@@ -892,6 +967,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791566609595
           ]
         },
         {
@@ -925,7 +1003,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1793313906808
+          ]
         },
         {
           "id": "kudasai",
@@ -994,6 +1075,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791566894342
           ]
         },
         {
@@ -1034,7 +1118,11 @@
               ]
             }
           ],
-          "tip": "Casual speech uses plain forms: さむいから (no です). ので also means \"because\" — softer and more polite, good for explaining yourself."
+          "tip": "Casual speech uses plain forms: さむいから (no です). ので also means \"because\" — softer and more polite, good for explaining yourself.",
+          "anki": [
+            1792104891308,
+            1792104891309
+          ]
         },
         {
           "id": "ga-but",
@@ -1062,7 +1150,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1792890306809
+          ]
         },
         {
           "id": "masu",
@@ -1083,6 +1174,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497020
           ]
         },
         {
@@ -1111,6 +1205,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1796078465544
           ]
         },
         {
@@ -1134,6 +1231,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1796078465542
           ]
         },
         {
@@ -1167,6 +1267,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1796078465543
           ]
         },
         {
@@ -1190,7 +1293,10 @@
             }
           ],
           "covered": true,
-          "note": "Present: ます / ません → Past: ました / ませんでした"
+          "note": "Present: ます / ません → Past: ました / ませんでした",
+          "anki": [
+            1791049497021
+          ]
         },
         {
           "id": "aru-iru",
@@ -1233,7 +1339,12 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497029,
+            1791049497030,
+            1794174751936
+          ]
         },
         {
           "id": "location",
@@ -1283,7 +1394,11 @@
             }
           ],
           "covered": true,
-          "tip": "となり = two of the same kind side by side (people, buildings). よこ = beside, for anything."
+          "tip": "となり = two of the same kind side by side (people, buildings). よこ = beside, for anything.",
+          "anki": [
+            1792796575277,
+            1794174751935
+          ]
         },
         {
           "id": "suki",
@@ -1358,7 +1473,15 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497031,
+            1791049497032,
+            1794435831923,
+            1794435831924,
+            1794435831925,
+            1794435831926
+          ]
         },
         {
           "id": "tai",
@@ -1375,6 +1498,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497035
           ]
         },
         {
@@ -1492,7 +1618,41 @@
             }
           ],
           "tip": "て turns into で after a voiced sound (ん, ぐ): のんで, およいで.",
-          "covered": true
+          "covered": true,
+          "anki": [
+            1794439561012,
+            1794439561013,
+            1794439561014,
+            1794439561015,
+            1794439561016,
+            1794439561017,
+            1794439561018,
+            1794439561019,
+            1794439561020,
+            1794439561021,
+            1794439561022,
+            1794439561023,
+            1794439561024,
+            1794439561025,
+            1794439561026,
+            1794439561027,
+            1794439561028,
+            1794439561029,
+            1794439561030,
+            1794439561031,
+            1794439561032,
+            1794439561033,
+            1794781677033,
+            1794781677034,
+            1794781677035,
+            1794781677036,
+            1794781677037,
+            1794781677038,
+            1794781677039,
+            1794781677040,
+            1794781677041,
+            1794781677042
+          ]
         },
         {
           "id": "tekudasai",
@@ -1515,7 +1675,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497036
+          ]
         },
         {
           "id": "telink",
@@ -1538,7 +1701,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795391535648
+          ]
         },
         {
           "id": "temoii",
@@ -1561,7 +1727,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795391535649
+          ]
         },
         {
           "id": "tewaikemasen",
@@ -1579,7 +1748,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795391535650
+          ]
         },
         {
           "id": "teimasu",
@@ -1602,7 +1774,10 @@
             }
           ],
           "covered": true,
-          "note": "て form + います, with activity verbs (たべる, よむ, べんきょうする). いる conjugates like a ru-verb: います · いません · いました · いませんでした."
+          "note": "て form + います, with activity verbs (たべる, よむ, べんきょうする). いる conjugates like a ru-verb: います · いません · いました · いませんでした.",
+          "anki": [
+            1791049497037
+          ]
         },
         {
           "id": "teimasu-result",
@@ -1630,7 +1805,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795393325144
+          ]
         },
         {
           "id": "jikan",
@@ -1658,7 +1836,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1793313874100
+          ]
         },
         {
           "id": "years",
@@ -1680,6 +1861,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791568442990
           ]
         },
         {
@@ -1708,7 +1892,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1793405995444
+          ]
         },
         {
           "id": "donna",
@@ -1736,7 +1923,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1793406454265
+          ]
         },
         {
           "id": "doudesuka",
@@ -1764,7 +1954,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1793406712076
+          ]
         },
         {
           "id": "adj",
@@ -1855,7 +2048,20 @@
             }
           ],
           "covered": true,
-          "tip": "Casual: drop です. な-adjectives use だ / だった instead (しずかだ, しずかだった)."
+          "tip": "Casual: drop です. な-adjectives use だ / だった instead (しずかだ, しずかだった).",
+          "anki": [
+            1791049497038,
+            1791049497039,
+            1794177717661,
+            1794177717662,
+            1794177717663,
+            1794177717664,
+            1794435831919,
+            1794435831920,
+            1794435831921,
+            1794435831922,
+            1794618948823
+          ]
         },
         {
           "id": "body-ga",
@@ -1878,7 +2084,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795393325145
+          ]
         },
         {
           "id": "adj-te",
@@ -1906,7 +2115,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795393325146
+          ]
         },
         {
           "id": "stem-ni-iku",
@@ -1929,7 +2141,11 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1795393325147,
+            1791049497033
+          ]
         },
         {
           "id": "yori",
@@ -1945,6 +2161,9 @@
                 }
               ]
             }
+          ],
+          "anki": [
+            1791049497040
           ]
         },
         {
@@ -1973,7 +2192,11 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1791049497041,
+            1794435831927
+          ]
         },
         {
           "id": "counters",
@@ -1996,7 +2219,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1794435831928
+          ]
         },
         {
           "id": "quote-to",
@@ -2030,7 +2256,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1794014603735
+          ]
         },
         {
           "id": "dates",
@@ -2068,7 +2297,10 @@
               ]
             }
           ],
-          "covered": true
+          "covered": true,
+          "anki": [
+            1794172534820
+          ]
         }
       ]
     }
