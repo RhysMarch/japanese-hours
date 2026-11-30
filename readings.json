@@ -409,6 +409,206 @@
     ]
   },
   {
+    "id": "konbini-no-arubaito",
+    "title": "コンビニのアルバイト",
+    "en": "My Convenience Store Job",
+    "author": "マリア",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-11-30",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}はアメリカ{人|じん}の{留学生|りゅうがくせい}です。{今|いま}、{大阪|おおさか}の{大学|だいがく}で{日本語|にほんご}を{勉強|べんきょう}しています。{先月|せんげつ}から、{駅|えき}の{近|ちか}くのコンビニでアルバイトをしています。",
+        "en": "I'm an exchange student from America. I'm studying Japanese at a university in Osaka now. Since last month, I've been working part-time at a convenience store near the station."
+      },
+      {
+        "jp": "{仕事|しごと}は{夜|よる}の{六時|ろくじ}から{十時|じゅうじ}までです。{店長|てんちょう}の{山田|やまだ}さんはちょっとこわいですが、とても{親切|しんせつ}な{人|ひと}です。",
+        "en": "My shift is from 6 to 10 in the evening. The manager, Mr Yamada, is a bit scary, but he's a really kind person."
+      },
+      {
+        "jp": "{最初|さいしょ}の{日|ひ}は{大変|たいへん}でした。お{客|きゃく}さんに「いらっしゃいませ」と{言|い}います。でも、{私|わたし}の{声|こえ}は{小|ちい}さかったです。{山田|やまだ}さんは「マリアさん、{声|こえ}が{小|ちい}さいよ。{大|おお}きい{声|こえ}で{言|い}って」と{言|い}いました。",
+        "en": "The first day was hard. You say \"Irasshaimase\" to the customers. But my voice was quiet. Mr Yamada said, \"Maria, your voice is too quiet. Say it in a loud voice.\""
+      },
+      {
+        "jp": "レジでは、{店員|てんいん}がお{客|きゃく}さんにいろいろ{聞|き}きます。「お{弁当|べんとう}、{温|あたた}めますか。」「{袋|ふくろ}はいりますか。」でも、お{客|きゃく}さんの{答|こた}えは{速|はや}くて、{最初|さいしょ}はぜんぜんわかりませんでした。",
+        "en": "At the register, staff ask customers all sorts of things. \"Shall I heat up your bento?\" \"Do you need a bag?\" But the customers answer fast, and at first I didn't understand at all."
+      },
+      {
+        "jp": "ある{日|ひ}、おじいさんが{来|き}ました。おじいさんは{毎晩|まいばん}{同|おな}じお{弁当|べんとう}と{温|あたた}かいお{茶|ちゃ}を{買|か}います。その{日|ひ}、おじいさんは{私|わたし}に「{日本語|にほんご}が{上手|じょうず}ですね」と{言|い}いました。とてもうれしかったです。",
+        "en": "One day, an old man came in. Every night he buys the same bento and a hot tea. That day, he said to me, \"Your Japanese is good.\" I was really happy."
+      },
+      {
+        "jp": "{今|いま}は、レジの{日本語|にほんご}がほとんどわかります。{山田|やまだ}さんも「マリアさん、{声|こえ}が{大|おお}きくて、いいね」と{言|い}っていました。",
+        "en": "Now I understand almost all the register Japanese. Mr Yamada said, \"Maria, your voice is nice and loud. Good.\""
+      },
+      {
+        "jp": "アルバイトは{大変|たいへん}ですが、{毎日|まいにち}{日本語|にほんご}を{使|つか}いますから、いい{練習|れんしゅう}だと{思|おも}います。{仕事|しごと}の{後|あと}で、ときどき{山田|やまだ}さんと{店|みせ}の{前|まえ}でアイスを{食|た}べます。それも{楽|たの}しいです。",
+        "en": "The job is hard work, but I use Japanese every day, so I think it's good practice. After work, Mr Yamada and I sometimes eat ice cream in front of the shop. That's fun too."
+      }
+    ],
+    "words": [
+      {
+        "w": "留学生",
+        "k": "りゅうがくせい",
+        "en": "exchange student"
+      },
+      {
+        "w": "店長",
+        "k": "てんちょう",
+        "en": "store manager"
+      },
+      {
+        "w": "お客さん",
+        "k": "おきゃくさん",
+        "en": "customer"
+      },
+      {
+        "w": "店員",
+        "k": "てんいん",
+        "en": "shop staff"
+      },
+      {
+        "w": "弁当",
+        "k": "べんとう",
+        "en": "boxed lunch"
+      },
+      {
+        "w": "温める",
+        "k": "あたためる",
+        "en": "to heat up"
+      },
+      {
+        "w": "袋",
+        "k": "ふくろ",
+        "en": "bag"
+      },
+      {
+        "w": "最初",
+        "k": "さいしょ",
+        "en": "the first / at first"
+      }
+    ],
+    "questions": [
+      {
+        "q": "マリアさんはどこでアルバイトをしていますか。",
+        "a": "{駅|えき}の{近|ちか}くのコンビニです。"
+      },
+      {
+        "q": "{仕事|しごと}は{何時|なんじ}から{何時|なんじ}までですか。",
+        "a": "{夜|よる}の{六時|ろくじ}から{十時|じゅうじ}までです。"
+      },
+      {
+        "q": "{最初|さいしょ}の{日|ひ}、{山田|やまだ}さんは{何|なん}と{言|い}いましたか。",
+        "a": "「{声|こえ}が{小|ちい}さいよ。{大|おお}きい{声|こえ}で{言|い}って」と{言|い}いました。"
+      },
+      {
+        "q": "おじいさんは{毎晩|まいばん}{何|なに}を{買|か}いますか。",
+        "a": "お{弁当|べんとう}と{温|あたた}かいお{茶|ちゃ}です。"
+      },
+      {
+        "q": "どうしてアルバイトはいい{練習|れんしゅう}ですか。",
+        "a": "{毎日|まいにち}{日本語|にほんご}を{使|つか}いますから。"
+      }
+    ]
+  },
+  {
+    "id": "nihongo-no-benkyou",
+    "title": "{日本語|にほんご}の{勉強|べんきょう}",
+    "en": "Studying Japanese",
+    "author": "トム",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-11-30",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}は{三ヶ月|さんかげつ}{前|まえ}に{日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めました。{毎朝|まいあさ}、コーヒーを{飲|の}んで、アプリで{単語|たんご}のカードを{見|み}ます。{一日|いちにち}に{十|じゅう}ぐらい{新|あたら}しい{単語|たんご}を{覚|おぼ}えます。",
+        "en": "I started studying Japanese three months ago. Every morning, I drink coffee and look at word cards in an app. I learn about ten new words a day."
+      },
+      {
+        "jp": "{漢字|かんじ}はとても{難|むずか}しいです。{今|いま}、{漢字|かんじ}を{二百|にひゃく}ぐらい{知|し}っています。でも、{西|にし}と{四|よん}、{午|ご}と{牛|うし}はよく{間違|まちが}えます。{友|とも}だちのけんさんは「{大丈夫|だいじょうぶ}だよ。ゆっくり{覚|おぼ}えて」と{言|い}っていました。",
+        "en": "Kanji are really hard. I know about two hundred kanji now. But I often mix up 西 and 四, and 午 and 牛. My friend Ken said, \"It's fine. Learn them slowly.\""
+      },
+      {
+        "jp": "{週末|しゅうまつ}は、{好|す}きなアニメの{映画|えいが}を{日本語|にほんご}の{字幕|じまく}で{見|み}ます。{話|はなし}はもう{知|し}っていますから、{日本語|にほんご}をよく{聞|き}きます。「いいね」や「{無理|むり}」や「まじで？」は、もうわかります！",
+        "en": "At weekends, I watch my favourite anime films with Japanese subtitles. I already know the story, so I listen carefully to the Japanese. I can already understand \"iine\", \"muri\" and \"maji de?\"!"
+      },
+      {
+        "jp": "この{!間|あいだ}、{教科書|きょうかしょ}の{読|よ}み{物|もの}を{読|よ}みました。{日本|にほん}の{会社員|かいしゃいん}の{話|はなし}でした。{長|なが}くて{難|むずか}しかったですが、ほとんどわかりました。{頭|あたま}がちょっと{疲|つか}れましたが、{本当|ほんとう}にうれしかったです。",
+        "en": "The other day, I read a reading passage in my textbook. It was about Japanese office workers. It was long and difficult, but I understood almost all of it. My head got a bit tired, but I was really happy."
+      },
+      {
+        "jp": "{今|いま}は{毎日|まいにち}{少|すこ}し{読|よ}みます。{読|よ}むのが{大好|だいす}きです。わからない{言葉|ことば}がたくさんありますが、{全部|ぜんぶ}は{調|しら}べません。{二|ふた}つか{三|みっ}つだけです。",
+        "en": "Now I read a little every day. I love reading. There are lots of words I don't know, but I don't look them all up. Just two or three."
+      },
+      {
+        "jp": "けんさんは「{三ヶ月|さんかげつ}でそれはすごいよ」と{言|い}いました。{来年|らいねん}、{日本|にほん}に{行|い}きます。そのときは、{日本語|にほんご}でたくさん{話|はな}しますよ！",
+        "en": "Ken said, \"That's amazing for three months.\" Next year, I'm going to Japan. When I do, I'll talk lots in Japanese!"
+      }
+    ],
+    "words": [
+      {
+        "w": "〜ヶ月",
+        "k": "かげつ",
+        "en": "… months (length of time)"
+      },
+      {
+        "w": "始める",
+        "k": "はじめる",
+        "en": "to start"
+      },
+      {
+        "w": "単語",
+        "k": "たんご",
+        "en": "word (vocab)"
+      },
+      {
+        "w": "覚える",
+        "k": "おぼえる",
+        "en": "to memorise / learn"
+      },
+      {
+        "w": "間違える",
+        "k": "まちがえる",
+        "en": "to mix up / get wrong"
+      },
+      {
+        "w": "字幕",
+        "k": "じまく",
+        "en": "subtitles"
+      },
+      {
+        "w": "言葉",
+        "k": "ことば",
+        "en": "word / language"
+      },
+      {
+        "w": "調べる",
+        "k": "しらべる",
+        "en": "to look up"
+      }
+    ],
+    "questions": [
+      {
+        "q": "トムさんはいつ{日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めましたか。",
+        "a": "{三ヶ月|さんかげつ}{前|まえ}です。"
+      },
+      {
+        "q": "トムさんは{毎朝|まいあさ}{何|なに}をしますか。",
+        "a": "コーヒーを{飲|の}んで、アプリで{単語|たんご}のカードを{見|み}ます。"
+      },
+      {
+        "q": "トムさんはどの{漢字|かんじ}をよく{間違|まちが}えますか。",
+        "a": "{西|にし}と{四|よん}、{午|ご}と{牛|うし}です。"
+      },
+      {
+        "q": "{週末|しゅうまつ}に{何|なに}を{見|み}ますか。",
+        "a": "{好|す}きなアニメの{映画|えいが}を{日本語|にほんご}の{字幕|じまく}で{見|み}ます。"
+      },
+      {
+        "q": "わからない{言葉|ことば}を{全部|ぜんぶ}{調|しら}べますか。",
+        "a": "いいえ、{二|ふた}つか{三|みっ}つだけです。"
+      }
+    ]
+  },
+  {
     "id": "jlpt-n5-set-1",
     "type": "jlpt",
     "title": "{読解|どっかい}　れんしゅう　1",
