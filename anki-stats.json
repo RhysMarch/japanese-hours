@@ -7,7 +7,7 @@
   },
   "kanji": {
     "strong": 74,
-    "young": 131,
+    "young": 132,
     "new": 10
   },
   "kanjiState": {
@@ -68,6 +68,7 @@
     "誰": "young",
     "開": "young",
     "閉": "young",
+    "間": "young",
     "聞": "strong",
     "発": "young",
     "者": "young",
