@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JLPT Practice</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23c8102e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf7f2; --card: #ffffff; --ink: #1f1d1a; --muted: #77716a; --line: #e7e1d8;
+    --accent: #c8102e; --accent-soft: #fbe9ec;
+    --paper: #fffdf7; --paper-ink: #2a2620; --rule: #e9e2d2; --margin: #f0c9cf; --furi: #8a8378; --done: #2f8a57;
+    --jlpt: #2f6f9f; --jlpt-soft: #e6eff7; --done-soft: #e5f3ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161513; --card: #201f1c; --ink: #eeeae4; --muted: #9a948b; --line: #33302b; --accent-soft: #3a1b20;
+      --paper: #23211d; --paper-ink: #e8e2d5; --rule: #2f2c26; --margin: #4a2a2f; --furi: #a39b8e; --done: #4fae78;
+      --jlpt: #5a9bd0; --jlpt-soft: #1c2a36; --done-soft: #1a2e22; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  a { color: var(--accent); }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: .5px; }
+  h1 span { color: var(--accent); }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .muted { color: var(--muted); }
+  .jp { font-family: "UD Digi Kyokasho N-R", "UD デジタル 教科書体 N-R", "Klee One", "Yu Mincho", serif; }
+  u { text-decoration-thickness: 1.5px; text-underline-offset: .25em; }
+
+  /* list of sets */
+  .sec { margin-bottom: 28px; }
+  .sec h2 { font-size: 20px; margin: 0 0 2px; }
+  .sec h2 .jp { color: var(--jlpt); margin-right: 8px; }
+  .sec .real { font-size: 14px; margin: 0 0 10px; }
+  .list { display: grid; gap: 10px; }
+  .item { display: block; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--jlpt); border-radius: 10px; padding: 12px 16px; color: inherit; text-decoration: none; }
+  .item:hover { border-color: var(--jlpt); }
+  .item .t { font-size: 22px; }
+  .item .s { color: var(--muted); font-size: 14px; }
+  .item.tried { border-left-color: var(--done); }
+  .empty { font-size: 14px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #fff; background: var(--jlpt); border-radius: 4px; padding: 1px 7px; margin-right: 8px; vertical-align: middle; font-family: system-ui, sans-serif; }
+  .score-tag { float: right; font-size: 13px; color: var(--done); border: 1px solid currentColor; border-radius: 999px; padding: 1px 10px; margin-left: 6px; }
+
+  /* controls */
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 0 0 14px; font-size: 14px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
+  .seg button { font: inherit; font-size: 13px; border: none; background: none; color: var(--ink); padding: 4px 12px; cursor: pointer; }
+  .seg button.on { background: var(--ink); color: var(--bg); }
+  .back { text-decoration: none; }
+  .btn { font: inherit; font-size: 15px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 18px; cursor: pointer; }
+  .btn.on { background: var(--done); border-color: var(--done); color: #fff; }
+  .btn:disabled { opacity: .5; cursor: default; }
+
+  /* a set */
+  .paper { --fs: 22px; background: var(--paper); color: var(--paper-ink); border-radius: 4px; position: relative;
+    box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06); padding: 26px 40px 26px 64px; }
+  .paper::before { content: ""; position: absolute; top: 0; bottom: 0; left: 44px; border-left: 2px solid var(--margin); }
+  ruby rt { font-size: .5em; color: var(--furi); letter-spacing: 0; }
+  .j-intro { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+  .j-intro .t { font-size: 22px; }
+  .j-timer { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .j-timer.over { color: var(--accent); }
+  .j-item { margin-bottom: 22px; }
+  .j-label { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--jlpt); text-transform: uppercase; margin-bottom: 6px; }
+  .j-part { font-size: 17px; line-height: 2; margin-bottom: 4px; }
+  .j-text { font-size: var(--fs); line-height: 2.1; }
+  .j-text p { margin: 0; }
+  .j-text .sign { text-align: right; }
+  .j-info h3 { text-align: center; font-size: calc(var(--fs) * 1.1); margin: 0 0 10px; }
+  .j-info table { border-collapse: collapse; margin: 0 auto 10px; font-size: calc(var(--fs) * .85); }
+  .j-info td, .j-info th { border: 1px solid var(--rule); padding: 4px 12px; text-align: center; }
+  .j-info th { background: var(--bg); font-weight: 600; }
+  .j-info .note { font-size: calc(var(--fs) * .8); line-height: 1.9; }
+  .j-q { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin-top: 10px; }
+  .j-q .qt { font-size: 18px; line-height: 2; margin-bottom: 6px; }
+  .j-q .qn { font-family: system-ui, sans-serif; font-weight: 700; color: var(--jlpt); margin-right: 6px; }
+  .opts { display: grid; gap: 6px; }
+  .opts.row4 { grid-template-columns: repeat(4, 1fr); }
+  .opts.row3 { grid-template-columns: repeat(3, 1fr); }
+  .opt { font: inherit; font-size: 17px; text-align: left; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px; padding: 6px 12px; cursor: pointer; line-height: 1.9; }
+  .opt .n { display: inline-block; width: 1.6em; color: var(--muted); font-family: system-ui, sans-serif; }
+  .opt:hover { border-color: var(--jlpt); }
+  .opt.sel { border-color: var(--jlpt); background: var(--jlpt-soft); }
+  .opt.right { border-color: var(--done); background: var(--done-soft); }
+  .opt.wrong { border-color: var(--accent); background: var(--accent-soft); }
+  .checked .opt { cursor: default; }
+  .why { font-size: 14px; margin-top: 8px; color: var(--muted); }
+  .why b { color: var(--ink); }
+  .j-en { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .j-score { text-align: center; font-size: 18px; margin: 4px 0 0; }
+  .j-score b { font-size: 26px; }
+  .j-hist { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .j-hist b { color: var(--jlpt); }
+  .j-actions { text-align: center; margin-top: 18px; display: flex; gap: 10px; justify-content: center; }
+
+  /* listening */
+  .play { font: inherit; font-size: 14px; font-weight: 600; border: 1px solid var(--jlpt); color: var(--jlpt); background: var(--card); border-radius: 999px; padding: 4px 14px; cursor: pointer; margin-bottom: 8px; }
+  .play.playing { background: var(--jlpt); color: #fff; }
+  .play:disabled { opacity: .5; cursor: default; }
+  .scene { font-size: 15px; color: var(--muted); margin-bottom: 6px; }
+  .script { font-size: 16px; line-height: 2; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .script .who { display: inline-block; min-width: 3.2em; font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); }
+  .warn { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; font-size: 14px; margin-bottom: 12px; }
+  @media (max-width: 600px) {
+    .paper { padding: 20px 18px 22px 30px; }
+    .paper::before { left: 18px; }
+    .opts.row4 { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><span>試験</span> JLPT</h1>
+    <div class="row">
+      <a href="./">Hours</a>
+      <a href="kanji.html">Kanji</a>
+      <a href="vocab.html">Vocab</a>
+      <a href="grammar.html">Grammar</a>
+      <a href="reading.html">Reading</a>
+    </div>
+  </header>
+  <div id="content"><p class="muted">Loading…</p></div>
+</main>
+
+<script src="github.js?v=20261003b"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pref = {
+  get(k, d) { try { return localStorage.getItem('jlpt.' + k) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('jlpt.' + k, v); } catch {} },
+};
+const token = store.get(TOKEN_KEY);
+
+// Sections in the order of the real test
+const SECTIONS = [
+  { key: 'vocab', jp: '文字・語彙', en: 'Vocabulary', real: 'Real N5: about 21 questions in 20–25 minutes. Kanji readings, writing words, fill the blank, same meaning.' },
+  { key: 'grammar', jp: '文法', en: 'Grammar', real: 'Real N5: about 16 questions, then the reading, all in one 40–50 minute section.' },
+  { key: 'reading', jp: '読解', en: 'Reading', real: 'Real N5: about 6 questions at the end of the grammar section. Leave yourself 15–20 minutes.' },
+  { key: 'listening', jp: '聴解', en: 'Listening', real: 'Real N5: about 24 clips in 30 minutes, each played once through speakers. These sets are half size.' },
+];
+
+// Attempts: { setId: [{ date, score, total, secs }] } in jlpt-attempts.json (synced via GitHub when signed in), copied in localStorage
+const ATTEMPTS = 'jlpt-attempts.json';
+let sets = [], known = new Set(), attempts = {};
+try { attempts = JSON.parse(pref.get('attempts', '{}')) || {}; } catch {}
+const tries = id => attempts[id] || [];
+const best = id => tries(id).reduce((b, a) => !b || a.score / a.total > b.score / b.total ? a : b, null);
+const shortDate = d => new Date(d + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+async function recordAttempt(id, a) {
+  (attempts[id] ||= []).push(a); pref.set('attempts', JSON.stringify(attempts));
+  if (!token) return;
+  try { attempts = await ghWrite(ATTEMPTS, d => { (d[id] ||= []).push(a); return d; }, `JLPT ${id}: ${a.score}/${a.total}`, token); pref.set('attempts', JSON.stringify(attempts)); }
+  catch (e) { console.warn('Could not sync attempt:', e.message); }
+}
+
+let furi = pref.get('furi', 'unknown');   // unknown | all | off
+let size = +pref.get('size', 22);
+let mode = pref.get('mode', 'exam');      // listening: exam (each clip once) | practice (replay)
+let rate = +pref.get('rate', 0.95);
+
+// {漢字|かな} → ruby, {!漢字|かな} = always show. [text] = underlined (the word a question asks about).
+function rubyText(s) {
+  return esc(s).replace(/\{(!?)([^|{}]+)\|([^{}]+)\}/g, (_, force, base, kana) => {
+    const unknown = force || [...base].some(c => /[一-鿿]/.test(c) && !known.has(c));
+    const show = furi === 'all' || (furi === 'unknown' && unknown);
+    return show ? `<ruby>${base}<rt>${kana}</rt></ruby>` : base;
+  }).replace(/\[([^\[\]]+)\]/g, '<u>$1</u>');
+}
+const strip = s => s.replace(/\{!?([^|{}]+)\|[^{}]+\}/g, '$1');
+const total = r => r.items.reduce((a, it) => a + it.questions.length, 0);
+
+function seg(name, value, options) {
+  return `<span class="seg" data-name="${name}">${options.map(([v, label]) =>
+    `<button type="button" data-v="${v}" class="${String(value) === String(v) ? 'on' : ''}">${label}</button>`).join('')}</span>`;
+}
+
+function renderList() {
+  $('content').innerHTML = `<p class="muted" style="margin-top:0">Practice sets in the style of the real N5, in test order. Each one is timed, and every attempt is saved.</p>`
+    + SECTIONS.map(sec => {
+      const mine = sets.filter(r => r.section === sec.key);
+      return `<section class="sec" id="sec-${sec.key}">
+        <h2><span class="jp" lang="ja">${sec.jp}</span>${sec.en}</h2>
+        <p class="real muted">${esc(sec.real)}</p>
+        <div class="list">${mine.length ? mine.map(r => {
+          const b = best(r.id), n = tries(r.id).length;
+          return `<a class="item${b ? ' tried' : ''}" href="#${esc(r.id)}">
+            ${b ? `<span class="score-tag" title="${n} attempt${n > 1 ? 's' : ''}">Best ${b.score}/${b.total}${n > 1 ? ` · ${n} tries` : ''}</span>` : ''}
+            <div class="t jp" lang="ja">${esc(strip(r.title))}</div>
+            <div class="s">${esc(r.en)} · ${esc(r.level)} · ${total(r)} questions · aim for ${r.minutes} min</div>
+          </a>`; }).join('') : '<p class="empty muted">No sets yet.</p>'}</div>
+      </section>`; }).join('');
+}
+
+// --- Speech for listening sets (the browser's Japanese voices). Lines: { who: 'N' | 'M' | 'F', say }
+let voices = [];
+const MALE = /keita|ichiro|daichi|naoki|otoya|hattori|male|男/i;
+function loadVoices() {
+  const rank = v => /natural|online/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : 2;
+  voices = (window.speechSynthesis?.getVoices() || []).filter(v => /^ja/i.test(v.lang)).sort((a, b) => rank(a) - rank(b));
+}
+function voiceFor(who) {
+  const f = voices.filter(v => !MALE.test(v.name)), m = voices.filter(v => MALE.test(v.name));
+  if (who === 'M') return m[0] ? { voice: m[0], pitch: 1 } : { voice: f[0], pitch: .7 };
+  if (who === 'F') return f[0] ? { voice: f[0], pitch: 1.05 } : { voice: m[0], pitch: 1.3 };
+  return { voice: f[1] || f[0] || m[0], pitch: f[1] ? 1 : .95, rate: .95 };   // narrator
+}
+const sayText = s => strip(s).replace(/[\[\]]/g, '').replace(/[\s　]+/g, '');
+const NUMS = ['いち', 'に', 'さん', 'よん'];
+// What a question plays: the script, then (for spoken choices) the numbered choices
+const audioOf = q => [...q.audio, ...(q.spoken ? q.options.flatMap((o, k) => [{ who: 'N', say: NUMS[k], pause: 250 }, { who: q.optVoice || 'F', say: o, pause: 700 }]) : [])];
+let playing = null, stopAll = false;
+function speak(lines) {
+  return new Promise(res => {
+    let i = 0;
+    const next = () => {
+      if (stopAll || i >= lines.length) return res();
+      const l = lines[i++], v = voiceFor(l.who), u = new SpeechSynthesisUtterance(sayText(l.say));
+      u.lang = 'ja-JP'; if (v.voice) u.voice = v.voice; u.pitch = v.pitch; u.rate = rate * (v.rate || 1);
+      u.onend = () => setTimeout(next, l.pause ?? 500); u.onerror = () => next();
+      speechSynthesis.speak(u);
+    };
+    next();
+  });
+}
+async function playQ(r, key) {
+  const [i, j] = key.split('-').map(Number), q = r.items[i].questions[j];
+  if (!window.speechSynthesis || playing) return;
+  if (mode === 'exam' && jl.played[key] && !jl.checked) return;
+  jl.played[key] = true; playing = key; stopAll = false; route();
+  await speak(audioOf(q));
+  playing = null; route();
+}
+async function playAll(r) {
+  if (!window.speechSynthesis || playing) return;
+  stopAll = false;
+  for (const [i, it] of r.items.entries()) for (const j of it.questions.keys()) {
+    const key = `${i}-${j}`;
+    if (stopAll) return;
+    if (mode === 'exam' && jl.played[key] && !jl.checked) continue;
+    document.querySelector(`[data-play="${key}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    await playQ(r, key);
+    if (!stopAll) await new Promise(res => setTimeout(res, 6000));   // time to answer, like the real test
+  }
+}
+function stopAudio() { stopAll = true; window.speechSynthesis?.cancel(); playing = null; }
+
+// --- A set. The timer starts when you open it and stops when you check your answers.
+let jl = null, jt = null;   // jl = { id, picks: { 'i-j': option }, played: { 'i-j': true }, checked, start, secs }
+function tickTimer(r) {
+  const el = $('jt'); if (!el || !jl) return;
+  const secs = jl.checked ? jl.secs : Math.floor((Date.now() - jl.start) / 1000);
+  el.textContent = `${mmss(secs)} / ${r.minutes}:00`;
+  el.classList.toggle('over', secs > r.minutes * 60);
+}
+const scoreOf = r => r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] === q.answer).length, 0);
+const WHO = { N: 'Narrator', M: '男', F: '女' };
+
+function renderSet(r) {
+  if (!jl || jl.id !== r.id) {
+    jl = { id: r.id, picks: {}, played: {}, checked: false, start: Date.now(), secs: 0 };
+    clearInterval(jt); jt = setInterval(() => tickTimer(r), 1000);
+  }
+  const listen = r.section === 'listening', sec = SECTIONS.find(s => s.key === r.section);
+  const scoreLine = jl.checked ? `<p class="j-score">Score <b>${scoreOf(r)}/${total(r)}</b> · time ${mmss(jl.secs)} (aim ${r.minutes}:00)</p>` : '';
+  const hist = tries(r.id).length ? `<div class="j-hist">Your attempts: ${tries(r.id).map(a => `<b>${a.score}/${a.total}</b> (${shortDate(a.date)}${a.secs ? ', ' + mmss(a.secs) : ''})`).join(' → ')}</div>` : '';
+  const text = it => it.info ? `<div class="j-info">
+      <h3>${rubyText(it.info.title)}</h3>
+      <table>${it.info.head ? `<tr>${it.info.head.map(h => `<th>${rubyText(h)}</th>`).join('')}</tr>` : ''}${it.info.rows.map(row => `<tr>${row.map(c => `<td>${rubyText(c)}</td>`).join('')}</tr>`).join('')}</table>
+      ${(it.info.notes || []).map(n => `<div class="note">${rubyText(n)}</div>`).join('')}</div>`
+    : `<div class="j-text">${it.text.map(l => `<p>${rubyText(l)}</p>`).join('')}${it.sign ? `<p class="sign">${rubyText(it.sign)}</p>` : ''}</div>`;
+  let n = 0;
+  const question = (q, i, j) => {
+    const key = `${i}-${j}`, pick = jl.picks[key];
+    const hideOpts = q.spoken && !jl.checked;   // spoken choices: only the numbers until you check
+    const short = q.options.every(o => strip(o).length <= 8);
+    const played = jl.played[key], canPlay = !playing && (mode === 'practice' || jl.checked || !played);
+    return `<div class="j-q">
+      ${listen ? `<button type="button" class="play${playing === key ? ' playing' : ''}" data-play="${key}" ${canPlay ? '' : 'disabled'}>${playing === key ? '🔊 Playing…' : played && mode === 'exam' && !jl.checked ? '✓ Played' : '▶ Play'}</button>` : ''}
+      ${q.scene ? `<div class="scene">${esc(q.scene)}</div>` : ''}
+      ${q.q ? `<div class="qt jp" lang="ja"><span class="qn">${++n}</span>${rubyText(q.q)}</div>` : `<div class="qt"><span class="qn">${++n}</span></div>`}
+      <div class="opts${short || hideOpts ? ' row' + q.options.length : ''}">${q.options.map((o, k) => {
+        const cls = !jl.checked ? (pick === k ? 'sel' : '') : k === q.answer ? 'right' : pick === k ? 'wrong' : '';
+        return `<button type="button" class="opt jp ${cls}" lang="ja" data-q="${key}" data-o="${k}"><span class="n">${k + 1}</span>${hideOpts ? '' : rubyText(o)}</button>`;
+      }).join('')}</div>
+      ${jl.checked ? `<div class="why">${pick === q.answer ? '<b>✓ Correct.</b>' : pick == null ? `<b>Not answered.</b> Answer: ${q.answer + 1}.` : `<b>✗ Answer: ${q.answer + 1}.</b>`} ${esc(q.why)}</div>` : ''}
+      ${jl.checked && q.audio ? `<div class="script jp" lang="ja">${q.audio.map(l => `<div><span class="who">${WHO[l.who]}</span>${rubyText(l.say)}</div>`).join('')}${q.en ? `<div class="j-en" lang="en">${esc(q.en)}</div>` : ''}</div>` : ''}
+    </div>`;
+  };
+  const noVoice = listen && (!window.speechSynthesis || !voices.length);
+  $('content').innerHTML = `
+    <div class="bar">
+      <a class="back" href="#">← All sets</a>
+      <span>Furigana ${seg('furi', furi, [['unknown', 'New kanji'], ['all', 'All'], ['off', 'Off']])}</span>
+      ${listen ? `<span>Audio ${seg('mode', mode, [['exam', 'Once (exam)'], ['practice', 'Replay']])}</span>
+        <span>Speed ${seg('rate', rate, [[0.8, 'Slow'], [0.95, 'Normal']])}</span>`
+        : `<span>Size ${seg('size', size, [[19, 'S'], [22, 'M'], [26, 'L']])}</span>`}
+      <span>⏱ <span class="j-timer" id="jt"></span></span>
+    </div>
+    <div class="j-intro">
+      <div class="t jp" lang="ja"><span class="badge">${esc(sec.en)}</span>${rubyText(r.title)}</div>
+      <div class="muted" style="font-size:14px">${esc(r.en)} · ${esc(r.level)} · ${total(r)} questions · aim for ${r.minutes} minutes</div>
+      ${r.instructions ? `<div class="jp" lang="ja" style="margin-top:8px;font-size:16px;line-height:2">${rubyText(r.instructions)}</div>` : ''}
+      ${r.note ? `<div class="muted" style="margin-top:6px;font-size:14px">${esc(r.note)}</div>` : ''}
+      ${hist}
+      ${scoreLine}
+    </div>
+    ${noVoice ? `<p class="warn">No Japanese voice found in this browser, so the audio can't play. Microsoft Edge has good built-in Japanese voices, or add Japanese speech in your device's language settings.</p>` : ''}
+    ${listen && !jl.checked ? `<div class="j-actions" style="margin:0 0 16px">${playing ? '<button type="button" class="btn" data-j="stop">■ Stop</button>' : '<button type="button" class="btn on" data-j="playall">▶ Play the whole section</button>'}</div>` : ''}
+    <div class="${jl.checked ? 'checked' : ''}">${r.items.map((it, i) => `
+      <section class="j-item">
+        <div class="j-label">${esc(it.label)}</div>
+        ${it.intro ? `<div class="j-part jp" lang="ja">${rubyText(it.intro)}</div>` : ''}
+        ${it.text || it.info ? `<article class="paper jp" lang="ja" style="--fs:${size}px">${text(it)}</article>` : ''}
+        ${jl.checked && it.en ? `<div class="j-en">${esc(it.en)}</div>` : ''}
+        ${it.questions.map((q, j) => question(q, i, j)).join('')}
+      </section>`).join('')}</div>
+    ${scoreLine}
+    <div class="j-actions">${jl.checked
+      ? `<button type="button" class="btn" data-j="again">Try again</button>`
+      : `<button type="button" class="btn on" data-j="check">Check answers</button>`}</div>`;
+  tickTimer(r);
+}
+
+function check(r) {
+  const unanswered = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] == null).length, 0);
+  if (unanswered && !confirm(`${unanswered} question${unanswered > 1 ? 's' : ''} not answered. Check anyway?`)) return;
+  stopAudio();
+  jl.checked = true; jl.secs = Math.floor((Date.now() - jl.start) / 1000); clearInterval(jt);
+  recordAttempt(r.id, { date: new Date().toLocaleDateString('en-CA'), score: scoreOf(r), total: total(r), secs: jl.secs });
+  route(); scrollTo(0, 0);
+}
+
+const current = () => sets.find(x => x.id === location.hash.slice(1));
+function route() {
+  const r = current();
+  if (!r) { clearInterval(jt); jl = null; renderList(); } else renderSet(r);
+}
+
+$('content').addEventListener('click', ev => {
+  const r = current();
+  const opt = ev.target.closest('.opt');
+  if (opt && jl && !jl.checked) { jl.picks[opt.dataset.q] = +opt.dataset.o; return route(); }
+  const p = ev.target.closest('[data-play]');
+  if (p) return playQ(r, p.dataset.play);
+  const ja = ev.target.closest('[data-j]')?.dataset.j;
+  if (ja === 'check') return check(r);
+  if (ja === 'again') { stopAudio(); jl = null; route(); return scrollTo(0, 0); }
+  if (ja === 'playall') return playAll(r);
+  if (ja === 'stop') { stopAudio(); return route(); }
+  const b = ev.target.closest('.seg button');
+  if (!b) return;
+  const name = b.parentElement.dataset.name, v = b.dataset.v;
+  if (name === 'furi') furi = v;
+  if (name === 'size') size = +v;
+  if (name === 'mode') mode = v;
+  if (name === 'rate') rate = +v;
+  pref.set(name, v);
+  route();
+});
+addEventListener('hashchange', () => { stopAudio(); route(); scrollTo(0, 0); });
+if (window.speechSynthesis) { loadVoices(); speechSynthesis.addEventListener('voiceschanged', () => { loadVoices(); if (current()?.section === 'listening') route(); }); }
+
+Promise.all([
+  fetch('jlpt.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()),
+  fetch('kanji.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).catch(() => []),
+  ghRead(ATTEMPTS, {}, token).then(x => x.data).catch(() => null),
+]).then(([js, ks, att]) => {
+  sets = js;
+  if (att) { attempts = token ? att : { ...attempts, ...att }; pref.set('attempts', JSON.stringify(attempts)); }
+  known = new Set(ks.map(k => k.k));
+  route();
+}).catch(() => { $('content').innerHTML = '<p class="muted">Could not load the practice sets.</p>'; });
+</script>
+</body>
+</html>
