@@ -77,7 +77,7 @@ function renderRoutine(today) {
   const tracked = first ? days.filter(d => isoDate(d) >= first) : [];
   let html = '<div></div>' + days.map((d, i) =>
     `<div class="dlbl">${i === 0 || d.getDate() === 1 || i === 29 ? d.getDate() : ''}</div>`).join('') + '<div></div>';
-  const rates = SECTIONS.map((s, si) => {
+  const rates = SECTIONS.filter(s => !s.retired).map((s, si) => {
     let done = 0;
     html += `<div class="rname">${si + 1}. ${s.name}</div>`;
     html += days.map(d => {
@@ -85,14 +85,14 @@ function renderRoutine(today) {
       if (!first || key < first) return '<div class="dot pre"></div>';
       const h = secHours(e, s);
       if (h) done++;
-      return `<div class="dot" style="${h ? 'background:' + COLORS[si] : ''}" title="${dayMonth(d)} · ${s.name}: ${h ? fmt(h) : 'skipped'}"></div>`;
+      return `<div class="dot" style="${h ? 'background:' + s.color : ''}" title="${dayMonth(d)} · ${s.name}: ${h ? fmt(h) : 'skipped'}"></div>`;
     }).join('');
     html += `<div class="rate">${tracked.length ? Math.round(done / tracked.length * 100) + '%' : '–'}</div>`;
     return { s, done };
   });
   let note = '';
   if (tracked.length >= 7) {
-    const full = tracked.filter(d => SECTIONS.every(s => secHours(data[isoDate(d)] || {}, s))).length;
+    const full = tracked.filter(d => SECTIONS.filter(s => !s.retired).every(s => secHours(data[isoDate(d)] || {}, s))).length;
     const worst = rates.reduce((a, b) => b.done < a.done ? b : a);
     note = `Full routine on <b>${full}</b> of ${tracked.length} days. Most skipped: <b>${worst.s.name}</b> (${worst.done}/${tracked.length} days).`;
   } else {

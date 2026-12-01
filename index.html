@@ -232,7 +232,7 @@
 <div class="toast" id="toast"></div>
 
 <script src="github.js?v=20261003b"></script>
-<script src="insights.js?v=20261003b"></script>
+<script src="insights.js?v=20261201"></script>
 <script>
 const SECTIONS = [
   { id: 'genki',    name: 'Genki',             color: 'var(--c0)' },
@@ -246,7 +246,8 @@ const SECTIONS = [
   { id: 'reading',  name: 'Reading',           color: 'var(--c3)' },
   { id: 'listening',name: 'Listening',         color: 'var(--c5)' },
   { id: 'speaking', name: 'Speaking',          color: 'var(--c4)' },
-  { id: 'duolingo', name: 'Duolingo',          color: 'var(--c6)' },
+  // retired: no longer logged, but past hours still count in totals and history
+  { id: 'duolingo', name: 'Duolingo',          color: 'var(--c6)', retired: true },
 ];
 const COLORS = SECTIONS.map(s => s.color);
 const FILE = 'data.json';
@@ -284,6 +285,8 @@ const fmt = h => {
 const leaves = s => s.subs ? s.subs.map(x => x.key) : [s.id];
 const subName = (s, key) => s.subs.find(x => x.key === key).name;
 const ALL_KEYS = SECTIONS.flatMap(leaves);
+const ACTIVE = SECTIONS.filter(s => !s.retired);
+const FORM_KEYS = ACTIVE.flatMap(leaves), RETIRED_KEYS = ALL_KEYS.filter(k => !FORM_KEYS.includes(k));
 const secHours = (e, s) => leaves(s).reduce((t, k) => t + (e[k] || 0), 0);
 const dayTotal = e => SECTIONS.reduce((t, s) => t + secHours(e, s), 0);
 // "vocab" or "vocab 1h · kana 0.5h" — which parts of a split section were used
@@ -302,9 +305,9 @@ function toast(msg) {
 // Build form inputs
 const hoursInput = key => `<input type="number" min="0" max="24" step="0.25" inputmode="decimal" id="f-${key}" placeholder="0">`;
 // One numbered step per section, in the order of the daily routine
-$('fields').innerHTML = SECTIONS.map((s, i) => `
+$('fields').innerHTML = ACTIVE.map((s, i) => `
   <div class="step">
-    <span class="num" style="background:${COLORS[i]}">${i + 1}</span>
+    <span class="num" style="background:${s.color}">${i + 1}</span>
     ${s.subs ? `
       <span class="name">${s.name}</span>
       <span class="sec-total" id="t-${s.id}"></span>
@@ -317,13 +320,14 @@ $('fields').innerHTML = SECTIONS.map((s, i) => `
 
 function fillForm(date) {
   const e = data[date] || {};
-  ALL_KEYS.forEach(k => $('f-' + k).value = e[k] || '');
+  FORM_KEYS.forEach(k => $('f-' + k).value = e[k] || '');
   $('note').value = e.note || '';
   updateDayTotal();
 }
 function updateDayTotal() {
-  const e = {};
-  ALL_KEYS.forEach(k => e[k] = parseFloat($('f-' + k).value) || 0);
+  const e = {}, old = data[$('date').value] || {};
+  FORM_KEYS.forEach(k => e[k] = parseFloat($('f-' + k).value) || 0);
+  RETIRED_KEYS.forEach(k => e[k] = old[k] || 0);
   SECTIONS.filter(s => s.subs).forEach(s => { const h = secHours(e, s); $('t-' + s.id).textContent = h ? fmt(h) : ''; });
   const t = dayTotal(e);
   $('day-total').textContent = t ? `${fmt(t)} for this day` : '';
@@ -340,7 +344,8 @@ $('entry').addEventListener('submit', ev => {
   const date = $('date').value;
   if (!date) return;
   const e = {};
-  ALL_KEYS.forEach(k => { const v = parseFloat($('f-' + k).value); if (v > 0) e[k] = v; });
+  FORM_KEYS.forEach(k => { const v = parseFloat($('f-' + k).value); if (v > 0) e[k] = v; });
+  RETIRED_KEYS.forEach(k => { if (data[date]?.[k]) e[k] = data[date][k]; });   // keep old hours of retired sections
   const note = $('note').value.trim();
   if (note) e.note = note;
   const has = Object.keys(e).length > 0;
