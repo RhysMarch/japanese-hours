@@ -112,6 +112,8 @@
   .j-en { font-size: 14px; color: var(--muted); margin-top: 8px; font-family: system-ui, sans-serif; }
   .j-score { text-align: center; font-size: 18px; margin: 4px 0 0; }
   .j-score b { font-size: 26px; }
+  .j-hist { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .j-hist b { color: var(--jlpt); }
   .j-actions { text-align: center; margin-top: 18px; display: flex; gap: 10px; justify-content: center; }
   @media (max-width: 600px) {
     .paper { padding: 24px 18px 28px 30px; }
@@ -157,6 +159,19 @@ async function toggleRead(id) {
   try { done = await ghWrite(PROGRESS, mark, (done[id] ? 'Read: ' : 'Unread: ') + id, token); pref.set('done', JSON.stringify(done)); }
   catch (e) { console.warn('Could not sync read mark:', e.message); }
 }
+// JLPT attempts: { setId: [{ date, score, total, secs }] } in jlpt-attempts.json (synced like read marks), copied in localStorage
+const ATTEMPTS = 'jlpt-attempts.json';
+let attempts = {};
+try { attempts = JSON.parse(pref.get('attempts', '{}')) || {}; } catch {}
+const tries = id => attempts[id] || [];
+const best = id => tries(id).reduce((b, a) => !b || a.score / a.total > b.score / b.total ? a : b, null);
+const shortDate = d => new Date(d + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+async function recordAttempt(id, a) {
+  (attempts[id] ||= []).push(a); pref.set('attempts', JSON.stringify(attempts));
+  if (!token) return;
+  try { attempts = await ghWrite(ATTEMPTS, d => { (d[id] ||= []).push(a); return d; }, `JLPT ${id}: ${a.score}/${a.total}`, token); pref.set('attempts', JSON.stringify(attempts)); }
+  catch (e) { console.warn('Could not sync attempt:', e.message); }
+}
 let furi = pref.get('furi', 'unknown');   // unknown | all | off
 let showEn = pref.get('en', 'off') === 'on';
 let size = +pref.get('size', 22);
@@ -175,12 +190,12 @@ const strip = s => s.replace(/\{!?([^|{}]+)\|[^{}]+\}/g, '$1');
 function renderList() {
   const n = readings.filter(r => done[r.id]).length;
   $('content').innerHTML = `<p class="muted">${n} of ${readings.length} read</p><div class="list">${readings.map(r => {
-    const jl = r.type === 'jlpt', best = jl ? lastScore(r.id) : null;
+    const jl = r.type === 'jlpt', b = jl ? best(r.id) : null, n = jl ? tries(r.id).length : 0;
     const info = jl ? `${r.items.length} texts · ${r.items.reduce((a, it) => a + it.questions.length, 0)} questions · aim for ${r.minutes} min`
       : `${strip(r.paragraphs.map(p => p.jp).join('')).length} characters`;
     return `
     <a class="item${done[r.id] ? ' done' : ''}${jl ? ' jlpt' : ''}" href="#${esc(r.id)}">
-      ${done[r.id] ? '<span class="tick">✓ Read</span>' : ''}${best ? `<span class="score-tag">Last ${best.score}/${best.total}</span>` : ''}
+      ${done[r.id] ? '<span class="tick">✓ Read</span>' : ''}${b ? `<span class="score-tag" title="${n} attempt${n > 1 ? 's' : ''}">Best ${b.score}/${b.total}${n > 1 ? ` · ${n} tries` : ''}</span>` : ''}
       <div class="t jp" lang="ja">${jl ? '<span class="badge">JLPT</span>' : ''}${esc(strip(r.title))}</div>
       <div class="s">${esc(r.en)} · ${esc(r.level)} · ${info}</div>
     </a>`; }).join('')}</div>`;
@@ -224,7 +239,6 @@ function route() {
 // --- JLPT practice sets: { type: 'jlpt', items: [{ label, text?: [lines], sign?, info?: { title, head, rows, notes }, en, questions: [{ q, options: [4], answer: 0-3, why }] }] }
 // The timer starts when you open the set and stops when you check your answers.
 let jl = null, jt = null;   // jl = { id, picks: { 'i-j': option }, checked, start, secs }
-const lastScore = id => { try { return JSON.parse(pref.get('jlpt.' + id, 'null')); } catch { return null; } };
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 function tickTimer(r) {
   const el = $('jt'); if (!el || !jl) return;
@@ -239,6 +253,7 @@ function renderJlpt(r) {
   }
   const total = r.items.reduce((a, it) => a + it.questions.length, 0);
   const score = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] === q.answer).length, 0);
+  const hist = tries(r.id).length ? `<div class="j-hist">Your attempts: ${tries(r.id).map(a => `<b>${a.score}/${a.total}</b> (${shortDate(a.date)}${a.secs ? ', ' + mmss(a.secs) : ''})`).join(' → ')}</div>` : '';
   const scoreLine = jl.checked ? `<p class="j-score">Score <b>${score}/${total}</b> · time ${mmss(jl.secs)} (aim ${r.minutes}:00)</p>` : '';
   const text = it => it.info ? `<div class="j-info">
       <h3>${rubyText(it.info.title)}</h3>
@@ -256,6 +271,7 @@ function renderJlpt(r) {
       <div class="t jp" lang="ja"><span class="badge">JLPT</span>${rubyText(r.title)}</div>
       <div class="muted" style="font-size:14px">${esc(r.en)} · ${esc(r.level)} · ${total} questions · aim for ${r.minutes} minutes</div>
       <div class="jp" lang="ja" style="margin-top:8px;font-size:16px;line-height:2">${rubyText(r.instructions || '')}</div>
+      ${hist}
       ${scoreLine}
     </div>
     <div class="${jl.checked ? 'checked' : ''}">${r.items.map((it, i) => `
@@ -288,7 +304,7 @@ function jlptCheck(r) {
   jl.checked = true; jl.secs = Math.floor((Date.now() - jl.start) / 1000); clearInterval(jt);
   const total = r.items.reduce((a, it) => a + it.questions.length, 0);
   const score = r.items.reduce((a, it, i) => a + it.questions.filter((q, j) => jl.picks[`${i}-${j}`] === q.answer).length, 0);
-  pref.set('jlpt.' + r.id, JSON.stringify({ score, total, secs: jl.secs, date: new Date().toLocaleDateString('en-CA') }));
+  recordAttempt(r.id, { date: new Date().toLocaleDateString('en-CA'), score, total, secs: jl.secs });
   if (!done[r.id]) toggleRead(r.id); else route();
   scrollTo(0, 0);
 }
@@ -317,7 +333,9 @@ Promise.all([
   fetch('readings.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()),
   fetch('kanji.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).catch(() => []),
   ghRead(PROGRESS, {}, token).then(x => x.data).catch(() => null),
-]).then(([rs, ks, prog]) => {
+  ghRead(ATTEMPTS, {}, token).then(x => x.data).catch(() => null),
+]).then(([rs, ks, prog, att]) => {
+  if (att) { attempts = token ? att : { ...attempts, ...att }; pref.set('attempts', JSON.stringify(attempts)); }
   readings = rs;
   if (prog) { done = token ? prog : { ...done, ...prog }; pref.set('done', JSON.stringify(done)); }
   known = new Set(ks.map(k => k.k));
