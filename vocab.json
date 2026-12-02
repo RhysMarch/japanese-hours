@@ -8372,5 +8372,19 @@
     ],
     "deck": "Vocab",
     "hook": "宿 (inn, a place you stay) + 題 (topic): the topic you take home with you"
+  },
+  {
+    "id": "anki-1796174081697",
+    "word": "",
+    "kana": "メートル",
+    "meaning": "metre (m) — from English/French · kilometre: キロ(メートル) · centimetre: センチ",
+    "examples": [
+      {
+        "jp": "えきまで 500メートルです。",
+        "en": "It's 500 metres to the station.",
+        "kanji": "駅まで500メートルです。"
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
