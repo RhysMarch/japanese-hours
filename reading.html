@@ -153,6 +153,9 @@ function textSize(r) {
   return sizeCache[r.id] = { chars: t.length, words };
 }
 const num = n => n.toLocaleString('en-GB');
+// A Japanese paperback (文庫本) page fits about 600 characters, but dialogue and line breaks
+// leave gaps, so a typical novel page averages roughly 500.
+const CHARS_PER_PAGE = 500;
 
 function renderList() {
   const read = readings.filter(r => done[r.id]), n = read.length;
@@ -163,6 +166,7 @@ function renderList() {
       <div><b>${n}</b><span>of ${readings.length} stories read</span></div>
       <div><b>${num(got.chars)}</b><span>characters read</span></div>
       ${seg_ja ? `<div><b>${num(got.words)}</b><span>words read</span></div>` : ''}
+      <div title="About ${CHARS_PER_PAGE} characters per page of a Japanese paperback novel"><b>≈ ${(got.chars / CHARS_PER_PAGE).toFixed(1)}</b><span>paperback pages</span></div>
     </div>
     <p class="muted">${num(all.chars - got.chars)} characters left to read here · JLPT-style tests are on the <a href="jlpt.html">JLPT page</a></p><div class="list">${readings.map(r => {
     const z = textSize(r), info = `${num(z.chars)} characters${seg_ja ? ` · ~${num(z.words)} words` : ''}`;
