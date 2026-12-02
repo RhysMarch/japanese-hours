@@ -524,5 +524,12 @@
     "anki_vocab": 0.5,
     "reading": 1,
     "listening": 0.5
+  },
+  "2026-12-01": {
+    "writing": 0.25,
+    "anki_kanji": 0.25,
+    "anki_vocab": 0.5,
+    "reading": 0.75,
+    "listening": 0.25
   }
 }
