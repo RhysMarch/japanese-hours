@@ -1,5 +1,17 @@
 {
   "jlpt-n5-set-1": [
-    { "date": "2026-12-01", "score": 4, "total": 6 }
+    {
+      "date": "2026-12-01",
+      "score": 4,
+      "total": 6
+    }
+  ],
+  "jlpt-n5-listening-1": [
+    {
+      "date": "2026-12-02",
+      "score": 9,
+      "total": 12,
+      "secs": 485
+    }
   ]
 }
