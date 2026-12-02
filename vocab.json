@@ -8357,5 +8357,20 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796173921625",
+    "word": "宿題",
+    "kana": "しゅくだい",
+    "meaning": "homework",
+    "examples": [
+      {
+        "jp": "きょうは しゅくだいが たくさん あります。",
+        "kanji": "今日は宿題がたくさんあります。",
+        "en": "I have lots of homework today."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "宿 (inn, a place you stay) + 題 (topic): the topic you take home with you"
   }
 ]
