@@ -8386,5 +8386,20 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796239197684",
+    "word": "大使館",
+    "kana": "たいしかん",
+    "meaning": "embassy",
+    "examples": [
+      {
+        "jp": "イギリスたいしかんは どこですか。",
+        "kanji": "イギリス大使館はどこですか。",
+        "en": "Where is the British embassy?"
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "大 (big) + 使 (envoy, the 使 you know from 使う) + 館 (building): the big envoy's building"
   }
 ]
