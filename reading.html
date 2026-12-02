@@ -32,6 +32,11 @@
   .muted { color: var(--muted); }
   .jp { font-family: "UD Digi Kyokasho N-R", "UD デジタル 教科書体 N-R", "Klee One", "Yu Mincho", serif; }
 
+  /* totals at the top of the list */
+  .totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 10px; }
+  .totals div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+  .totals b { display: block; font-size: 28px; color: var(--done); font-variant-numeric: tabular-nums; }
+  .totals span { color: var(--muted); font-size: 13px; }
   /* list of readings */
   .list { display: grid; gap: 12px; }
   .item { display: block; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; color: inherit; text-decoration: none; }
@@ -138,10 +143,29 @@ function rubyText(s) {
 }
 const strip = s => s.replace(/\{!?([^|{}]+)\|[^{}]+\}/g, '$1');
 
+// Size of a story's Japanese text: characters (no spaces) and words (the browser's Japanese word splitter)
+const seg_ja = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
+const sizeCache = {};
+function textSize(r) {
+  if (sizeCache[r.id]) return sizeCache[r.id];
+  const t = strip(r.paragraphs.map(p => p.jp).join('')).replace(/\s/g, '');
+  const words = seg_ja ? [...seg_ja.segment(t)].filter(x => x.isWordLike).length : 0;
+  return sizeCache[r.id] = { chars: t.length, words };
+}
+const num = n => n.toLocaleString('en-GB');
+
 function renderList() {
-  const n = readings.filter(r => done[r.id]).length;
-  $('content').innerHTML = `<p class="muted">${n} of ${readings.length} read · JLPT-style tests are on the <a href="jlpt.html">JLPT page</a></p><div class="list">${readings.map(r => {
-    const info = `${strip(r.paragraphs.map(p => p.jp).join('')).length} characters`;
+  const read = readings.filter(r => done[r.id]), n = read.length;
+  const sum = list => list.reduce((a, r) => { const z = textSize(r); a.chars += z.chars; a.words += z.words; return a; }, { chars: 0, words: 0 });
+  const got = sum(read), all = sum(readings);
+  $('content').innerHTML = `
+    <div class="totals">
+      <div><b>${n}</b><span>of ${readings.length} stories read</span></div>
+      <div><b>${num(got.chars)}</b><span>characters read</span></div>
+      ${seg_ja ? `<div><b>${num(got.words)}</b><span>words read</span></div>` : ''}
+    </div>
+    <p class="muted">${num(all.chars - got.chars)} characters left to read here · JLPT-style tests are on the <a href="jlpt.html">JLPT page</a></p><div class="list">${readings.map(r => {
+    const z = textSize(r), info = `${num(z.chars)} characters${seg_ja ? ` · ~${num(z.words)} words` : ''}`;
     return `
     <a class="item${done[r.id] ? ' done' : ''}" href="#${esc(r.id)}">
       ${done[r.id] ? '<span class="tick">✓ Read</span>' : ''}

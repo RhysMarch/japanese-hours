@@ -607,5 +607,222 @@
         "a": "いいえ、{二|ふた}つか{三|みっ}つだけです。"
       }
     ]
+  },
+  {
+    "id": "kaze-no-hi",
+    "title": "{風邪|かぜ}の{日|ひ}",
+    "en": "The Day I Caught a Cold",
+    "author": "ゆうた",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-12-02",
+    "paragraphs": [
+      {
+        "jp": "{月曜日|げつようび}の{朝|あさ}、{起|お}きて、{頭|あたま}が{痛|いた}かったです。{熱|ねつ}もありました。だから、{今日|きょう}は{大学|だいがく}に{行|い}きませんでした。",
+        "en": "On Monday morning I woke up and my head hurt. I had a fever too. So I didn't go to university today."
+      },
+      {
+        "jp": "{母|はは}に{電話|でんわ}しました。{母|はは}は「{病院|びょういん}に{行|い}ってください」と{言|い}いました。でも、{私|わたし}は{病院|びょういん}が{大嫌|だいきら}いです。",
+        "en": "I phoned my mum. She said, \"Please go to the hospital.\" But I really hate hospitals."
+      },
+      {
+        "jp": "{!午後|ごご}、{病院|びょういん}に{行|い}きました。{病院|びょういん}は{人|ひと}がたくさんいて、{一時間|いちじかん}{待|ま}ちました。",
+        "en": "In the afternoon I went to the hospital. There were lots of people, and I waited an hour."
+      },
+      {
+        "jp": "お{医者|いしゃ}さんは「{風邪|かぜ}ですね。{三日|みっか}ぐらい{休|やす}んでください」と{言|い}いました。そして、「{今晩|こんばん}はお{風呂|ふろ}に{入|はい}ってはいけません。お{酒|さけ}も{飲|の}まないでください」と{言|い}いました。",
+        "en": "The doctor said, \"It's a cold. Please rest for about three days.\" Then he said, \"You mustn't take a bath tonight. And please don't drink alcohol.\""
+      },
+      {
+        "jp": "{私|わたし}は「アルバイトに{行|い}ってもいいですか」と{聞|き}きました。お{医者|いしゃ}さんは「だめですよ。{家|うち}で{寝|ね}てください」と{言|い}いました。",
+        "en": "I asked, \"Is it okay if I go to my part-time job?\" The doctor said, \"No, you can't. Please sleep at home.\""
+      },
+      {
+        "jp": "{家|うち}に{帰|かえ}って、{薬|くすり}を{飲|の}んで、{寝|ね}ました。{夜|よる}、{友達|ともだち}のたけしさんが{来|き}ました。おかゆとりんごを{持|も}ってきました。",
+        "en": "I went home, took my medicine and slept. In the evening my friend Takeshi came over. He brought rice porridge and apples."
+      },
+      {
+        "jp": "たけしさんは「{明日|あした}、{授業|じゅぎょう}のノートを{見|み}せます。{心配|しんぱい}しないでください」と{言|い}いました。とてもうれしかったです。",
+        "en": "Takeshi said, \"I'll show you my class notes tomorrow. Don't worry.\" I was really happy."
+      },
+      {
+        "jp": "{木曜日|もくようび}、{私|わたし}はもう{元気|げんき}でした。{大学|だいがく}で、たけしさんに「ありがとう」と{言|い}いました。{今度|こんど}、たけしさんに{晩|ばん}ご{飯|はん}を{作|つく}ります。{料理|りょうり}は{下手|へた}ですが、がんばります！",
+        "en": "On Thursday I was already fine. At university I said \"thank you\" to Takeshi. Next time, I'll make him dinner. I'm bad at cooking, but I'll do my best!"
+      }
+    ],
+    "words": [
+      {
+        "w": "熱",
+        "k": "ねつ",
+        "en": "fever"
+      },
+      {
+        "w": "お酒",
+        "k": "おさけ",
+        "en": "alcohol"
+      },
+      {
+        "w": "だめ",
+        "k": "",
+        "en": "no good / not allowed"
+      },
+      {
+        "w": "おかゆ",
+        "k": "",
+        "en": "rice porridge"
+      },
+      {
+        "w": "りんご",
+        "k": "",
+        "en": "apple"
+      },
+      {
+        "w": "授業",
+        "k": "じゅぎょう",
+        "en": "class"
+      },
+      {
+        "w": "見せる",
+        "k": "みせる",
+        "en": "to show"
+      },
+      {
+        "w": "心配する",
+        "k": "しんぱいする",
+        "en": "to worry"
+      },
+      {
+        "w": "今度",
+        "k": "こんど",
+        "en": "next time"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ゆうたさんはどうして{大学|だいがく}に{行|い}きませんでしたか。",
+        "a": "{頭|あたま}が{痛|いた}くて、{熱|ねつ}もありましたから。"
+      },
+      {
+        "q": "{病院|びょういん}で{何時間|なんじかん}{待|ま}ちましたか。",
+        "a": "{一時間|いちじかん}{待|ま}ちました。"
+      },
+      {
+        "q": "{今晩|こんばん}、ゆうたさんは{何|なに}をしてはいけませんか。",
+        "a": "お{風呂|ふろ}に{入|はい}ってはいけません。（お{酒|さけ}も{飲|の}みません。）"
+      },
+      {
+        "q": "たけしさんは{何|なに}を{持|も}ってきましたか。",
+        "a": "おかゆとりんごを{持|も}ってきました。"
+      },
+      {
+        "q": "ゆうたさんは{今度|こんど}、{何|なに}をしますか。",
+        "a": "たけしさんに{晩|ばん}ご{飯|はん}を{作|つく}ります。"
+      }
+    ]
+  },
+  {
+    "id": "shuumatsu-no-kyouto",
+    "title": "{週末|しゅうまつ}の{京都|きょうと}",
+    "en": "A Weekend in Kyoto",
+    "author": "エマ",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-12-02",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}はイギリス{人|じん}で、{東京|とうきょう}の{会社|かいしゃ}で{働|はたら}いています。{先週|せんしゅう}の{週末|しゅうまつ}、{友達|ともだち}のあやさんと{京都|きょうと}へ{行|い}きました。",
+        "en": "I'm British, and I work at a company in Tokyo. Last weekend I went to Kyoto with my friend Aya."
+      },
+      {
+        "jp": "{金曜日|きんようび}の{夜|よる}、{天気予報|てんきよほう}を{見|み}ました。「{土曜日|どようび}は{雨|あめ}です」と{言|い}っていました。ちょっと{残念|ざんねん}でした。",
+        "en": "On Friday night I watched the weather forecast. It said, \"Saturday will be rainy.\" That was a bit disappointing."
+      },
+      {
+        "jp": "でも、{土曜日|どようび}の{朝|あさ}は{晴|は}れでした！{新幹線|しんかんせん}で{京都|きょうと}へ{行|い}きました。{新幹線|しんかんせん}はとても{速|はや}くて、{二時間|にじかん}ぐらいでした。",
+        "en": "But on Saturday morning it was sunny! We went to Kyoto by bullet train. The bullet train was really fast, and it took about two hours."
+      },
+      {
+        "jp": "{京都|きょうと}にはお{寺|てら}がたくさんあります。{有名|ゆうめい}なお{寺|てら}に{行|い}きました。お{寺|てら}の{中|なか}で{写真|しゃしん}を{撮|と}ってはいけません。だから、{!外|そと}でたくさん{撮|と}りました。",
+        "en": "There are lots of temples in Kyoto. We went to a famous temple. You mustn't take photos inside the temple. So we took lots outside."
+      },
+      {
+        "jp": "{昼|ひる}ご{飯|はん}に、{豆腐|とうふ}の{料理|りょうり}を{食|た}べました。あやさんは「{京都|きょうと}の{豆腐|とうふ}は{日本|にほん}で{一番|いちばん}おいしいと{思|おも}います」と{言|い}いました。{本当|ほんとう}においしかったです。",
+        "en": "For lunch we ate a tofu dish. Aya said, \"I think Kyoto's tofu is the most delicious in Japan.\" It really was delicious."
+      },
+      {
+        "jp": "{!午後|ごご}、{着物|きもの}を{着|き}て、{町|まち}を{歩|ある}きました。{着物|きもの}はとてもきれいでしたが、ちょっと{大変|たいへん}でした。",
+        "en": "In the afternoon we put on kimono and walked around the town. The kimono were really beautiful, but a bit hard work."
+      },
+      {
+        "jp": "{夜|よる}は{旅館|りょかん}に{泊|と}まりました。{旅館|りょかん}の{人|ひと}は「{!部屋|へや}でたばこを{吸|す}わないでください」と{言|い}いました。{私|わたし}たちはたばこを{吸|す}いませんから、{大丈夫|だいじょうぶ}です。{晩|ばん}ご{飯|はん}を{食|た}べて、お{風呂|ふろ}に{入|はい}って、{早|はや}く{寝|ね}ました。",
+        "en": "At night we stayed at a traditional inn. The staff said, \"Please don't smoke in the room.\" We don't smoke, so that's fine. We ate dinner, had a bath and went to bed early."
+      },
+      {
+        "jp": "{日曜日|にちようび}は{雨|あめ}でした。でも、{私|わたし}たちは{東京|とうきょう}に{帰|かえ}りますから、{大丈夫|だいじょうぶ}でした。{京都|きょうと}はとても{楽|たの}しかったです。{来年|らいねん}、また{行|い}きます！",
+        "en": "On Sunday it rained. But we were heading back to Tokyo, so it was fine. Kyoto was really fun. I'll go again next year!"
+      }
+    ],
+    "words": [
+      {
+        "w": "新幹線",
+        "k": "しんかんせん",
+        "en": "bullet train"
+      },
+      {
+        "w": "お寺",
+        "k": "おてら",
+        "en": "temple"
+      },
+      {
+        "w": "豆腐",
+        "k": "とうふ",
+        "en": "tofu"
+      },
+      {
+        "w": "着物",
+        "k": "きもの",
+        "en": "kimono"
+      },
+      {
+        "w": "旅館",
+        "k": "りょかん",
+        "en": "traditional Japanese inn"
+      },
+      {
+        "w": "泊まる",
+        "k": "とまる",
+        "en": "to stay (overnight)"
+      },
+      {
+        "w": "吸う",
+        "k": "すう",
+        "en": "to smoke / breathe in"
+      },
+      {
+        "w": "歩く",
+        "k": "あるく",
+        "en": "to walk"
+      }
+    ],
+    "questions": [
+      {
+        "q": "エマさんはどこで{働|はたら}いていますか。",
+        "a": "{東京|とうきょう}の{会社|かいしゃ}で{働|はたら}いています。"
+      },
+      {
+        "q": "{天気予報|てんきよほう}は{土曜日|どようび}の{天気|てんき}について{何|なん}と{言|い}っていましたか。",
+        "a": "{雨|あめ}だと{言|い}っていました。（でも、{晴|は}れでした。）"
+      },
+      {
+        "q": "どうして{!外|そと}で{写真|しゃしん}をたくさん{撮|と}りましたか。",
+        "a": "お{寺|てら}の{中|なか}で{写真|しゃしん}を{撮|と}ってはいけませんから。"
+      },
+      {
+        "q": "あやさんは{京都|きょうと}の{豆腐|とうふ}についてどう{思|おも}っていますか。",
+        "a": "{日本|にほん}で{一番|いちばん}おいしいと{思|おも}っています。"
+      },
+      {
+        "q": "{旅館|りょかん}の{人|ひと}は{何|なん}と{言|い}いましたか。",
+        "a": "「{!部屋|へや}でたばこを{吸|す}わないでください」と{言|い}いました。"
+      }
+    ]
   }
 ]
