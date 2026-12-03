@@ -532,6 +532,538 @@
     ]
   },
   {
+    "id": "jlpt-n5-vocab-3",
+    "section": "vocab",
+    "title": "{文字|もじ}・{語彙|ごい}　れんしゅう　3",
+    "en": "JLPT N5 vocabulary practice 3",
+    "level": "N5 style · Genki 1 up to lesson 7",
+    "added": "2026-12-03",
+    "minutes": 20,
+    "items": [
+      {
+        "label": "Part 1 · Kanji reading",
+        "intro": "もんだい１　[　　]の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[今月]は いそがしいです。",
+            "options": [
+              "いまげつ",
+              "こんがつ",
+              "こんげつ",
+              "きんげつ"
+            ],
+            "answer": 2,
+            "why": "今月 = こんげつ (this month). 今 is こん here, not いま."
+          },
+          {
+            "q": "[四月]に だいがくに はいりました。",
+            "options": [
+              "よんがつ",
+              "しがつ",
+              "よがつ",
+              "しげつ"
+            ],
+            "answer": 1,
+            "why": "April is always しがつ. Only April, July (しちがつ) and September (くがつ) are odd."
+          },
+          {
+            "q": "[友達]と こうえんへ いきます。",
+            "options": [
+              "ゆうだち",
+              "ともたち",
+              "ともだっち",
+              "ともだち"
+            ],
+            "answer": 3,
+            "why": "友達 = ともだち. ゆうだち is a summer shower."
+          },
+          {
+            "q": "[一人]で えいがを みました。",
+            "options": [
+              "ひとり",
+              "いちにん",
+              "ひとにん",
+              "いちり"
+            ],
+            "answer": 0,
+            "why": "一人 = ひとり, 二人 = ふたり, then normal: 三人 さんにん."
+          },
+          {
+            "q": "この みせの [魚]は おいしいです。",
+            "options": [
+              "にく",
+              "さかな",
+              "やさい",
+              "たまご"
+            ],
+            "answer": 1,
+            "why": "魚 = さかな (fish). 肉 にく = meat."
+          },
+          {
+            "q": "[八日]に パーティーが あります。",
+            "options": [
+              "はつか",
+              "はちにち",
+              "ようか",
+              "よっか"
+            ],
+            "answer": 2,
+            "why": "8th of the month = ようか. はつか is the 20th, よっか the 4th."
+          },
+          {
+            "q": "[白い] シャツを かいました。",
+            "options": [
+              "あかい",
+              "くろい",
+              "あおい",
+              "しろい"
+            ],
+            "answer": 3,
+            "why": "白い = しろい (white). 黒い くろい · 赤い あかい · 青い あおい."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Writing",
+        "intro": "もんだい２　[　　]の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[やすい] かばんです。",
+            "options": [
+              "案い",
+              "安い",
+              "女い",
+              "高い"
+            ],
+            "answer": 1,
+            "why": "やすい = 安い: a woman (女) under a roof (宀), safe and calm."
+          },
+          {
+            "q": "[ひだり]の ほうに ぎんこうが あります。",
+            "options": [
+              "左",
+              "右",
+              "石",
+              "在"
+            ],
+            "answer": 0,
+            "why": "ひだり = 左. 右 is みぎ — 左 has 工, 右 has 口."
+          },
+          {
+            "q": "[かめら]で しゃしんを とります。",
+            "options": [
+              "ガメラ",
+              "カヌラ",
+              "カメラ",
+              "カメテ"
+            ],
+            "answer": 2,
+            "why": "カメラ. ヌ (nu) looks like メ (me), and テ isn’t ラ."
+          },
+          {
+            "q": "[ごぜん] じゅうじに あいましょう。",
+            "options": [
+              "牛前",
+              "午後",
+              "干前",
+              "午前"
+            ],
+            "answer": 3,
+            "why": "ごぜん = 午前 (a.m.). 午 has no stroke poking through the top — that’s 牛 (cow)."
+          },
+          {
+            "q": "[はな]が すきです。",
+            "options": [
+              "化",
+              "花",
+              "苦",
+              "芸"
+            ],
+            "answer": 1,
+            "why": "はな = 花 (flower): grass (艹) on top of 化."
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · Fill the blank",
+        "intro": "もんだい３　（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "（　）を わすれましたから、えんぴつで かきます。",
+            "options": [
+              "ノート",
+              "けしゴム",
+              "かばん",
+              "ボールペン"
+            ],
+            "answer": 3,
+            "why": "Forgot my pen, so I’ll write in pencil."
+          },
+          {
+            "q": "きょうは さむいですから、（　）を きます。",
+            "options": [
+              "くつ",
+              "セーター",
+              "ぼうし",
+              "めがね"
+            ],
+            "answer": 1,
+            "why": "きます (wear) is for clothes on your body. くつは はきます · ぼうしは かぶります · めがねは かけます."
+          },
+          {
+            "q": "この こうえんは ひとが おおくて、（　）です。",
+            "options": [
+              "しずか",
+              "ひま",
+              "にぎやか",
+              "げんき"
+            ],
+            "answer": 2,
+            "why": "Lots of people = lively (にぎやか)."
+          },
+          {
+            "q": "まいあさ はを（　）。",
+            "options": [
+              "みがきます",
+              "あらいます",
+              "あびます",
+              "します"
+            ],
+            "answer": 0,
+            "why": "はを みがきます = brush your teeth. You wash (あらう) your face."
+          },
+          {
+            "q": "でんきを（　）、へやを でました。",
+            "options": [
+              "つけて",
+              "けして",
+              "あけて",
+              "しめて"
+            ],
+            "answer": 1,
+            "why": "Turned the light off (けして) and left the room. つける = turn on."
+          },
+          {
+            "q": "いもうとは（　）が ながいです。",
+            "options": [
+              "め",
+              "くち",
+              "かみ",
+              "て"
+            ],
+            "answer": 2,
+            "why": "かみが ながい = has long hair."
+          }
+        ]
+      },
+      {
+        "label": "Part 4 · Same meaning",
+        "intro": "もんだい４　[　　]の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[この へやは せまいです。]",
+            "options": [
+              "この へやは あかるくないです。",
+              "この へやは きれいじゃないです。",
+              "この へやは たかくないです。",
+              "この へやは ひろくないです。"
+            ],
+            "answer": 3,
+            "why": "Small (せまい) = not spacious (ひろくない)."
+          },
+          {
+            "q": "[おととい デパートへ いきました。]",
+            "options": [
+              "きのう デパートへ いきました。",
+              "ふつかまえに デパートへ いきました。",
+              "あさって デパートへ いきます。",
+              "みっかまえに デパートへ いきました。"
+            ],
+            "answer": 1,
+            "why": "おととい = the day before yesterday = two days ago (ふつかまえ). あさって is the day after tomorrow."
+          },
+          {
+            "q": "[リーさんは がっこうの せんせいです。]",
+            "options": [
+              "リーさんは がっこうで おしえて います。",
+              "リーさんは がっこうで べんきょうして います。",
+              "リーさんは がっこうで はたらいて いません。",
+              "リーさんは がっこうで まって います。"
+            ],
+            "answer": 0,
+            "why": "A teacher teaches (おしえて います). べんきょうする is what students do."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jlpt-n5-vocab-4",
+    "section": "vocab",
+    "title": "{文字|もじ}・{語彙|ごい}　れんしゅう　4",
+    "en": "JLPT N5 vocabulary practice 4",
+    "level": "N5 style · Genki 1 up to lesson 7",
+    "added": "2026-12-03",
+    "minutes": 20,
+    "items": [
+      {
+        "label": "Part 1 · Kanji reading",
+        "intro": "もんだい１　[　　]の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[本屋]で じしょを かいました。",
+            "options": [
+              "ほにゃ",
+              "ぼんや",
+              "ほんや",
+              "ほんいえ"
+            ],
+            "answer": 2,
+            "why": "本屋 = ほんや (bookshop). 〜屋 (や) = a shop: パンや, さかなや."
+          },
+          {
+            "q": "[九時]に ねます。",
+            "options": [
+              "きゅうじ",
+              "くじ",
+              "くうじ",
+              "きゅじ"
+            ],
+            "answer": 1,
+            "why": "Nine o’clock is くじ, never きゅうじ. Same for 4 (よじ) and 7 (しちじ)."
+          },
+          {
+            "q": "[冬]は さむいです。",
+            "options": [
+              "なつ",
+              "はる",
+              "あき",
+              "ふゆ"
+            ],
+            "answer": 3,
+            "why": "冬 = ふゆ (winter). 春 はる · 夏 なつ · 秋 あき."
+          },
+          {
+            "q": "ケーキを [半分] たべました。",
+            "options": [
+              "はんぶん",
+              "はんふん",
+              "はんぷん",
+              "ばんぶん"
+            ],
+            "answer": 0,
+            "why": "半分 = はんぶん (half). ふん / ぷん are the minute readings of 分 (五分 ごふん, 十分 じゅっぷん)."
+          },
+          {
+            "q": "[会社]は えきの ちかくです。",
+            "options": [
+              "がいしゃ",
+              "かいしや",
+              "かいしゃ",
+              "あいしゃ"
+            ],
+            "answer": 2,
+            "why": "会社 = かいしゃ, with a small ゃ."
+          },
+          {
+            "q": "[二十日]は にちようびです。",
+            "options": [
+              "にじゅうにち",
+              "はつか",
+              "ふつか",
+              "はつかい"
+            ],
+            "answer": 1,
+            "why": "The 20th = はつか. ふつか is the 2nd."
+          },
+          {
+            "q": "[少し] まって ください。",
+            "options": [
+              "すこし",
+              "すくし",
+              "しょうし",
+              "すごし"
+            ],
+            "answer": 0,
+            "why": "少し = すこし (a little). 少ない = すくない — that’s the trap."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Writing",
+        "intro": "もんだい２　[　　]の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[みせ]は じゅうじからです。",
+            "options": [
+              "広",
+              "店",
+              "庄",
+              "后"
+            ],
+            "answer": 1,
+            "why": "みせ = 店. 広 (ひろい) has the same roof but ム underneath."
+          },
+          {
+            "q": "[ぱん]を かいました。",
+            "options": [
+              "バン",
+              "ハン",
+              "パン",
+              "ペン"
+            ],
+            "answer": 2,
+            "why": "パン: a circle (゜) makes p. Two dots (゛) make b."
+          },
+          {
+            "q": "[おおきい] いぬですね。",
+            "options": [
+              "大きい",
+              "犬きい",
+              "太きい",
+              "天きい"
+            ],
+            "answer": 0,
+            "why": "おおきい = 大きい. 犬 (いぬ) and 太 have an extra dot; 天 has an extra line on top."
+          },
+          {
+            "q": "[くるま]で きました。",
+            "options": [
+              "東",
+              "軍",
+              "早",
+              "車"
+            ],
+            "answer": 3,
+            "why": "くるま = 車. 東 (ひがし) and 軍 look similar."
+          },
+          {
+            "q": "[すぽーつ]が すきです。",
+            "options": [
+              "スボーツ",
+              "スポーツ",
+              "ヌポーツ",
+              "スポーシ"
+            ],
+            "answer": 1,
+            "why": "スポーツ: ポ with a circle, ツ (tsu) not シ (shi), ス (su) not ヌ (nu)."
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · Fill the blank",
+        "intro": "もんだい３　（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "あめですから、（　）を もって いきます。",
+            "options": [
+              "かぎ",
+              "さいふ",
+              "かさ",
+              "とけい"
+            ],
+            "answer": 2,
+            "why": "Rain → umbrella (かさ)."
+          },
+          {
+            "q": "この ラーメンは（　）ですね。みずを ください。",
+            "options": [
+              "からい",
+              "あまい",
+              "つめたい",
+              "ひくい"
+            ],
+            "answer": 0,
+            "why": "Spicy (からい) food → you want water."
+          },
+          {
+            "q": "ちょっと（　）ですから、まどを あけましょう。",
+            "options": [
+              "さむい",
+              "あつい",
+              "くらい",
+              "ふるい"
+            ],
+            "answer": 1,
+            "why": "Hot (あつい) → open the window."
+          },
+          {
+            "q": "ドアの まえで くつを（　）ください。",
+            "options": [
+              "きて",
+              "はいて",
+              "かぶって",
+              "ぬいで"
+            ],
+            "answer": 3,
+            "why": "In Japan you take your shoes off (ぬいで) at the door. はく = put on (shoes)."
+          },
+          {
+            "q": "バスに（　）、がっこうへ いきます。",
+            "options": [
+              "おりて",
+              "はいって",
+              "のって",
+              "あるいて"
+            ],
+            "answer": 2,
+            "why": "バスに のって = take the bus. おりる = get off."
+          },
+          {
+            "q": "「１００えんです。」「とても（　）ですね。」",
+            "options": [
+              "ひくい",
+              "やすい",
+              "ちいさい",
+              "みじかい"
+            ],
+            "answer": 1,
+            "why": "100 yen is cheap (やすい). ひくい is low / short (height), not price."
+          }
+        ]
+      },
+      {
+        "label": "Part 4 · Same meaning",
+        "intro": "もんだい４　[　　]の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "[この えいがは つまらなかったです。]",
+            "options": [
+              "この えいがは ながかったです。",
+              "この えいがは おもしろくなかったです。",
+              "この えいがは たかかったです。",
+              "この えいがは おもしろかったです。"
+            ],
+            "answer": 1,
+            "why": "Boring = not interesting (おもしろくなかった). Watch the last option — it’s the opposite."
+          },
+          {
+            "q": "[しゅうまつは ひまです。]",
+            "options": [
+              "しゅうまつは たのしくないです。",
+              "しゅうまつは いそがしくないです。",
+              "しゅうまつは やすみじゃないです。",
+              "しゅうまつは げんきじゃないです。"
+            ],
+            "answer": 1,
+            "why": "Free (ひま) = not busy (いそがしくない)."
+          },
+          {
+            "q": "[おとうとは わたしより ３さい わかいです。]",
+            "options": [
+              "おとうとは わたしより ３さい うえです。",
+              "わたしは おとうとより ３さい わかいです。",
+              "わたしは おとうとより ３さい うえです。",
+              "おとうとと わたしは おなじ としです。"
+            ],
+            "answer": 2,
+            "why": "My brother is 3 years younger than me = I am 3 years older (うえ) than him."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jlpt-n5-grammar-1",
     "section": "grammar",
     "title": "{文法|ぶんぽう}　れんしゅう　1",
