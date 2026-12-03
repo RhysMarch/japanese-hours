@@ -107,7 +107,7 @@
             "why": "でんしゃ = 電車. 雷 (thunder) and 雪 (snow) look close — 電 has the tail at the bottom."
           },
           {
-            "q": "よる [テレビ]を みます。",
+            "q": "よる [てれび]を みます。",
             "options": [
               "テレピ",
               "テレヒ",
@@ -384,7 +384,7 @@
             "why": "あめ = 雨: the four dots are raindrops. 雪 (snow) and 電 have 雨 on top as a part."
           },
           {
-            "q": "[コーヒー]を ください。",
+            "q": "[こーひー]を ください。",
             "options": [
               "コーヒー",
               "コーピー",
