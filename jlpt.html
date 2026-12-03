@@ -98,6 +98,14 @@
   .j-score b { font-size: 26px; }
   .j-hist { font-size: 14px; color: var(--muted); margin-top: 8px; }
   .j-hist b { color: var(--jlpt); }
+  .weak { margin-top: 10px; font-size: 14px; }
+  .weak summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+  .weak ol { margin: 8px 0 0; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+  .weak li { border-top: 1px solid var(--line); padding-top: 8px; }
+  .weak .wq { font-size: 16px; line-height: 1.9; }
+  .weak .wa { color: var(--done); }
+  .weak .wx { color: var(--accent); }
+  .weak .times { float: right; font-size: 12px; color: var(--muted); }
   .j-actions { text-align: center; margin-top: 18px; display: flex; gap: 10px; justify-content: center; }
 
   /* listening */
@@ -272,6 +280,17 @@ function renderSet(r) {
   }
   const listen = r.section === 'listening', sec = SECTIONS.find(s => s.key === r.section);
   const scoreLine = jl.checked ? `<p class="j-score">Score <b>${scoreOf(r)}/${total(r)}</b> · time ${mmss(jl.secs)} (aim ${r.minutes}:00)</p>` : '';
+  const qs = r.items.flatMap((it, i) => it.questions.map((q, j) => ({ k: `${i}-${j}`, q, it })));
+  const qNum = k => qs.findIndex(x => x.k === k) + 1;
+  const missed = {};
+  tries(r.id).forEach(a => (a.wrong || []).forEach(w => { (missed[w.k] ||= { n: 0, picks: [] }).n++; missed[w.k].picks.push(w.p); }));
+  const weakList = Object.entries(missed).filter(([k]) => qs.some(x => x.k === k)).sort((a, b) => b[1].n - a[1].n || qNum(a[0]) - qNum(b[0]));
+  const plain = q => q.audio ? (q.en || '') : q.q;
+  const weak = weakList.length ? `<details class="weak"><summary>Weak spots: ${weakList.length} question${weakList.length > 1 ? 's' : ''} missed before (shows answers)</summary><ol>${weakList.map(([k, m]) => {
+      const { q, it } = qs.find(x => x.k === k), last = m.picks[m.picks.length - 1];
+      return `<li><span class="times">missed ${m.n}×</span><div class="wq jp" lang="ja"><b>${qNum(k)}.</b> ${q.audio ? esc(plain(q)) : rubyText(plain(q))} <span class="muted" style="font-size:13px">(${esc(it.label)})</span></div>
+        <div class="jp" lang="ja">${last == null ? '<span class="wx">not answered</span>' : `<span class="wx">✗ ${rubyText(q.options[last])}</span>`} → <span class="wa">✓ ${rubyText(q.options[q.answer])}</span></div>
+        <div class="muted">${esc(q.why)}</div></li>`; }).join('')}</ol></details>` : '';
   const hist = tries(r.id).length ? `<div class="j-hist">Your attempts: ${tries(r.id).map(a => `<b>${a.score}/${a.total}</b> (${shortDate(a.date)}${a.secs ? ', ' + mmss(a.secs) : ''})`).join(' → ')}</div>` : '';
   const text = it => it.info ? `<div class="j-info">
       <h3>${rubyText(it.info.title)}</h3>
@@ -312,6 +331,7 @@ function renderSet(r) {
       ${r.instructions ? `<div class="jp" lang="ja" style="margin-top:8px;font-size:16px;line-height:2">${rubyText(r.instructions)}</div>` : ''}
       ${r.note ? `<div class="muted" style="margin-top:6px;font-size:14px">${esc(r.note)}</div>` : ''}
       ${hist}
+      ${weak}
       ${scoreLine}
     </div>
     ${noVoice ? `<p class="warn">No Japanese voice found in this browser, so the audio can't play. Microsoft Edge has good built-in Japanese voices, or add Japanese speech in your device's language settings.</p>` : ''}
@@ -336,7 +356,9 @@ function check(r) {
   if (unanswered && !confirm(`${unanswered} question${unanswered > 1 ? 's' : ''} not answered. Check anyway?`)) return;
   stopAudio();
   jl.checked = true; jl.secs = Math.floor((Date.now() - jl.start) / 1000); clearInterval(jt);
-  recordAttempt(r.id, { date: new Date().toLocaleDateString('en-CA'), score: scoreOf(r), total: total(r), secs: jl.secs });
+  const wrong = r.items.flatMap((it, i) => it.questions.map((q, j) => [`${i}-${j}`, q]))
+    .filter(([k, q]) => jl.picks[k] !== q.answer).map(([k]) => ({ k, p: jl.picks[k] ?? null }));
+  recordAttempt(r.id, { date: new Date().toLocaleDateString('en-CA'), score: scoreOf(r), total: total(r), secs: jl.secs, wrong });
   route(); scrollTo(0, 0);
 }
 
