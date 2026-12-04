@@ -8401,5 +8401,137 @@
     ],
     "deck": "Vocab",
     "hook": "大 (big) + 使 (envoy, the 使 you know from 使う) + 館 (building): the big envoy's building"
+  },
+  {
+    "id": "anki-1796413832626",
+    "word": "いつも",
+    "kana": "いつも",
+    "meaning": "always / usually — adverb",
+    "examples": [
+      {
+        "jp": "いつも しちじに おきます。",
+        "kanji": "いつも七時に起きます。",
+        "en": "I always get up at seven."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "いつ (when?) + も (also): every 'when' → always"
+  },
+  {
+    "id": "anki-1796413832627",
+    "word": "もっと",
+    "kana": "もっと",
+    "meaning": "more — adverb",
+    "examples": [
+      {
+        "jp": "もっと たべて ください。",
+        "kanji": "もっと食べてください。",
+        "en": "Please eat more."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "My MOTTO: always want MORE"
+  },
+  {
+    "id": "anki-1796413832628",
+    "word": "なる",
+    "kana": "なる",
+    "masu": "なります",
+    "masuKana": "なります",
+    "group": "u-verb",
+    "groupNote": "noun / な-adj + に なる · い-adj: 〜く なる (さむく なる)",
+    "meaning": "to become",
+    "examples": [
+      {
+        "jp": "さむく なりました。",
+        "kanji": "寒くなりました。",
+        "en": "It's got cold."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "NAtuRally a caterpillar becomes a butterfly"
+  },
+  {
+    "id": "anki-1796413832629",
+    "word": "父",
+    "kana": "ちち",
+    "meaning": "(my) father — (my) father, used about YOUR own family · someone else's father = お父さん",
+    "examples": [
+      {
+        "jp": "ちちは かいしゃいんです。",
+        "kanji": "父は会社員です。",
+        "en": "My father is an office worker."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "Short and plain (ちち / はは) for your own family; the long polite お父さん / お母さん for other people's"
+  },
+  {
+    "id": "anki-1796413832630",
+    "word": "母",
+    "kana": "はは",
+    "meaning": "(my) mother — (my) mother, used about YOUR own family · someone else's mother = お母さん",
+    "examples": [
+      {
+        "jp": "はは は りょうりが じょうずです。",
+        "kanji": "母は料理が上手です。",
+        "en": "My mother is good at cooking."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "Short and plain (ちち / はは) for your own family; the long polite お父さん / お母さん for other people's"
+  },
+  {
+    "id": "anki-1796413832631",
+    "word": "大きな",
+    "kana": "おおきな",
+    "meaning": "big (before a noun) — only before a noun (大きな いえ) · 大きい also works there AND can end a sentence",
+    "examples": [
+      {
+        "jp": "おおきな いぬが います。",
+        "kanji": "大きな犬がいます。",
+        "en": "There's a big dog."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "Same as 大きい, but the な-ending glues it straight onto a noun"
+  },
+  {
+    "id": "anki-1796413832632",
+    "word": "止める",
+    "kana": "とめる",
+    "masu": "止めます",
+    "masuKana": "とめます",
+    "group": "ru-verb",
+    "groupNote": "X を とめる = stop something / park · 止まる = it stops by itself",
+    "meaning": "to stop (something) / to park",
+    "examples": [
+      {
+        "jp": "ここに くるまを とめて ください。",
+        "kanji": "ここに車を止めてください。",
+        "en": "Please park the car here."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "止 is the kanji in 止む (rain stopping): TOMEru = you stop it"
+  },
+  {
+    "id": "anki-1796413832633",
+    "word": "信じる",
+    "kana": "しんじる",
+    "masu": "信じます",
+    "masuKana": "しんじます",
+    "group": "ru-verb",
+    "groupNote": "X を しんじる",
+    "meaning": "to believe",
+    "examples": [
+      {
+        "jp": "わたしは あなたを しんじます。",
+        "kanji": "私はあなたを信じます。",
+        "en": "I believe you."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "信 = person 亻 + words 言: you believe a person's words"
   }
 ]
