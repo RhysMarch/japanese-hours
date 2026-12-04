@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-04",
   "vocab": {
-    "strong": 386,
-    "young": 185,
-    "new": 1
+    "strong": 398,
+    "young": 174,
+    "new": 0
   },
   "kanji": {
-    "strong": 83,
-    "young": 133,
+    "strong": 86,
+    "young": 130,
     "new": 0
   },
   "kanjiState": {
@@ -42,7 +42,7 @@
     "営": "young",
     "業": "young",
     "中": "young",
-    "入": "young",
+    "入": "strong",
     "口": "strong",
     "出": "strong",
     "止": "strong",
@@ -167,7 +167,7 @@
     "買": "young",
     "教": "young",
     "家": "strong",
-    "猫": "young",
+    "猫": "strong",
     "道": "young",
     "服": "young",
     "窓": "young",
@@ -180,7 +180,7 @@
     "新": "young",
     "週": "young",
     "晩": "young",
-    "兄": "young",
+    "兄": "strong",
     "姉": "young",
     "弟": "young",
     "昨": "young",
