@@ -8578,5 +8578,37 @@
     ],
     "deck": "Vocab",
     "hook": "砂 (sand) + 浜 (beach)"
+  },
+  {
+    "id": "anki-1796499413270",
+    "word": "得意",
+    "kana": "とくい",
+    "meaning": "strong point / good at — な-adjective · X が とくい · fine to say about yourself",
+    "examples": [
+      {
+        "jp": "わたしは えいごが とくいです。",
+        "kanji": "私は英語が得意です。",
+        "en": "English is my strong point."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "得 (gain) + 意 (mind): something your mind has gained. Fine to say about yourself, unlike じょうず",
+    "adj": "na"
+  },
+  {
+    "id": "anki-1796499413271",
+    "word": "苦手",
+    "kana": "にがて",
+    "meaning": "weak at / not comfortable with — な-adjective · X が にがて · opposite: とくい",
+    "examples": [
+      {
+        "jp": "スポーツが にがてです。",
+        "kanji": "スポーツが苦手です。",
+        "en": "I'm not good with sports."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "苦 (bitter) + 手 (hand): a bitter hand, something you can't handle. Also used for food or people you don't get on with",
+    "adj": "na"
   }
 ]
