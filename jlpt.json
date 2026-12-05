@@ -3706,11 +3706,11 @@
             ],
             "options": [
               "３にん",
-              "４にん",
               "５にん",
-              "６にん"
+              "６にん",
+              "４にん"
             ],
-            "answer": 1,
+            "answer": 3,
             "why": "Father, mother, brother and him = 4 people. The two dogs (二ひき) aren’t people — ひき counts animals.",
             "en": "W: How many people are in your family, Tanaka-san? M: My father, my mother, my older brother and me. And we have two dogs."
           }
@@ -4010,12 +4010,12 @@
               }
             ],
             "options": [
-              "おかし",
               "おちゃ",
               "おかしと おちゃ",
-              "なにも かいませんでした"
+              "なにも かいませんでした",
+              "おかし"
             ],
-            "answer": 0,
+            "answer": 3,
             "why": "She bought sweets. She wanted tea too (買いたかったですが), but it was expensive, so she didn’t.",
             "en": "M: How was Kyoto? W: It was fun. I bought sweets as a souvenir. I wanted to buy tea too, but it was expensive."
           },
