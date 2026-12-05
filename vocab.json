@@ -8874,5 +8874,19 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514872879",
+    "word": "",
+    "kana": "なんとなく",
+    "meaning": "for no particular reason / somehow — \"just because\", when you can't explain why · pairs well with べつに",
+    "examples": [
+      {
+        "jp": "「どうして にほんごを べんきょうして いますか。」「なんとなくです。」",
+        "kanji": "「どうして日本語を勉強していますか。」「何となくです。」",
+        "en": "\"Why are you studying Japanese?\" \"No particular reason.\""
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
