@@ -8629,5 +8629,250 @@
     ],
     "deck": "Vocab",
     "hook": "\"ARE you KOOL enough to walk?\" (aru-ku)"
+  },
+  {
+    "id": "anki-1796514636308",
+    "word": "近い",
+    "kana": "ちかい",
+    "adj": "i",
+    "meaning": "close / near — place から ちかい = close to · opposite: とおい (far)",
+    "examples": [
+      {
+        "jp": "えきから ちかくて、べんりです。",
+        "kanji": "駅から近くて、便利です。",
+        "en": "It’s close to the station, so it’s convenient."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636309",
+    "word": "外",
+    "kana": "そと",
+    "meaning": "outside — opposite: 中 (なか), inside",
+    "examples": [
+      {
+        "jp": "そとは まだ ゆきです。",
+        "kanji": "外はまだ雪です。",
+        "en": "It’s still snowing outside."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636310",
+    "word": "町",
+    "kana": "まち",
+    "meaning": "town — a bigger city: 市 (し)",
+    "examples": [
+      {
+        "jp": "ごご、まちを あるきました。",
+        "kanji": "午後、町を歩きました。",
+        "en": "In the afternoon I walked around the town."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636311",
+    "word": "降る",
+    "kana": "ふる",
+    "masu": "降ります",
+    "masuKana": "ふります",
+    "group": "u-verb",
+    "groupNote": "あめが ふる / ゆきが ふる",
+    "meaning": "to fall (rain / snow)",
+    "examples": [
+      {
+        "jp": "ろくじごろ、ゆきが ふりました。",
+        "kanji": "六時ごろ、雪が降りました。",
+        "en": "It snowed around six."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636312",
+    "word": "始める",
+    "kana": "はじめる",
+    "masu": "始めます",
+    "masuKana": "はじめます",
+    "group": "ru-verb",
+    "groupNote": "X を はじめる · はじめまして comes from this",
+    "meaning": "to start (something)",
+    "examples": [
+      {
+        "jp": "さんかげつまえに にほんごの べんきょうを はじめました。",
+        "kanji": "三ヶ月前に日本語の勉強を始めました。",
+        "en": "I started studying Japanese three months ago."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636313",
+    "word": "覚える",
+    "kana": "おぼえる",
+    "masu": "覚えます",
+    "masuKana": "おぼえます",
+    "group": "ru-verb",
+    "groupNote": "also \"to remember\"",
+    "meaning": "to memorise / learn",
+    "examples": [
+      {
+        "jp": "いちにちに じゅう ぐらい あたらしい たんごを おぼえます。",
+        "kanji": "一日に十ぐらい新しい単語を覚えます。",
+        "en": "I learn about ten new words a day."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636314",
+    "word": "言葉",
+    "kana": "ことば",
+    "meaning": "word / language — 言 (say) + 葉 (leaf): the leaves of speech",
+    "examples": [
+      {
+        "jp": "わからない ことばが たくさん あります。",
+        "kanji": "分からない言葉がたくさんあります。",
+        "en": "There are lots of words I don’t know."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636315",
+    "word": "黒い",
+    "kana": "くろい",
+    "adj": "i",
+    "meaning": "black — opposite: 白い (しろい)",
+    "examples": [
+      {
+        "jp": "くろい こねこは とても かわいかったです。",
+        "kanji": "黒い子猫はとても可愛かったです。",
+        "en": "The black kitten was really cute."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636316",
+    "word": "見せる",
+    "kana": "みせる",
+    "masu": "見せます",
+    "masuKana": "みせます",
+    "group": "ru-verb",
+    "groupNote": "person に thing を みせる · みせて ください = please show me",
+    "meaning": "to show",
+    "examples": [
+      {
+        "jp": "ちちに ぼうしを みせました。",
+        "kanji": "父に帽子を見せました。",
+        "en": "I showed my dad the hat."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636317",
+    "word": "野菜",
+    "kana": "やさい",
+    "meaning": "vegetables",
+    "examples": [
+      {
+        "jp": "やさいを きって ください。",
+        "kanji": "野菜を切ってください。",
+        "en": "Please cut the vegetables."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636318",
+    "word": "今度",
+    "kana": "こんど",
+    "meaning": "next time — can also mean \"this time\" — context tells you",
+    "examples": [
+      {
+        "jp": "こんど、ばんごはんを つくります。",
+        "kanji": "今度、晩ご飯を作ります。",
+        "en": "Next time, I’ll make dinner."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636319",
+    "word": "",
+    "kana": "だめ",
+    "adj": "na",
+    "meaning": "no good / not allowed — usually written in kana (kanji: 駄目)",
+    "examples": [
+      {
+        "jp": "おさけは だめですよ。",
+        "kanji": "お酒はだめですよ。",
+        "en": "No alcohol — it’s not allowed."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636320",
+    "word": "楽しみ",
+    "kana": "たのしみ",
+    "meaning": "looking forward to — X が たのしみです = I’m looking forward to X · from 楽しい",
+    "examples": [
+      {
+        "jp": "あねの たんじょうびが とても たのしみです。",
+        "kanji": "姉の誕生日がとても楽しみです。",
+        "en": "I’m really looking forward to my sister’s birthday."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636321",
+    "word": "危ない",
+    "kana": "あぶない",
+    "adj": "i",
+    "meaning": "dangerous — shouted on its own: あぶない! = watch out!",
+    "examples": [
+      {
+        "jp": "ゆきの ひに じてんしゃは あぶないですよ。",
+        "kanji": "雪の日に自転車は危ないですよ。",
+        "en": "Cycling on a snowy day is dangerous."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636322",
+    "word": "汚い",
+    "kana": "きたない",
+    "adj": "i",
+    "meaning": "dirty — opposite: きれい (careful: きれい is a な-adj)",
+    "examples": [
+      {
+        "jp": "へやは ちょっと きたなかったです。",
+        "kanji": "部屋はちょっと汚かったです。",
+        "en": "The room was a bit dirty."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796514636323",
+    "word": "〜ヶ月",
+    "kana": "かげつ",
+    "meaning": "… months (length of time) — いっかげつ · にかげつ · さんかげつ … · the month of: 〜がつ (三月 = March)",
+    "examples": [
+      {
+        "jp": "にほんごを さんかげつ べんきょうしました。",
+        "kanji": "日本語を三ヶ月勉強しました。",
+        "en": "I studied Japanese for three months."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
