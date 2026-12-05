@@ -437,6 +437,136 @@
           ]
         },
         {
+          "id": "wa-combos",
+          "title": "には・では・へは・とは・からは・までは",
+          "reading": "ni wa · de wa · e wa · to wa · kara wa · made wa",
+          "gist": "Particle + は: topic or contrast",
+          "note": "Keep the particle, add は after it. を and が are replaced by は instead (no をは / がは). Same pattern as にも・でも.",
+          "uses": [
+            {
+              "label": "The rule: keep the particle, add は",
+              "note": "に, で, へ, と, から and まで stay and は goes after them. を and が are replaced by は (no をは / がは). Same pattern as にも・でも.",
+              "examples": [
+                {
+                  "jp": "にほん[では] はしで たべます。",
+                  "kj": "日本[では]はしで食べます。",
+                  "en": "In Japan, people eat with chopsticks."
+                },
+                {
+                  "jp": "コーヒー[は] のみません。",
+                  "kj": "コーヒー[は]飲みません。",
+                  "en": "Coffee, I don't drink. (not をは)"
+                }
+              ]
+            },
+            {
+              "label": "には — where something is / destination / time",
+              "note": "Use where you'd use に: あります / います, going somewhere, a time.",
+              "examples": [
+                {
+                  "jp": "にほん[には] ふじさんが あります。",
+                  "kj": "日本[には]富士山があります。",
+                  "en": "In Japan, there is Mt Fuji."
+                },
+                {
+                  "jp": "とうきょう[には] いきましたが、おおさか[には] いきませんでした。",
+                  "kj": "東京[には]行きましたが、大阪[には]行きませんでした。",
+                  "en": "I went to Tokyo, but I didn't go to Osaka."
+                }
+              ]
+            },
+            {
+              "label": "では — place of an action / means",
+              "note": "Use where you'd use で: the place where you DO something, or the tool. Not the では in ではありません (= じゃないです).",
+              "examples": [
+                {
+                  "jp": "いえ[では] べんきょうしません。としょかんで します。",
+                  "kj": "家[では]勉強しません。図書館でします。",
+                  "en": "I don't study at home. I do it at the library."
+                },
+                {
+                  "jp": "でんしゃの なか[では] でんわしないで ください。",
+                  "kj": "電車の中[では]電話しないでください。",
+                  "en": "Please don't make phone calls on the train."
+                }
+              ]
+            },
+            {
+              "label": "には or では?",
+              "note": "Something EXISTS there (あります / います) → に → には. You DO something there → で → では.",
+              "examples": [
+                {
+                  "jp": "にほん[には] ふじさんが あります。",
+                  "kj": "日本[には]富士山があります。",
+                  "en": "In Japan there's Mt Fuji. (exists)"
+                },
+                {
+                  "jp": "にほん[では] はしで たべます。",
+                  "kj": "日本[では]はしで食べます。",
+                  "en": "In Japan people eat with chopsticks. (action)"
+                }
+              ]
+            },
+            {
+              "label": "へは — direction",
+              "note": "Use where you'd use へ. には means the same and is more common in speech.",
+              "examples": [
+                {
+                  "jp": "とうきょう[へは] しんかんせんで いきます。",
+                  "kj": "東京[へは]新幹線で行きます。",
+                  "en": "To Tokyo, I go by shinkansen."
+                },
+                {
+                  "jp": "うみ[へは] いきませんでした。",
+                  "kj": "海[へは]行きませんでした。",
+                  "en": "I didn't go to the sea (but I went other places)."
+                }
+              ]
+            },
+            {
+              "label": "とは — with a person",
+              "note": "Use where you'd use と for who you do something with. Usually contrasts one person with another.",
+              "examples": [
+                {
+                  "jp": "はは[とは] かいものに いきますが、ちち[とは] いきません。",
+                  "kj": "母[とは]買い物に行きますが、父[とは]行きません。",
+                  "en": "I go shopping with my mum, but not with my dad."
+                },
+                {
+                  "jp": "たなかさん[とは] よく はなします。",
+                  "kj": "田中さん[とは]よく話します。",
+                  "en": "With Tanaka-san, I talk a lot."
+                }
+              ]
+            },
+            {
+              "label": "からは・までは — from / as far as, until",
+              "note": "The starting or end point (place or time) becomes the topic: something changes at that point. Often used as a pair.",
+              "examples": [
+                {
+                  "jp": "えき[までは] あるきます。えき[からは] バスに のります。",
+                  "kj": "駅[までは]歩きます。駅[からは]バスに乗ります。",
+                  "en": "I walk as far as the station. From the station, I take a bus."
+                },
+                {
+                  "jp": "ごじ[までは] がっこうに います。",
+                  "kj": "五時[までは]学校にいます。",
+                  "en": "I'm at school until five."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796493067130,
+            1796493067131,
+            1796493067132,
+            1796493067133,
+            1796493067134,
+            1796493067135,
+            1796493067136
+          ]
+        },
+        {
           "id": "ne",
           "title": "ね",
           "reading": "ne",

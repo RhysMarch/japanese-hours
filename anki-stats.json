@@ -231,7 +231,7 @@
   "grammar": {
     "strong": 40,
     "young": 22,
-    "new": 13
+    "new": 14
   },
   "grammarState": {
     "wa": "strong",
@@ -247,6 +247,7 @@
     "mo-negative": "young",
     "mo-mo": "strong",
     "nanimo": "young",
+    "wa-combos": "new",
     "ne": "strong",
     "yone": "strong",
     "yo": "strong",
