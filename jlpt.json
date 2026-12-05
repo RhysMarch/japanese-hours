@@ -1511,6 +1511,229 @@
     ]
   },
   {
+    "id": "jlpt-n5-grammar-3",
+    "section": "grammar",
+    "title": "{文法|ぶんぽう}　れんしゅう　3",
+    "en": "JLPT N5 grammar practice 3",
+    "level": "N5 style · Genki 1 up to lesson 8",
+    "added": "2026-12-05",
+    "minutes": 20,
+    "items": [
+      {
+        "label": "Part 1 · Choose the grammar",
+        "intro": "もんだい１　（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "にほん（　）はしで ごはんを たべます。",
+            "options": [
+              "には",
+              "では",
+              "へは",
+              "とは"
+            ],
+            "answer": 1,
+            "why": "Eating is an action, so the place takes で → では (In Japan, people eat with chopsticks). には is for where something exists."
+          },
+          {
+            "q": "わたしの まち（　）えいがかんが ありません。",
+            "options": [
+              "では",
+              "からは",
+              "には",
+              "とは"
+            ],
+            "answer": 2,
+            "why": "あります shows where something exists, so it takes に → には (My town doesn't have a cinema)."
+          },
+          {
+            "q": "コーヒー（　）のみませんが、こうちゃは のみます。",
+            "options": [
+              "をは",
+              "には",
+              "では",
+              "は"
+            ],
+            "answer": 3,
+            "why": "は replaces を completely, so there's no をは. The は contrasts coffee with tea."
+          },
+          {
+            "q": "きのうは とても（　）です。",
+            "options": [
+              "さむかった",
+              "さむいでした",
+              "さむくて",
+              "さむい"
+            ],
+            "answer": 0,
+            "why": "い-adjective past: さむい → さむかったです. さむいでした is a common mistake."
+          },
+          {
+            "q": "ここで しゃしんを（　）ください。",
+            "options": [
+              "とって",
+              "とらない",
+              "とらないで",
+              "とりません"
+            ],
+            "answer": 2,
+            "why": "Short negative + で ください = please don't: とらないで ください."
+          },
+          {
+            "q": "あしたは あめが（　）と おもいます。",
+            "options": [
+              "ふります",
+              "ふって",
+              "ふる",
+              "ふりに"
+            ],
+            "answer": 2,
+            "why": "Short form + と おもいます = I think…: ふる と おもいます. Not the ます form."
+          },
+          {
+            "q": "えきまでは あるきます。えき（　）バスに のります。",
+            "options": [
+              "までは",
+              "からは",
+              "へは",
+              "では"
+            ],
+            "answer": 1,
+            "why": "\"As far as the station I walk. From the station I take a bus.\" From = から → からは."
+          },
+          {
+            "q": "この へやは（　）、ひろいです。",
+            "options": [
+              "きれいで",
+              "きれくて",
+              "きれいくて",
+              "きれいだ"
+            ],
+            "answer": 0,
+            "why": "きれい is a な-adjective (even though it ends in い), so its te-form is きれいで."
+          },
+          {
+            "q": "ここに すわって（　）いいですか。",
+            "options": [
+              "は",
+              "も",
+              "が",
+              "を"
+            ],
+            "answer": 1,
+            "why": "〜ても いいですか = may I…? : すわっても いいですか."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Star sentence",
+        "intro": "もんだい２　★に はいる ものは どれですか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "わたしは ＿＿＿　＿★＿　＿＿＿　＿＿＿ いきません。",
+            "options": [
+              "かいもの",
+              "とは",
+              "ちち",
+              "に"
+            ],
+            "answer": 1,
+            "why": "わたしは ちち とは★ かいもの に いきません. (I don't go shopping with my dad: とは contrasts him with others.)"
+          },
+          {
+            "q": "＿＿＿　＿＿＿　＿★＿　＿＿＿ でんわしないで ください。",
+            "options": [
+              "なか",
+              "では",
+              "でんしゃ",
+              "の"
+            ],
+            "answer": 0,
+            "why": "でんしゃ の なか★ では でんわしないで ください. (Please don't make phone calls on the train.)"
+          },
+          {
+            "q": "きのう ＿＿＿　＿＿＿　＿★＿　＿＿＿ かいました。",
+            "options": [
+              "へ",
+              "くつを",
+              "いって",
+              "デパート"
+            ],
+            "answer": 2,
+            "why": "きのう デパート へ いって★ くつを かいました. て-form joins the actions in order."
+          },
+          {
+            "q": "＿＿＿　＿＿＿　＿★＿　＿＿＿ が あります。",
+            "options": [
+              "おてら",
+              "にほん",
+              "には",
+              "たくさん"
+            ],
+            "answer": 3,
+            "why": "にほん には たくさん★ おてら が あります. (In Japan there are lots of temples.)"
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · Text grammar",
+        "intro": "もんだい３　つぎの ぶんしょうを よんで、【１】から【４】に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "text": [
+          "わたしの しゅうまつ",
+          "どようびに ともだちと うみへ いきました。うみ【１】 ひとが たくさん いました。わたしたちは ビーチで およいで、すなはまで おべんとうを【２】。",
+          "えきまでは あるいて、えき【３】 バスで いきました。",
+          "うみは とても【４】。また いきたいです。"
+        ],
+        "en": "My weekend — On Saturday I went to the sea with a friend. There were lots of people at the sea. We swam at the beach and ate our packed lunches on the sand. We walked as far as the station, and from the station we went by bus. The sea was really fun. I want to go again.",
+        "questions": [
+          {
+            "q": "【１】",
+            "options": [
+              "では",
+              "には",
+              "とは",
+              "からは"
+            ],
+            "answer": 1,
+            "why": "いました shows where people were (existence), so に → には."
+          },
+          {
+            "q": "【２】",
+            "options": [
+              "たべて",
+              "たべたい",
+              "たべました",
+              "たべます"
+            ],
+            "answer": 2,
+            "why": "It happened on Saturday, so past: たべました."
+          },
+          {
+            "q": "【３】",
+            "options": [
+              "までは",
+              "には",
+              "では",
+              "からは"
+            ],
+            "answer": 3,
+            "why": "\"From the station\" = から → からは, pairing with えきまでは before it."
+          },
+          {
+            "q": "【４】",
+            "options": [
+              "たのしかったです",
+              "たのしいでした",
+              "たのしくて",
+              "たのしいだった"
+            ],
+            "answer": 0,
+            "why": "い-adjective past: たのしい → たのしかったです."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jlpt-n5-set-1",
     "section": "reading",
     "title": "{読解|どっかい}　れんしゅう　1",
