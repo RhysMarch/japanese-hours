@@ -3511,5 +3511,661 @@
         ]
       }
     ]
+  },
+  {
+    "id": "jlpt-n5-listening-5",
+    "section": "listening",
+    "title": "{聴解|ちょうかい}　れんしゅう　5",
+    "en": "JLPT N5 listening practice 5",
+    "level": "N5 style · Genki 1 up to lesson 7",
+    "added": "2026-12-05",
+    "minutes": 12,
+    "note": "The audio is your browser’s Japanese voice. \"Once (exam)\" lets each clip play one time, like the real test. The script shows after you check.",
+    "items": [
+      {
+        "label": "Part 1 · Task",
+        "intro": "もんだい１　はじめに しつもんを きいて ください。それから はなしを きいて、１から４の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。ふたりは どこで {会|あ}いますか。"
+              },
+              {
+                "who": "M",
+                "say": "あしたの べんきょう、{図書館|としょかん}で しませんか。"
+              },
+              {
+                "who": "F",
+                "say": "{図書館|としょかん}は あした {休|やす}みですよ。"
+              },
+              {
+                "who": "M",
+                "say": "そうですか。じゃあ、{駅|えき}の {前|まえ}の きっさてんは どうですか。"
+              },
+              {
+                "who": "F",
+                "say": "あそこは ちょっと うるさいですね。わたしの うちは どうですか。{駅|えき}から {近|ちか}いですよ。"
+              },
+              {
+                "who": "M",
+                "say": "いいですね。じゃあ、そう しましょう。"
+              },
+              {
+                "who": "N",
+                "say": "ふたりは どこで {会|あ}いますか。"
+              }
+            ],
+            "options": [
+              "としょかん",
+              "きっさてん",
+              "おんなの ひとの うち",
+              "えき"
+            ],
+            "answer": 2,
+            "why": "The library is closed, the café is noisy, so they study at her place. そう しましょう = let’s do that (agreeing to the last idea).",
+            "en": "M: Want to study at the library tomorrow? W: The library is closed tomorrow. M: Oh. Then how about the café in front of the station? W: It’s a bit noisy there. How about my place? It’s close to the station. M: Sounds good. Let’s do that."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{店|みせ}の {人|ひと}が {話|はな}して います。この {店|みせ}は {日曜日|にちようび}は {何時|なんじ}までですか。"
+              },
+              {
+                "who": "F",
+                "say": "この {店|みせ}は {午前|ごぜん} {十時|じゅうじ}から {午後|ごご} {八時|はちじ}までです。でも、{土曜日|どようび}と {日曜日|にちようび}は {六時|ろくじ}までです。{月曜日|げつようび}は {休|やす}みです。"
+              },
+              {
+                "who": "N",
+                "say": "この {店|みせ}は {日曜日|にちようび}は {何時|なんじ}までですか。"
+              }
+            ],
+            "options": [
+              "８じ",
+              "６じ",
+              "１０じ",
+              "７じ"
+            ],
+            "answer": 1,
+            "why": "Normally until 8, but Saturdays and Sundays only until 6. でも often brings the exception the question is about.",
+            "en": "This shop is open from 10 a.m. to 8 p.m. But on Saturdays and Sundays it’s until 6. It’s closed on Mondays."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}は どの シャツを {買|か}いますか。"
+              },
+              {
+                "who": "M",
+                "say": "この {白|しろ}い シャツは どうですか。"
+              },
+              {
+                "who": "F",
+                "say": "いいですね。でも、ちょっと {高|たか}いですね。あの {青|あお}い シャツは {安|やす}いですよ。"
+              },
+              {
+                "who": "M",
+                "say": "{青|あお}いのは ちょっと {小|ちい}さいです。じゃあ、{白|しろ}いのを {買|か}います。"
+              },
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}は どの シャツを {買|か}いますか。"
+              }
+            ],
+            "options": [
+              "しろい シャツ",
+              "あおい シャツ",
+              "くろい シャツ",
+              "あかい シャツ"
+            ],
+            "answer": 0,
+            "why": "The blue one is cheaper but too small, so he buys the white one. 白いの = the white one.",
+            "en": "M: How about this white shirt? W: Nice. But it’s a bit expensive. That blue shirt is cheap. M: The blue one is a bit small. Then I’ll buy the white one."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Key point",
+        "intro": "もんだい２　はじめに しつもんを きいて ください。それから はなしを きいて、１から４の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は どうして おくれましたか。"
+              },
+              {
+                "who": "M",
+                "say": "おそかったですね。どう しましたか。"
+              },
+              {
+                "who": "F",
+                "say": "すみません。けさは {七時|しちじ}に おきました。でも、さいふを うちに わすれました。それで、うちへ かえりました。"
+              },
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}は どうして おくれましたか。"
+              }
+            ],
+            "options": [
+              "ねぼうしましたから",
+              "でんしゃが おくれましたから",
+              "さいふを わすれましたから",
+              "びょうきでしたから"
+            ],
+            "answer": 2,
+            "why": "She got up on time (7:00), but forgot her wallet and went back home. それで = so / that’s why.",
+            "en": "M: You’re late. What happened? W: Sorry. I got up at 7 this morning. But I left my wallet at home. So I went back home."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は {昼|ひる}ごはんに {何|なに}を {食|た}べましたか。"
+              },
+              {
+                "who": "F",
+                "say": "きょうの {昼|ひる}は そばやへ {行|い}きました。そばが {食|た}べたかったです。でも、そばは もう ありませんでした。それで、うどんを {食|た}べました。おいしかったです。"
+              },
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}は {昼|ひる}ごはんに {何|なに}を {食|た}べましたか。"
+              }
+            ],
+            "options": [
+              "そば",
+              "うどん",
+              "ラーメン",
+              "すし"
+            ],
+            "answer": 1,
+            "why": "She wanted soba (〜たかった), but it had run out, so she had udon.",
+            "en": "For lunch today I went to a soba restaurant. I wanted soba. But there was no soba left. So I had udon. It was good."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}の かぞくは {何人|なんにん}ですか。"
+              },
+              {
+                "who": "F",
+                "say": "{田中|たなか}さんの かぞくは {何人|なんにん}ですか。"
+              },
+              {
+                "who": "M",
+                "say": "{父|ちち}と {母|はは}と {兄|あに}と わたしです。それから、いぬが {二|に}ひき います。"
+              },
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}の かぞくは {何人|なんにん}ですか。"
+              }
+            ],
+            "options": [
+              "３にん",
+              "４にん",
+              "５にん",
+              "６にん"
+            ],
+            "answer": 1,
+            "why": "Father, mother, brother and him = 4 people. The two dogs (二ひき) aren’t people — ひき counts animals.",
+            "en": "W: How many people are in your family, Tanaka-san? M: My father, my mother, my older brother and me. And we have two dogs."
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · What do you say?",
+        "intro": "もんだい３　ばめんを みながら しつもんを きいて ください。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "あさ、がっこうへ {行|い}きます。かぞくに {何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "ただいま。",
+              "いってきます。",
+              "おかえりなさい。"
+            ],
+            "answer": 1,
+            "why": "Leaving home: いってきます. Coming home: ただいま. The family answers: おかえりなさい.",
+            "en": "You’re leaving for school in the morning. What do you say to your family?",
+            "spoken": true,
+            "scene": "🚪 Picture: you at the front door with your school bag, family waving"
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{道|みち}を {教|おし}えて もらいました。{何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "ありがとうございました。",
+              "どういたしまして。",
+              "いただきます。"
+            ],
+            "answer": 0,
+            "why": "Thanking someone for help they’ve given: ありがとうございました. どういたしまして is the reply to a thank-you.",
+            "en": "Someone has just shown you the way. What do you say?",
+            "spoken": true,
+            "scene": "🗺 Picture: a stranger pointing down the street for you"
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{店|みせ}で とけいの ねだんを {聞|き}きたいです。{何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "これは なんですか。",
+              "これを ください。",
+              "これは いくらですか。"
+            ],
+            "answer": 2,
+            "why": "Asking a price: いくらですか. これを ください means you’re buying it.",
+            "en": "In a shop you want to ask the price of a watch. What do you say?",
+            "spoken": true,
+            "scene": "⌚ Picture: you pointing at a watch in a glass case"
+          }
+        ]
+      },
+      {
+        "label": "Part 4 · Quick reply",
+        "intro": "もんだい４　えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい こたえを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "M",
+                "say": "きょうは {何曜日|なんようび}ですか。"
+              }
+            ],
+            "options": [
+              "じゅうにがつです。",
+              "さんじです。",
+              "もくようびです。"
+            ],
+            "answer": 2,
+            "why": "なんようび = which day of the week.",
+            "en": "What day is it today?",
+            "spoken": true,
+            "optVoice": "F"
+          },
+          {
+            "audio": [
+              {
+                "who": "F",
+                "say": "この {近|ちか}くに ぎんこうが ありますか。"
+              }
+            ],
+            "options": [
+              "はい、ぎんこういんです。",
+              "ええ、えきの まえに あります。",
+              "いいえ、いきません。"
+            ],
+            "answer": 1,
+            "why": "Is there a bank nearby? → yes, in front of the station.",
+            "en": "Is there a bank near here?",
+            "spoken": true,
+            "optVoice": "M"
+          },
+          {
+            "audio": [
+              {
+                "who": "M",
+                "say": "ここに すわっても いいですか。"
+              }
+            ],
+            "options": [
+              "はい、どうぞ。",
+              "はい、すわりました。",
+              "いいえ、すわりません。"
+            ],
+            "answer": 0,
+            "why": "〜ても いいですか asks permission → はい、どうぞ.",
+            "en": "May I sit here?",
+            "spoken": true,
+            "optVoice": "F"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jlpt-n5-listening-6",
+    "section": "listening",
+    "title": "{聴解|ちょうかい}　れんしゅう　6",
+    "en": "JLPT N5 listening practice 6",
+    "level": "N5 style · Genki 1 up to lesson 7",
+    "added": "2026-12-05",
+    "minutes": 12,
+    "note": "The audio is your browser’s Japanese voice. \"Once (exam)\" lets each clip play one time, like the real test. The script shows after you check.",
+    "items": [
+      {
+        "label": "Part 1 · Task",
+        "intro": "もんだい１　はじめに しつもんを きいて ください。それから はなしを きいて、１から４の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は {友達|ともだち}に {何|なに}を {買|か}いますか。"
+              },
+              {
+                "who": "F",
+                "say": "{友達|ともだち}の たんじょうびに {何|なに}を あげましょうか。"
+              },
+              {
+                "who": "M",
+                "say": "{本|ほん}は どうですか。"
+              },
+              {
+                "who": "F",
+                "say": "{本|ほん}は きょねん あげました。"
+              },
+              {
+                "who": "M",
+                "say": "じゃあ、{花|はな}は？"
+              },
+              {
+                "who": "F",
+                "say": "うーん、{友達|ともだち}は ケーキが {大好|だいす}きですから、ケーキを {買|か}います。"
+              },
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}は {友達|ともだち}に {何|なに}を {買|か}いますか。"
+              }
+            ],
+            "options": [
+              "ほん",
+              "はな",
+              "ケーキ",
+              "シーディー"
+            ],
+            "answer": 2,
+            "why": "A book was last year’s present, flowers got an “うーん”, and the friend loves cake.",
+            "en": "W: What shall I give my friend for her birthday? M: How about a book? W: I gave her a book last year. M: Then flowers? W: Hmm, she loves cake, so I’ll buy a cake."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は はこを どこに おきますか。"
+              },
+              {
+                "who": "F",
+                "say": "この はこは どこに おきますか。"
+              },
+              {
+                "who": "M",
+                "say": "つくえの {上|うえ}に おいて ください。あ、つくえの {上|うえ}は せまいですね。じゃあ、いすの {下|した}に おいて ください。"
+              },
+              {
+                "who": "F",
+                "say": "はい、わかりました。"
+              },
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}は はこを どこに おきますか。"
+              }
+            ],
+            "options": [
+              "つくえの うえ",
+              "いすの した",
+              "いすの うえ",
+              "つくえの した"
+            ],
+            "answer": 1,
+            "why": "He changes his mind: the desk is too small, so under the chair. The last instruction wins.",
+            "en": "W: Where shall I put this box? M: Put it on the desk. Oh, the desk is too cramped. Then put it under the chair. W: Okay."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{先生|せんせい}が {話|はな}して います。{学生|がくせい}は {何時|なんじ}に ここに {来|き}ますか。"
+              },
+              {
+                "who": "M",
+                "say": "あしたは バスで びじゅつかんへ {行|い}きます。バスは {九時|くじ} {十五分|じゅうごふん}に {出|で}ます。みなさん、{八時|はちじ} {四十五分|よんじゅうごふん}に ここに {来|き}て ください。"
+              },
+              {
+                "who": "N",
+                "say": "{学生|がくせい}は {何時|なんじ}に ここに {来|き}ますか。"
+              }
+            ],
+            "options": [
+              "９じ１５ふん",
+              "８じ１５ふん",
+              "８じ４５ふん",
+              "９じ"
+            ],
+            "answer": 2,
+            "why": "The bus leaves at 9:15, but students come at 8:45. The first time you hear is the trap again.",
+            "en": "Tomorrow we’re going to the art museum by bus. The bus leaves at 9:15. Everyone, please come here at 8:45."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Key point",
+        "intro": "もんだい２　はじめに しつもんを きいて ください。それから はなしを きいて、１から４の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}は どうして パーティーに {行|い}きませんか。"
+              },
+              {
+                "who": "F",
+                "say": "あしたの パーティー、{来|き}ますか。"
+              },
+              {
+                "who": "M",
+                "say": "{行|い}きたいですが…。あしたは アルバイトが あります。"
+              },
+              {
+                "who": "F",
+                "say": "そうですか。ざんねんですね。"
+              },
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}は どうして パーティーに {行|い}きませんか。"
+              }
+            ],
+            "options": [
+              "びょうきですから",
+              "アルバイトが ありますから",
+              "パーティーが きらいですから",
+              "テストが ありますから"
+            ],
+            "answer": 1,
+            "why": "He wants to go (行きたいですが…) but has a part-time job tomorrow.",
+            "en": "W: Are you coming to the party tomorrow? M: I’d like to, but… I have work (my part-time job) tomorrow. W: I see. That’s a shame."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。{女|おんな}の {人|ひと}は きょうとで {何|なに}を {買|か}いましたか。"
+              },
+              {
+                "who": "M",
+                "say": "きょうとは どうでしたか。"
+              },
+              {
+                "who": "F",
+                "say": "たのしかったです。おみやげに おかしを {買|か}いました。おちゃも {買|か}いたかったですが、{高|たか}かったです。"
+              },
+              {
+                "who": "N",
+                "say": "{女|おんな}の {人|ひと}は きょうとで {何|なに}を {買|か}いましたか。"
+              }
+            ],
+            "options": [
+              "おかし",
+              "おちゃ",
+              "おかしと おちゃ",
+              "なにも かいませんでした"
+            ],
+            "answer": 0,
+            "why": "She bought sweets. She wanted tea too (買いたかったですが), but it was expensive, so she didn’t.",
+            "en": "M: How was Kyoto? W: It was fun. I bought sweets as a souvenir. I wanted to buy tea too, but it was expensive."
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}が {話|はな}して います。{男|おとこ}の {人|ひと}は きのう {何時|なんじ}に {寝|ね}ましたか。"
+              },
+              {
+                "who": "M",
+                "say": "きのうは {十一時|じゅういちじ}に {寝|ね}たかったです。でも、しゅくだいが たくさん ありました。それで、{一時|いちじ}に {寝|ね}ました。けさは とても ねむいです。"
+              },
+              {
+                "who": "N",
+                "say": "{男|おとこ}の {人|ひと}は きのう {何時|なんじ}に {寝|ね}ましたか。"
+              }
+            ],
+            "options": [
+              "１１じ",
+              "１２じ",
+              "１じ",
+              "２じ"
+            ],
+            "answer": 2,
+            "why": "He wanted to sleep at 11, but homework kept him up until 1.",
+            "en": "Yesterday I wanted to go to bed at 11. But I had lots of homework. So I went to bed at 1. I’m really sleepy this morning."
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · What do you say?",
+        "intro": "もんだい３　ばめんを みながら しつもんを きいて ください。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "がっこうから うちへ かえりました。{何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "いってきます。",
+              "ただいま。",
+              "おじゃまします。"
+            ],
+            "answer": 1,
+            "why": "Arriving home: ただいま. おじゃまします is for entering someone else’s home.",
+            "en": "You get home from school. What do you say?",
+            "spoken": true,
+            "scene": "🏠 Picture: you opening your own front door, taking your shoes off"
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "はじめて {会|あ}った {人|ひと}です。{何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "はじめまして。",
+              "ひさしぶりですね。",
+              "さようなら。"
+            ],
+            "answer": 0,
+            "why": "First meeting: はじめまして. ひさしぶり is for someone you haven’t seen for a long time.",
+            "en": "You meet someone for the first time. What do you say?",
+            "spoken": true,
+            "scene": "🤝 Picture: two people bowing to each other"
+          },
+          {
+            "audio": [
+              {
+                "who": "N",
+                "say": "{先生|せんせい}の {話|はなし}が わかりませんでした。{何|なん}と {言|い}いますか。"
+              }
+            ],
+            "options": [
+              "ごちそうさまでした。",
+              "いってらっしゃい。",
+              "もう いちど おねがいします。"
+            ],
+            "answer": 2,
+            "why": "もう いちど おねがいします = once more, please. Very useful in class!",
+            "en": "You didn’t understand what the teacher said. What do you say?",
+            "spoken": true,
+            "scene": "❓ Picture: a teacher talking, you looking confused"
+          }
+        ]
+      },
+      {
+        "label": "Part 4 · Quick reply",
+        "intro": "もんだい４　えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい こたえを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "audio": [
+              {
+                "who": "M",
+                "say": "おしごとは？"
+              }
+            ],
+            "options": [
+              "かいしゃいんです。",
+              "しごとです。",
+              "ごぜん くじからです。"
+            ],
+            "answer": 0,
+            "why": "おしごとは？ asks what you do for work.",
+            "en": "What’s your job?",
+            "spoken": true,
+            "optVoice": "F"
+          },
+          {
+            "audio": [
+              {
+                "who": "F",
+                "say": "きのうの えいが、どうでしたか。"
+              }
+            ],
+            "options": [
+              "えいがかんで みました。",
+              "とても おもしろかったです。",
+              "ともだちと いきます。"
+            ],
+            "answer": 1,
+            "why": "どうでしたか asks how it was → an opinion, in the past.",
+            "en": "How was the film yesterday?",
+            "spoken": true,
+            "optVoice": "M"
+          },
+          {
+            "audio": [
+              {
+                "who": "M",
+                "say": "すみません、トイレは どこですか。"
+              }
+            ],
+            "options": [
+              "トイレです。",
+              "いいえ、ちがいます。",
+              "あちらです。"
+            ],
+            "answer": 2,
+            "why": "どこ = where → あちらです (over there).",
+            "en": "Excuse me, where’s the toilet?",
+            "spoken": true,
+            "optVoice": "F"
+          }
+        ]
+      }
+    ]
   }
 ]
