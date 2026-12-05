@@ -6,8 +6,8 @@
     "new": 0
   },
   "kanji": {
-    "strong": 86,
-    "young": 130,
+    "strong": 88,
+    "young": 128,
     "new": 0
   },
   "kanjiState": {
@@ -41,7 +41,7 @@
     "日": "strong",
     "営": "young",
     "業": "young",
-    "中": "young",
+    "中": "strong",
     "入": "strong",
     "口": "strong",
     "出": "strong",
@@ -84,7 +84,7 @@
     "左": "strong",
     "右": "young",
     "子": "strong",
-    "先": "young",
+    "先": "strong",
     "生": "young",
     "朝": "strong",
     "夜": "young",
