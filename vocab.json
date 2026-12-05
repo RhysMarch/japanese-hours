@@ -8533,5 +8533,50 @@
     ],
     "deck": "Vocab",
     "hook": "信 = person 亻 + words 言: you believe a person's words"
+  },
+  {
+    "id": "anki-1796495206154",
+    "word": "",
+    "kana": "ビーチ",
+    "meaning": "beach (resort-style)",
+    "examples": [
+      {
+        "jp": "なつやすみに ビーチで およぎました。",
+        "kanji": "",
+        "en": "I swam at the beach in the summer holidays."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "From English \"beach\". For a holiday beach; for going to the beach in general, people often just say 海に 行きます"
+  },
+  {
+    "id": "anki-1796495206155",
+    "word": "浜辺",
+    "kana": "はまべ",
+    "meaning": "beach / seashore",
+    "examples": [
+      {
+        "jp": "ゆうがた はまべを あるきました。",
+        "kanji": "夕方浜辺を歩きました。",
+        "en": "I walked along the beach in the evening."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "浜 (beach) + 辺 (area, side): the area by the beach"
+  },
+  {
+    "id": "anki-1796495206156",
+    "word": "砂浜",
+    "kana": "すなはま",
+    "meaning": "sandy beach",
+    "examples": [
+      {
+        "jp": "この すなはまは とても きれいです。",
+        "kanji": "この砂浜はとてもきれいです。",
+        "en": "This sandy beach is very beautiful."
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "砂 (sand) + 浜 (beach)"
   }
 ]
