@@ -8610,5 +8610,24 @@
     "deck": "Vocab",
     "hook": "苦 (bitter) + 手 (hand): a bitter hand, something you can't handle. Also used for food or people you don't get on with",
     "adj": "na"
+  },
+  {
+    "id": "anki-1796513122193",
+    "word": "歩く",
+    "kana": "あるく",
+    "masu": "歩きます",
+    "masuKana": "あるきます",
+    "group": "u-verb",
+    "groupNote": "あるいて = on foot (えきまで あるいて 10ぷん)",
+    "meaning": "to walk",
+    "examples": [
+      {
+        "jp": "まいにち こうえんを あるきます。",
+        "en": "I walk in the park every day.",
+        "kanji": "毎日公園を歩きます。"
+      }
+    ],
+    "deck": "Vocab",
+    "hook": "\"ARE you KOOL enough to walk?\" (aru-ku)"
   }
 ]
