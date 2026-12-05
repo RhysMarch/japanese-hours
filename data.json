@@ -551,5 +551,13 @@
     "anki_kanji": 0.25,
     "anki_vocab": 0.25,
     "listening": 0.5
+  },
+  "2026-12-05": {
+    "genki": 0.5,
+    "writing": 2,
+    "anki_kanji": 0.25,
+    "anki_vocab": 0.25,
+    "reading": 1,
+    "listening": 1
   }
 }
