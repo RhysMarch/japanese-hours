@@ -8902,5 +8902,622 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503334",
+    "word": "遠い",
+    "kana": "とおい",
+    "adj": "i",
+    "meaning": "far — place から とおい · opposite: ちかい",
+    "examples": [
+      {
+        "jp": "がっこうは うちから とおいです。",
+        "kanji": "学校は家から遠いです。",
+        "en": "School is far from my house."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503335",
+    "word": "広い",
+    "kana": "ひろい",
+    "adj": "i",
+    "meaning": "spacious / wide — opposite: せまい",
+    "examples": [
+      {
+        "jp": "この へやは ひろいですね。",
+        "kanji": "この部屋は広いですね。",
+        "en": "This room is spacious, isn’t it?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503336",
+    "word": "冷たい",
+    "kana": "つめたい",
+    "adj": "i",
+    "meaning": "cold (to the touch) — drinks, water, hands · cold weather is さむい",
+    "examples": [
+      {
+        "jp": "つめたい みずを ください。",
+        "kanji": "冷たい水をください。",
+        "en": "Cold water, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503337",
+    "word": "甘い",
+    "kana": "あまい",
+    "adj": "i",
+    "meaning": "sweet — あまい もの = sweet things",
+    "examples": [
+      {
+        "jp": "この ケーキは とても あまいです。",
+        "kanji": "このケーキはとても甘いです。",
+        "en": "This cake is very sweet."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503338",
+    "word": "多い",
+    "kana": "おおい",
+    "adj": "i",
+    "meaning": "many / a lot — used as X が おおい, not before a noun (use たくさんの)",
+    "examples": [
+      {
+        "jp": "この まちは ひとが おおいです。",
+        "kanji": "この町は人が多いです。",
+        "en": "There are a lot of people in this town."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503339",
+    "word": "少ない",
+    "kana": "すくない",
+    "adj": "i",
+    "meaning": "few / little — opposite: おおい · すこし = a little (adverb)",
+    "examples": [
+      {
+        "jp": "きょうは しゅくだいが すくないです。",
+        "kanji": "今日は宿題が少ないです。",
+        "en": "There isn’t much homework today."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503340",
+    "word": "強い",
+    "kana": "つよい",
+    "adj": "i",
+    "meaning": "strong — opposite: よわい",
+    "examples": [
+      {
+        "jp": "きょうは かぜが つよいです。",
+        "kanji": "今日は風が強いです。",
+        "en": "The wind is strong today."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503341",
+    "word": "弱い",
+    "kana": "よわい",
+    "adj": "i",
+    "meaning": "weak — opposite: つよい",
+    "examples": [
+      {
+        "jp": "この チームは よわいです。",
+        "kanji": "このチームは弱いです。",
+        "en": "This team is weak."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503342",
+    "word": "同じ",
+    "kana": "おなじ",
+    "meaning": "the same — no な before a noun: おなじ クラス",
+    "examples": [
+      {
+        "jp": "わたしと ともだちは おなじ クラスです。",
+        "kanji": "私と友達は同じクラスです。",
+        "en": "My friend and I are in the same class."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503343",
+    "word": "大切",
+    "kana": "たいせつ",
+    "adj": "na",
+    "meaning": "important / precious — たいせつな もの = something precious",
+    "examples": [
+      {
+        "jp": "かぞくは とても たいせつです。",
+        "kanji": "家族はとても大切です。",
+        "en": "Family is very important."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503344",
+    "word": "置く",
+    "kana": "おく",
+    "masu": "置きます",
+    "masuKana": "おきます",
+    "group": "u-verb",
+    "groupNote": "place に thing を おく",
+    "meaning": "to put / place",
+    "examples": [
+      {
+        "jp": "かばんを いすの うえに おいて ください。",
+        "kanji": "鞄を椅子の上に置いてください。",
+        "en": "Please put the bag on the chair."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503345",
+    "word": "出る",
+    "kana": "でる",
+    "masu": "出ます",
+    "masuKana": "でます",
+    "group": "ru-verb",
+    "groupNote": "place を でる: うちを でます = leave home",
+    "meaning": "to leave / go out",
+    "examples": [
+      {
+        "jp": "まいあさ はちじに うちを でます。",
+        "kanji": "毎朝八時に家を出ます。",
+        "en": "I leave home at 8 every morning."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503346",
+    "word": "出す",
+    "kana": "だす",
+    "masu": "出します",
+    "masuKana": "だします",
+    "group": "u-verb",
+    "groupNote": "しゅくだいを だす = hand in homework",
+    "meaning": "to take out / hand in",
+    "examples": [
+      {
+        "jp": "しゅくだいを だして ください。",
+        "kanji": "宿題を出してください。",
+        "en": "Please hand in your homework."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503347",
+    "word": "走る",
+    "kana": "はしる",
+    "masu": "走ります",
+    "masuKana": "はしります",
+    "group": "u-verb",
+    "groupNote": "ends in -iru but is NOT a ru-verb",
+    "meaning": "to run",
+    "examples": [
+      {
+        "jp": "こうえんを はしりました。",
+        "kanji": "公園を走りました。",
+        "en": "I ran in the park."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503348",
+    "word": "疲れる",
+    "kana": "つかれる",
+    "masu": "疲れます",
+    "masuKana": "つかれます",
+    "group": "ru-verb",
+    "groupNote": "usually past: つかれました = I’m tired",
+    "meaning": "to get tired",
+    "examples": [
+      {
+        "jp": "きょうは とても つかれました。",
+        "kanji": "今日はとても疲れました。",
+        "en": "I’m really tired today."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503349",
+    "word": "困る",
+    "kana": "こまる",
+    "masu": "困ります",
+    "masuKana": "こまります",
+    "group": "u-verb",
+    "groupNote": "こまりました = I’m stuck / that’s a problem",
+    "meaning": "to be in trouble / stuck",
+    "examples": [
+      {
+        "jp": "さいふを わすれて、こまりました。",
+        "kanji": "財布を忘れて、困りました。",
+        "en": "I forgot my wallet and was stuck."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503350",
+    "word": "送る",
+    "kana": "おくる",
+    "masu": "送ります",
+    "masuKana": "おくります",
+    "group": "u-verb",
+    "groupNote": "emails, parcels · also \"see someone off\"",
+    "meaning": "to send",
+    "examples": [
+      {
+        "jp": "ともだちに メールを おくりました。",
+        "kanji": "友達にメールを送りました。",
+        "en": "I sent my friend an email."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503351",
+    "word": "貰う",
+    "kana": "もらう",
+    "masu": "貰います",
+    "masuKana": "もらいます",
+    "group": "u-verb",
+    "groupNote": "usually written in kana · person に X を もらう",
+    "meaning": "to receive / get",
+    "examples": [
+      {
+        "jp": "ちちに とけいを もらいました。",
+        "kanji": "父に時計をもらいました。",
+        "en": "I got a watch from my dad."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503352",
+    "word": "上げる",
+    "kana": "あげる",
+    "masu": "上げます",
+    "masuKana": "あげます",
+    "group": "ru-verb",
+    "groupNote": "usually written in kana · person に X を あげる",
+    "meaning": "to give (to someone else)",
+    "examples": [
+      {
+        "jp": "いもうとに プレゼントを あげました。",
+        "kanji": "妹にプレゼントをあげました。",
+        "en": "I gave my sister a present."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503353",
+    "word": "貸す",
+    "kana": "かす",
+    "masu": "貸します",
+    "masuKana": "かします",
+    "group": "u-verb",
+    "groupNote": "opposite: かりる (borrow) · かして ください = can I borrow…?",
+    "meaning": "to lend",
+    "examples": [
+      {
+        "jp": "ペンを かして ください。",
+        "kanji": "ペンを貸してください。",
+        "en": "Please lend me a pen."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503354",
+    "word": "習う",
+    "kana": "ならう",
+    "masu": "習います",
+    "masuKana": "ならいます",
+    "group": "u-verb",
+    "groupNote": "from a teacher · person に ならう",
+    "meaning": "to learn / take lessons",
+    "examples": [
+      {
+        "jp": "ピアノを ならって います。",
+        "kanji": "ピアノを習っています。",
+        "en": "I’m taking piano lessons."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503355",
+    "word": "曲がる",
+    "kana": "まがる",
+    "masu": "曲がります",
+    "masuKana": "まがります",
+    "group": "u-verb",
+    "groupNote": "かどを みぎに まがる = turn right at the corner",
+    "meaning": "to turn (a corner)",
+    "examples": [
+      {
+        "jp": "つぎの かどを みぎに まがって ください。",
+        "kanji": "次の角を右に曲がってください。",
+        "en": "Turn right at the next corner."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503356",
+    "word": "肉",
+    "kana": "にく",
+    "meaning": "meat — ぶたにく pork · ぎゅうにく beef · とりにく chicken",
+    "examples": [
+      {
+        "jp": "にくは あまり たべません。",
+        "kanji": "肉はあまり食べません。",
+        "en": "I don’t eat much meat."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503357",
+    "word": "魚",
+    "kana": "さかな",
+    "meaning": "fish",
+    "examples": [
+      {
+        "jp": "ねこは さかなが すきです。",
+        "kanji": "猫は魚が好きです。",
+        "en": "Cats like fish."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503358",
+    "word": "山",
+    "kana": "やま",
+    "meaning": "mountain — in names it’s さん: ふじさん = Mt Fuji",
+    "examples": [
+      {
+        "jp": "しゅうまつ やまに のぼりました。",
+        "kanji": "週末山に登りました。",
+        "en": "I climbed a mountain at the weekend."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503359",
+    "word": "車",
+    "kana": "くるま",
+    "meaning": "car",
+    "examples": [
+      {
+        "jp": "ちちの くるまは あかいです。",
+        "kanji": "父の車は赤いです。",
+        "en": "My dad’s car is red."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503360",
+    "word": "体",
+    "kana": "からだ",
+    "meaning": "body — からだに いい = good for your health",
+    "examples": [
+      {
+        "jp": "やさいは からだに いいです。",
+        "kanji": "野菜は体にいいです。",
+        "en": "Vegetables are good for you."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503361",
+    "word": "病気",
+    "kana": "びょうき",
+    "meaning": "illness / sick — びょうきです = I’m ill",
+    "examples": [
+      {
+        "jp": "ははは きのう びょうきでした。",
+        "kanji": "母は昨日病気でした。",
+        "en": "My mum was ill yesterday."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503362",
+    "word": "色",
+    "kana": "いろ",
+    "meaning": "colour — なにいろ = what colour?",
+    "examples": [
+      {
+        "jp": "すきな いろは なんですか。",
+        "kanji": "好きな色は何ですか。",
+        "en": "What’s your favourite colour?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503363",
+    "word": "漢字",
+    "kana": "かんじ",
+    "meaning": "kanji",
+    "examples": [
+      {
+        "jp": "かんじは むずかしいですが、おもしろいです。",
+        "kanji": "漢字は難しいですが、面白いです。",
+        "en": "Kanji is hard, but interesting."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503364",
+    "word": "意味",
+    "kana": "いみ",
+    "meaning": "meaning — X は どういう いみですか = what does X mean?",
+    "examples": [
+      {
+        "jp": "この ことばの いみは なんですか。",
+        "kanji": "この言葉の意味は何ですか。",
+        "en": "What’s the meaning of this word?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503365",
+    "word": "質問",
+    "kana": "しつもん",
+    "meaning": "question — しつもんが あります = I have a question",
+    "examples": [
+      {
+        "jp": "せんせい、しつもんが あります。",
+        "kanji": "先生、質問があります。",
+        "en": "Sir / Miss, I have a question."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503366",
+    "word": "試験",
+    "kana": "しけん",
+    "meaning": "exam — more formal than テスト · the JLPT is a しけん",
+    "examples": [
+      {
+        "jp": "あした しけんが あります。",
+        "kanji": "明日試験があります。",
+        "en": "I have an exam tomorrow."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503367",
+    "word": "番号",
+    "kana": "ばんごう",
+    "meaning": "number (phone, room…) — でんわばんごう = phone number",
+    "examples": [
+      {
+        "jp": "でんわばんごうを おしえて ください。",
+        "kanji": "電話番号を教えてください。",
+        "en": "Please tell me your phone number."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503368",
+    "word": "昼",
+    "kana": "ひる",
+    "meaning": "noon / daytime — ひるごはん = lunch",
+    "examples": [
+      {
+        "jp": "ひるは がっこうで たべます。",
+        "kanji": "昼は学校で食べます。",
+        "en": "At lunchtime I eat at school."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503369",
+    "word": "喫茶店",
+    "kana": "きっさてん",
+    "meaning": "café (traditional) — カフェ is used too",
+    "examples": [
+      {
+        "jp": "きっさてんで コーヒーを のみました。",
+        "kanji": "喫茶店でコーヒーを飲みました。",
+        "en": "I had coffee at a café."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503370",
+    "word": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "meaning": "milk — ミルク is used too",
+    "examples": [
+      {
+        "jp": "まいあさ ぎゅうにゅうを のみます。",
+        "kanji": "毎朝牛乳を飲みます。",
+        "en": "I drink milk every morning."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503371",
+    "word": "",
+    "kana": "もう",
+    "meaning": "already — with a negative: もう 〜ない = not any more",
+    "examples": [
+      {
+        "jp": "もう ひるごはんを たべました。",
+        "kanji": "もう昼ご飯を食べました。",
+        "en": "I’ve already had lunch."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503372",
+    "word": "初めて",
+    "kana": "はじめて",
+    "meaning": "for the first time — はじめまして comes from this",
+    "examples": [
+      {
+        "jp": "はじめて にほんへ いきました。",
+        "kanji": "初めて日本へ行きました。",
+        "en": "I went to Japan for the first time."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796516503373",
+    "word": "全部",
+    "kana": "ぜんぶ",
+    "meaning": "all / everything — ぜんぶで = in total",
+    "examples": [
+      {
+        "jp": "ケーキを ぜんぶ たべました。",
+        "kanji": "ケーキを全部食べました。",
+        "en": "I ate all of the cake."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
