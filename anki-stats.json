@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "vocab": {
-    "strong": 410,
-    "young": 170,
-    "new": 5
+    "strong": 416,
+    "young": 182,
+    "new": 54
   },
   "kanji": {
     "strong": 88,
-    "young": 111,
-    "new": 17
+    "young": 116,
+    "new": 12
   },
   "kanjiState": {
     "一": "strong",
@@ -39,7 +39,7 @@
     "私": "strong",
     "田": "strong",
     "日": "strong",
-    "営": "new",
+    "営": "young",
     "業": "young",
     "中": "strong",
     "入": "strong",
@@ -65,7 +65,7 @@
     "水": "strong",
     "名": "young",
     "白": "strong",
-    "誰": "new",
+    "誰": "young",
     "開": "new",
     "閉": "young",
     "間": "young",
@@ -76,7 +76,7 @@
     "火": "strong",
     "金": "strong",
     "土": "strong",
-    "曜": "new",
+    "曜": "young",
     "医": "new",
     "目": "strong",
     "上": "young",
@@ -87,7 +87,7 @@
     "先": "strong",
     "生": "new",
     "朝": "strong",
-    "夜": "new",
+    "夜": "young",
     "書": "young",
     "読": "new",
     "話": "strong",
@@ -101,7 +101,7 @@
     "前": "new",
     "古": "strong",
     "吾": "strong",
-    "冒": "new",
+    "冒": "young",
     "朋": "strong",
     "明": "new",
     "唱": "young",
@@ -229,8 +229,8 @@
     "理": "young"
   },
   "grammar": {
-    "strong": 40,
-    "young": 22,
+    "strong": 41,
+    "young": 21,
     "new": 14
   },
   "grammarState": {
@@ -244,7 +244,7 @@
     "de": "strong",
     "de-means": "strong",
     "mo": "new",
-    "mo-negative": "young",
+    "mo-negative": "strong",
     "mo-mo": "strong",
     "nanimo": "young",
     "wa-combos": "new",
@@ -324,6 +324,7 @@
     "mo-negative",
     "mo-mo",
     "nanimo",
+    "wa-combos",
     "ne",
     "yone",
     "yo",
