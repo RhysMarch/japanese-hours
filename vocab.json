@@ -8888,5 +8888,19 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796515998241",
+    "word": "",
+    "kana": "シリアル",
+    "meaning": "cereal — from English · corn flakes: コーンフレーク · granola: グラノーラ",
+    "examples": [
+      {
+        "jp": "あさごはんは いつも シリアルを たべます。",
+        "kanji": "朝ご飯はいつもシリアルを食べます。",
+        "en": "I always have cereal for breakfast."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
