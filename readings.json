@@ -1134,5 +1134,177 @@
         "a": "{小|ちい}さいケーキを{!出|だ}しました。"
       }
     ]
+  },
+  {
+    "id": "tsukue-no-naka-no-tegami",
+    "title": "{机|つくえ}の{中|なか}の{手紙|てがみ}",
+    "en": "The Letters in the Desk",
+    "author": "ゆき",
+    "level": "Genki 1 · up to lesson 8 · longer story",
+    "added": "2026-12-07",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}はゆきです。{十六歳|じゅうろくさい}で、{高校|こうこう}{二年生|にねんせい}です。{四月|しがつ}に{新|あたら}しい{町|まち}に{来|き}て、{新|あたら}しい{高校|こうこう}に{入|はい}りました。{学校|がっこう}はとても{古|ふる}いです。{私|わたし}の{机|つくえ}も{古|ふる}いです。",
+        "en": "I’m Yuki. I’m sixteen and in my second year of high school. In April I came to a new town and started at a new high school. The school is very old. My desk is old too."
+      },
+      {
+        "jp": "{月曜日|げつようび}の{午後|ごご}{三時|さんじ}、{机|つくえ}から{教科書|きょうかしょ}を{!出|だ}しました。その{時|とき}、{机|つくえ}の{中|なか}に{手紙|てがみ}がありました。{紙|かみ}はちょっと{黄色|きいろ}くて、とても{古|ふる}かったです。",
+        "en": "On Monday at three in the afternoon, I took my textbook out of my desk. Just then, I found a letter inside. The paper was a little yellow and very old."
+      },
+      {
+        "jp": "{手紙|てがみ}を{読|よ}みました。「こんにちは。{私|わたし}はみちこです。この{机|つくえ}は{私|わたし}の{机|つくえ}です。あなたはだれですか。」",
+        "en": "I read the letter. \"Hello. I’m Michiko. This desk is my desk. Who are you?\""
+      },
+      {
+        "jp": "ふしぎでした。でも、{私|わたし}も{手紙|てがみ}を{書|か}きました。「こんにちは。{私|わたし}はゆきです。{十六歳|じゅうろくさい}です。{今|いま}、この{机|つくえ}は{私|わたし}の{机|つくえ}ですよ。」{手紙|てがみ}を{机|つくえ}の{中|なか}に{入|い}れて、{家|うち}に{帰|かえ}りました。",
+        "en": "It was strange. But I wrote a letter too. \"Hello. I’m Yuki. I’m sixteen. This desk is MY desk now, you know.\" I put the letter in the desk and went home."
+      },
+      {
+        "jp": "{次|つぎ}の{日|ひ}の{三時|さんじ}、{机|つくえ}の{中|なか}を{見|み}ました。{私|わたし}の{手紙|てがみ}はありませんでした。でも、{新|あたら}しい{手紙|てがみ}がありました。「ゆきさん、{私|わたし}も{十六歳|じゅうろくさい}です！{今日|きょう}は{千九百七十五年|せんきゅうひゃくななじゅうごねん}{四月|しがつ}{十五日|じゅうごにち}です。」",
+        "en": "The next day at three, I looked in the desk. My letter was gone. But there was a new one. \"Yuki, I’m sixteen too! Today is the 15th of April, 1975.\""
+      },
+      {
+        "jp": "{私|わたし}はびっくりしました。{!今年|ことし}は{二千二十六年|にせんにじゅうろくねん}です。みちこさんは{五十年|ごじゅうねん}{前|まえ}の{高校生|こうこうせい}ですか。",
+        "en": "I was shocked. This year is 2026. Was Michiko a high-school student from fifty years ago?"
+      },
+      {
+        "jp": "それから、{私|わたし}たちは{毎日|まいにち}{手紙|てがみ}を{書|か}きました。みちこさんは{歌|うた}が{大好|だいす}きで、{歌手|かしゅ}になりたいです。{私|わたし}は{未来|みらい}の{町|まち}やスマホについて{書|か}きました。みちこさんは「スマホは{何|なん}ですか。ぜんぜん{分|わ}かりません！」と{書|か}きました。",
+        "en": "After that, we wrote letters every day. Michiko loves singing, and she wants to be a singer. I wrote about towns and smartphones in the future. Michiko wrote, \"What’s a smartphone? I don’t understand at all!\""
+      },
+      {
+        "jp": "{六月|ろくがつ}のある{日|ひ}、みちこさんの{手紙|てがみ}はとても{短|みじか}かったです。「ゆきさん、{助|たす}けてください。{母|はは}の{指輪|ゆびわ}をなくしました。{学校|がっこう}の{大|おお}きい{桜|さくら}の{木|き}の{下|した}でなくしました。{母|はは}はとても{悲|かな}しいです。」",
+        "en": "One day in June, Michiko’s letter was very short. \"Yuki, please help me. I lost my mother’s ring. I lost it under the big cherry tree at school. My mother is very sad.\""
+      },
+      {
+        "jp": "{学校|がっこう}の{庭|にわ}に、とても{古|ふる}くて{大|おお}きい{桜|さくら}の{木|き}があります。{五十年|ごじゅうねん}{前|まえ}も、この{木|き}はありましたか。{放課後|ほうかご}、{私|わたし}は{木|き}の{下|した}で{指輪|ゆびわ}を{探|さが}しました。{一時間|いちじかん}{探|さが}しましたが、ありませんでした。",
+        "en": "In the school grounds there’s a very old, big cherry tree. Was this tree here fifty years ago too? After school, I looked for the ring under the tree. I searched for an hour, but it wasn’t there."
+      },
+      {
+        "jp": "{六時|ろくじ}ごろ、もう{帰|かえ}りたかったです。でも、その{時|とき}、{土|つち}の{中|なか}に{小|ちい}さい{青|あお}い{石|いし}がありました。{指輪|ゆびわ}です！{青|あお}い{石|いし}の{古|ふる}い{指輪|ゆびわ}でした。{見|み}つけました！",
+        "en": "Around six, I wanted to go home. But just then, there was a small blue stone in the ground. A ring! It was an old ring with a blue stone. I found it!"
+      },
+      {
+        "jp": "{次|つぎ}の{日|ひ}、{指輪|ゆびわ}を{机|つくえ}の{中|なか}に{入|い}れました。{三時|さんじ}に{見|み}ました。{指輪|ゆびわ}はありませんでした。{手紙|てがみ}がありました。「ゆきさん、ありがとう！{母|はは}は{泣|な}きました。とても{喜|よろこ}んでいます。」",
+        "en": "The next day, I put the ring in the desk. I looked at three o’clock. The ring was gone. There was a letter. \"Thank you, Yuki! My mother cried. She’s so happy.\""
+      },
+      {
+        "jp": "でも、もう{一|ひと}つ{手紙|てがみ}がありました。「{!来週|らいしゅう}、{私|わたし}の{家族|かぞく}は{東京|とうきょう}に{引|ひ}っ{越|こ}します。だから、これは{最後|さいご}の{手紙|てがみ}です。ゆきさんは{私|わたし}の{一番|いちばん}の{友達|ともだち}です。さようなら。」",
+        "en": "But there was one more letter. \"Next week my family is moving to Tokyo. So this is my last letter. You’re my best friend, Yuki. Goodbye.\""
+      },
+      {
+        "jp": "{次|つぎ}の{日|ひ}から、{机|つくえ}の{中|なか}に{手紙|てがみ}はありませんでした。{毎日|まいにち}{三時|さんじ}に{見|み}ましたが、{何|なに}もありませんでした。{私|わたし}はとても{寂|さび}しかったです。",
+        "en": "From the next day on, there were no letters in the desk. I looked every day at three, but there was nothing. I was very lonely."
+      },
+      {
+        "jp": "{夏休|なつやす}みに、{東京|とうきょう}のおばあちゃんの{家|うち}に{行|い}きました。おばあちゃんは{昔|むかし}、{歌手|かしゅ}でした。{晩|ばん}ご{飯|はん}の{時|とき}、おばあちゃんの{手|て}を{見|み}て、びっくりしました。{青|あお}い{石|いし}の{指輪|ゆびわ}です！",
+        "en": "In the summer holidays, I went to my grandma’s house in Tokyo. A long time ago, my grandma was a singer. At dinner, I looked at her hand and was shocked. A ring with a blue stone!"
+      },
+      {
+        "jp": "「おばあちゃん、その{指輪|ゆびわ}は……？」「これは{私|わたし}の{母|はは}の{指輪|ゆびわ}ですよ。{高校生|こうこうせい}の{時|とき}、なくしました。でも、ふしぎな{友達|ともだち}が{見|み}つけました。」",
+        "en": "\"Grandma, that ring…?\" \"This is my mother’s ring. I lost it when I was in high school. But a mysterious friend found it.\""
+      },
+      {
+        "jp": "おばあちゃんはにっこり{笑|わら}いました。「ありがとう、ゆきちゃん。」その{時|とき}、{思|おも}い{!出|だ}しました。おばあちゃんの{名前|なまえ}は……みちこです。",
+        "en": "Grandma smiled. \"Thank you, Yuki.\" At that moment, I remembered. Grandma’s name is… Michiko."
+      }
+    ],
+    "words": [
+      {
+        "w": "机",
+        "k": "つくえ",
+        "en": "desk"
+      },
+      {
+        "w": "ふしぎ",
+        "k": "ふしぎ",
+        "en": "strange / mysterious (な-adj)"
+      },
+      {
+        "w": "びっくりする",
+        "k": "びっくりする",
+        "en": "to be surprised / shocked"
+      },
+      {
+        "w": "歌手",
+        "k": "かしゅ",
+        "en": "singer"
+      },
+      {
+        "w": "未来",
+        "k": "みらい",
+        "en": "the future"
+      },
+      {
+        "w": "指輪",
+        "k": "ゆびわ",
+        "en": "ring"
+      },
+      {
+        "w": "なくす",
+        "k": "なくす",
+        "en": "to lose (something)"
+      },
+      {
+        "w": "桜",
+        "k": "さくら",
+        "en": "cherry tree / blossom"
+      },
+      {
+        "w": "探す",
+        "k": "さがす",
+        "en": "to look for"
+      },
+      {
+        "w": "見つける",
+        "k": "みつける",
+        "en": "to find"
+      },
+      {
+        "w": "泣く",
+        "k": "なく",
+        "en": "to cry"
+      },
+      {
+        "w": "引っ越す",
+        "k": "ひっこす",
+        "en": "to move house"
+      },
+      {
+        "w": "寂しい",
+        "k": "さびしい",
+        "en": "lonely"
+      },
+      {
+        "w": "思い出す",
+        "k": "おもいだす",
+        "en": "to remember / recall"
+      }
+    ],
+    "questions": [
+      {
+        "q": "{手紙|てがみ}はいつも{何時|なんじ}にありましたか。",
+        "a": "{三時|さんじ}にありました。"
+      },
+      {
+        "q": "みちこさんは{何年|なんねん}の{高校生|こうこうせい}でしたか。",
+        "a": "{千九百七十五年|せんきゅうひゃくななじゅうごねん}の{高校生|こうこうせい}でした。（{五十年|ごじゅうねん}{前|まえ}です。）"
+      },
+      {
+        "q": "みちこさんは{何|なに}になりたかったですか。",
+        "a": "{歌手|かしゅ}になりたかったです。"
+      },
+      {
+        "q": "みちこさんは{何|なに}をなくしましたか。どこでなくしましたか。",
+        "a": "お{!母|かあ}さんの{指輪|ゆびわ}をなくしました。{桜|さくら}の{木|き}の{下|した}でなくしました。"
+      },
+      {
+        "q": "どうして{手紙|てがみ}はもうありませんでしたか。",
+        "a": "みちこさんの{家族|かぞく}が{東京|とうきょう}に{引|ひ}っ{越|こ}しましたから。"
+      },
+      {
+        "q": "みちこさんは{本当|ほんとう}はだれでしたか。",
+        "a": "ゆきさんのおばあちゃんでした。"
+      }
+    ]
   }
 ]
