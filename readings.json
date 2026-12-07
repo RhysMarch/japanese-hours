@@ -824,5 +824,315 @@
         "a": "「{!部屋|へや}でたばこを{吸|す}わないでください」と{言|い}いました。"
       }
     ]
+  },
+  {
+    "id": "yama-ni-noborimashita",
+    "title": "{山|やま}に{登|のぼ}りました",
+    "en": "Climbing a Mountain",
+    "author": "ケン",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-12-07",
+    "paragraphs": [
+      {
+        "jp": "{先週|せんしゅう}の{土曜日|どようび}、{友達|ともだち}のたけしさんと{山|やま}に{登|のぼ}りました。{山|やま}は{東京|とうきょう}からちょっと{遠|とお}いです。{電車|でんしゃ}で{二時間|にじかん}ぐらいかかりました。",
+        "en": "Last Saturday I climbed a mountain with my friend Takeshi. The mountain is a bit far from Tokyo. It took about two hours by train."
+      },
+      {
+        "jp": "{朝|あさ}{六時|ろくじ}に{起|お}きて、お{弁当|べんとう}を{作|つく}りました。おにぎりと{卵焼|たまごや}きです。たけしさんは{冷|つめ}たいお{茶|ちゃ}を{三本|さんぼん}{買|か}いました。",
+        "en": "I got up at six in the morning and made a packed lunch: rice balls and rolled omelette. Takeshi bought three bottles of cold tea."
+      },
+      {
+        "jp": "{山|やま}の{道|みち}はとても{静|しず}かで、{鳥|とり}がたくさんいました。{一時間|いちじかん}ぐらい{歩|ある}いて、ちょっと{疲|つか}れました。「ちょっと{休|やす}みましょう。」",
+        "en": "The mountain path was really quiet, and there were lots of birds. After walking for about an hour, we got a bit tired. \"Let’s take a short break.\""
+      },
+      {
+        "jp": "{十一時|じゅういちじ}に{山|やま}の{上|うえ}に{着|つ}きました！{天気|てんき}がよくて、{遠|とお}くに{富士山|ふじさん}が{見|み}えました。とてもきれいでした。{写真|しゃしん}をたくさん{撮|と}りました。",
+        "en": "At eleven we reached the top! The weather was good, and we could see Mount Fuji in the distance. It was really beautiful. We took lots of photos."
+      },
+      {
+        "jp": "{昼|ひる}ご{飯|はん}にお{弁当|べんとう}を{食|た}べました。{山|やま}の{上|うえ}のおにぎりは{本当|ほんとう}においしかったです。",
+        "en": "We ate our packed lunch. Rice balls on top of a mountain were really delicious."
+      },
+      {
+        "jp": "{帰|かえ}りに、たけしさんは「{早|はや}く{帰|かえ}りましょう！」と{言|い}って、{走|はし}りました。でも、{道|みち}で{転|ころ}びました。{大丈夫|だいじょうぶ}でしたが、たけしさんは{足|あし}がちょっと{痛|いた}かったです。",
+        "en": "On the way back, Takeshi said \"Let’s hurry home!\" and ran. But he fell over on the path. He was OK, but his leg hurt a little."
+      },
+      {
+        "jp": "{夜|よる}、{家|うち}に{帰|かえ}って、すぐ{寝|ね}ました。とても{疲|つか}れましたが、{楽|たの}しい{一日|いちにち}でした。{今度|こんど}は{秋|あき}にまた{登|のぼ}りたいです。",
+        "en": "That night I got home and went straight to bed. I was really tired, but it was a fun day. Next time I want to climb again in autumn."
+      }
+    ],
+    "words": [
+      {
+        "w": "登る",
+        "k": "のぼる",
+        "en": "to climb"
+      },
+      {
+        "w": "遠い",
+        "k": "とおい",
+        "en": "far"
+      },
+      {
+        "w": "お弁当",
+        "k": "おべんとう",
+        "en": "packed lunch"
+      },
+      {
+        "w": "卵焼き",
+        "k": "たまごやき",
+        "en": "rolled omelette"
+      },
+      {
+        "w": "疲れる",
+        "k": "つかれる",
+        "en": "to get tired"
+      },
+      {
+        "w": "転ぶ",
+        "k": "ころぶ",
+        "en": "to fall over"
+      },
+      {
+        "w": "痛い",
+        "k": "いたい",
+        "en": "painful / hurts"
+      },
+      {
+        "w": "見える",
+        "k": "みえる",
+        "en": "can be seen"
+      }
+    ],
+    "questions": [
+      {
+        "q": "どうやって{山|やま}へ{行|い}きましたか。",
+        "a": "{電車|でんしゃ}で{行|い}きました。{二時間|にじかん}ぐらいかかりました。"
+      },
+      {
+        "q": "お{弁当|べんとう}は{何|なん}でしたか。",
+        "a": "おにぎりと{卵焼|たまごや}きでした。"
+      },
+      {
+        "q": "{山|やま}の{上|うえ}から{何|なに}が{見|み}えましたか。",
+        "a": "{富士山|ふじさん}が{見|み}えました。"
+      },
+      {
+        "q": "たけしさんはどうして{足|あし}が{痛|いた}かったですか。",
+        "a": "{走|はし}って、{道|みち}で{転|ころ}びましたから。"
+      },
+      {
+        "q": "ケンさんは{今度|こんど}いつ{登|のぼ}りたいですか。",
+        "a": "{秋|あき}に{登|のぼ}りたいです。"
+      }
+    ]
+  },
+  {
+    "id": "nihon-kara-no-nimotsu",
+    "title": "{日本|にほん}からの{荷物|にもつ}",
+    "en": "A Parcel from Japan",
+    "author": "ソフィー",
+    "level": "Genki 1 · up to lesson 7",
+    "added": "2026-12-07",
+    "paragraphs": [
+      {
+        "jp": "{私|わたし}は{去年|きょねん}、{大阪|おおさか}でホームステイをしました。ホストファミリーの{山田|やまだ}さんたちはとても{優|やさ}しい{人|ひと}たちです。",
+        "en": "Last year I did a homestay in Osaka. My host family, the Yamadas, are really kind people."
+      },
+      {
+        "jp": "{先週|せんしゅう}、{山田|やまだ}さんたちから{荷物|にもつ}をもらいました。{日本|にほん}からイギリスまで{一週間|いっしゅうかん}かかりました。",
+        "en": "Last week I got a parcel from the Yamadas. It took a week from Japan to the UK."
+      },
+      {
+        "jp": "{箱|はこ}の{中|なか}には、お{菓子|かし}と{緑茶|りょくちゃ}と{手紙|てがみ}がありました。お{菓子|かし}はとても{甘|あま}くて、おいしかったです。{妹|いもうと}も{好|す}きでした。",
+        "en": "Inside the box there were sweets, green tea and a letter. The sweets were really sweet and tasty. My little sister liked them too."
+      },
+      {
+        "jp": "{手紙|てがみ}はお{!母|かあ}さんが{書|か}きました。「ソフィーちゃん、{元気|げんき}ですか。こちらはもう{冬|ふゆ}です。{毎日|まいにち}とても{寒|さむ}いです。」",
+        "en": "The host mother wrote the letter. \"Sophie, how are you? It’s already winter here. It’s very cold every day.\""
+      },
+      {
+        "jp": "{手紙|てがみ}の{漢字|かんじ}はちょっと{難|むずか}しかったです。{分|わ}からない{言葉|ことば}は{辞書|じしょ}で{調|しら}べました。{一時間|いちじかん}かかりましたが、{全部|ぜんぶ}{読|よ}みました！",
+        "en": "The kanji in the letter were a bit difficult. I looked up the words I didn’t know in a dictionary. It took an hour, but I read all of it!"
+      },
+      {
+        "jp": "{私|わたし}も{山田|やまだ}さんたちに{何|なに}かあげたいです。{!来週|らいしゅう}、イギリスの{紅茶|こうちゃ}とクッキーを{送|おく}ります。{日本語|にほんご}で{手紙|てがみ}も{書|か}きます。",
+        "en": "I want to give the Yamadas something too. Next week I’ll send them British tea and biscuits. I’ll write a letter in Japanese as well."
+      },
+      {
+        "jp": "{!来年|らいねん}の{夏|なつ}、また{大阪|おおさか}に{行|い}きたいです。{山田|やまだ}さんたちに{会|あ}いたいです！",
+        "en": "Next summer I want to go to Osaka again. I want to see the Yamadas!"
+      }
+    ],
+    "words": [
+      {
+        "w": "荷物",
+        "k": "にもつ",
+        "en": "parcel / luggage"
+      },
+      {
+        "w": "箱",
+        "k": "はこ",
+        "en": "box"
+      },
+      {
+        "w": "お菓子",
+        "k": "おかし",
+        "en": "sweets / snacks"
+      },
+      {
+        "w": "手紙",
+        "k": "てがみ",
+        "en": "letter"
+      },
+      {
+        "w": "辞書",
+        "k": "じしょ",
+        "en": "dictionary"
+      },
+      {
+        "w": "調べる",
+        "k": "しらべる",
+        "en": "to look up"
+      },
+      {
+        "w": "紅茶",
+        "k": "こうちゃ",
+        "en": "black tea"
+      },
+      {
+        "w": "送る",
+        "k": "おくる",
+        "en": "to send"
+      }
+    ],
+    "questions": [
+      {
+        "q": "ソフィーさんは{去年|きょねん}どこでホームステイをしましたか。",
+        "a": "{大阪|おおさか}でしました。"
+      },
+      {
+        "q": "{荷物|にもつ}は{日本|にほん}からイギリスまで、どのぐらいかかりましたか。",
+        "a": "{一週間|いっしゅうかん}かかりました。"
+      },
+      {
+        "q": "{箱|はこ}の{中|なか}に{何|なに}がありましたか。",
+        "a": "お{菓子|かし}と{緑茶|りょくちゃ}と{手紙|てがみ}がありました。"
+      },
+      {
+        "q": "{分|わ}からない{言葉|ことば}はどうしましたか。",
+        "a": "{辞書|じしょ}で{調|しら}べました。"
+      },
+      {
+        "q": "ソフィーさんは{山田|やまだ}さんたちに{何|なに}を{送|おく}りますか。",
+        "a": "イギリスの{紅茶|こうちゃ}とクッキーを{送|おく}ります。{手紙|てがみ}も{書|か}きます。"
+      }
+    ]
+  },
+  {
+    "id": "eki-no-mae-no-kissaten",
+    "title": "{駅|えき}の{前|まえ}の{喫茶店|きっさてん}",
+    "en": "The Café by the Station",
+    "author": "ダニエル",
+    "level": "Genki 1 · up to lesson 8",
+    "added": "2026-12-07",
+    "paragraphs": [
+      {
+        "jp": "{駅|えき}の{前|まえ}に、{小|ちい}さい{喫茶店|きっさてん}があります。{古|ふる}い{店|みせ}ですが、とても{静|しず}かです。{私|わたし}はよくここで{勉強|べんきょう}します。",
+        "en": "In front of the station there’s a small café. It’s an old place, but it’s really quiet. I often study here."
+      },
+      {
+        "jp": "{店|みせ}の{人|ひと}は{七十歳|ななじゅっさい}ぐらいのおじいさんです。{名前|なまえ}は{中村|なかむら}さんです。{中村|なかむら}さんのコーヒーはとてもおいしいです。",
+        "en": "The owner is an old man of about seventy. His name is Mr Nakamura. His coffee is really good."
+      },
+      {
+        "jp": "{私|わたし}はいつも{同|おな}じ{物|もの}を{飲|の}みます。カフェオレです。コーヒーに{牛乳|ぎゅうにゅう}をたくさん{入|い}れます。",
+        "en": "I always drink the same thing: a café au lait. It’s coffee with lots of milk in it."
+      },
+      {
+        "jp": "{先週|せんしゅう}、{日本語|にほんご}の{試験|しけん}がありましたから、{毎日|まいにち}{喫茶店|きっさてん}で{勉強|べんきょう}しました。ある{日|ひ}、{漢字|かんじ}の{意味|いみ}が{分|わ}かりませんでした。",
+        "en": "Last week I had a Japanese exam, so I studied at the café every day. One day, I didn’t know what a kanji meant."
+      },
+      {
+        "jp": "{中村|なかむら}さんに{質問|しつもん}しました。「すみません、この{漢字|かんじ}はどういう{意味|いみ}ですか。」{中村|なかむら}さんは{紙|かみ}に{絵|え}をかいて、{意味|いみ}を{教|おし}えました。",
+        "en": "I asked Mr Nakamura. \"Excuse me, what does this kanji mean?\" He drew a picture on some paper and showed me the meaning."
+      },
+      {
+        "jp": "{試験|しけん}の{日|ひ}、その{漢字|かんじ}がありました！{中村|なかむら}さんの{絵|え}を{覚|おぼ}えていましたから、すぐ{分|わ}かりました。",
+        "en": "On the day of the exam, that kanji came up! I remembered Mr Nakamura’s picture, so I knew it straight away."
+      },
+      {
+        "jp": "{試験|しけん}の{後|あと}で、{喫茶店|きっさてん}に{行|い}って、「ありがとうございました」と{言|い}いました。{中村|なかむら}さんは「よかったですね」と{言|い}って、{小|ちい}さいケーキを{!出|だ}しました。「これはサービスです。」",
+        "en": "After the exam, I went to the café and said \"Thank you so much.\" Mr Nakamura said \"That’s great,\" and brought out a little cake. \"This one’s on the house.\""
+      },
+      {
+        "jp": "{私|わたし}は{中村|なかむら}さんの{喫茶店|きっさてん}が{大好|だいす}きです。",
+        "en": "I love Mr Nakamura’s café."
+      }
+    ],
+    "words": [
+      {
+        "w": "喫茶店",
+        "k": "きっさてん",
+        "en": "café"
+      },
+      {
+        "w": "同じ",
+        "k": "おなじ",
+        "en": "the same"
+      },
+      {
+        "w": "牛乳",
+        "k": "ぎゅうにゅう",
+        "en": "milk"
+      },
+      {
+        "w": "試験",
+        "k": "しけん",
+        "en": "exam"
+      },
+      {
+        "w": "意味",
+        "k": "いみ",
+        "en": "meaning"
+      },
+      {
+        "w": "質問",
+        "k": "しつもん",
+        "en": "question"
+      },
+      {
+        "w": "絵",
+        "k": "え",
+        "en": "picture"
+      },
+      {
+        "w": "サービス",
+        "k": "サービス",
+        "en": "free / on the house (in a shop)"
+      }
+    ],
+    "questions": [
+      {
+        "q": "{喫茶店|きっさてん}はどんな{店|みせ}ですか。",
+        "a": "{古|ふる}いですが、とても{静|しず}かな{店|みせ}です。"
+      },
+      {
+        "q": "ダニエルさんはいつも{何|なに}を{飲|の}みますか。",
+        "a": "カフェオレを{飲|の}みます。"
+      },
+      {
+        "q": "ダニエルさんは{中村|なかむら}さんに{何|なに}を{質問|しつもん}しましたか。",
+        "a": "{漢字|かんじ}の{意味|いみ}を{質問|しつもん}しました。"
+      },
+      {
+        "q": "どうして{試験|しけん}でその{漢字|かんじ}が{分|わ}かりましたか。",
+        "a": "{中村|なかむら}さんの{絵|え}を{覚|おぼ}えていましたから。"
+      },
+      {
+        "q": "{中村|なかむら}さんは{最後|さいご}に{何|なに}を{!出|だ}しましたか。",
+        "a": "{小|ちい}さいケーキを{!出|だ}しました。"
+      }
+    ]
   }
 ]
