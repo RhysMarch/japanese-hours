@@ -1114,11 +1114,11 @@
             "q": "もう ねます。でんきを（　）ください。",
             "options": [
               "つけて",
-              "けして",
               "あけて",
+              "けして",
               "しめて"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Going to bed, so turn off (けす) the light. つける = turn on."
           },
           {
@@ -1269,11 +1269,11 @@
             "q": "[木曜日]は やすみです。",
             "options": [
               "きんようび",
-              "もくようび",
               "すいようび",
+              "もくようび",
               "どようび"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "木 = wood → もく. 金 = gold → きん. 水 = water → すい. 土 = earth → ど."
           },
           {
@@ -1341,11 +1341,11 @@
             "q": "ねこは いすの [うしろ]に います。",
             "options": [
               "前ろ",
-              "後ろ",
               "役ろ",
+              "後ろ",
               "名ろ"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "うしろ = 後ろ. 後 also gives あと (後で = later) and ご (午後)."
           },
           {
@@ -1413,11 +1413,11 @@
             "q": "to exist (living things): こうえんに こどもが（　）。",
             "options": [
               "あります",
-              "います",
               "おきます",
+              "います",
               "いきます"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "People and animals → いる. Things → ある."
           },
           {
