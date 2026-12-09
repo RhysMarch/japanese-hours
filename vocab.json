@@ -9519,5 +9519,365 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408206",
+    "word": "始まる",
+    "kana": "はじまる",
+    "masu": "始まります",
+    "masuKana": "はじまります",
+    "group": "u-verb",
+    "groupNote": "X が はじまる · you start something: X を はじめる",
+    "meaning": "to start (by itself)",
+    "examples": [
+      {
+        "jp": "じゅぎょうは くじに はじまります。",
+        "kanji": "授業は九時に始まります。",
+        "en": "Class starts at nine."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408207",
+    "word": "終わる",
+    "kana": "おわる",
+    "masu": "終わります",
+    "masuKana": "おわります",
+    "group": "u-verb",
+    "groupNote": "X が おわる · しごとが おわりました = work’s done",
+    "meaning": "to finish / end",
+    "examples": [
+      {
+        "jp": "しごとは ごじに おわります。",
+        "kanji": "仕事は五時に終わります。",
+        "en": "Work finishes at five."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408208",
+    "word": "違う",
+    "kana": "ちがう",
+    "masu": "違います",
+    "masuKana": "ちがいます",
+    "group": "u-verb",
+    "groupNote": "いいえ、ちがいます = no, that’s not right (a polite no) · A と B は ちがう",
+    "meaning": "to be different / wrong",
+    "examples": [
+      {
+        "jp": "「たなかさんですか。」「いいえ、ちがいます。」",
+        "kanji": "「田中さんですか。」「いいえ、違います。」",
+        "en": "“Are you Tanaka?” “No, I’m not.”"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408209",
+    "word": "",
+    "kana": "かかる",
+    "masu": "かかります",
+    "masuKana": "かかります",
+    "group": "u-verb",
+    "groupNote": "time or money + かかります · どのぐらい かかりますか = how long does it take?",
+    "meaning": "to take (time / money)",
+    "examples": [
+      {
+        "jp": "えきまで じゅっぷん かかります。",
+        "kanji": "駅まで十分かかります。",
+        "en": "It takes ten minutes to the station."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408210",
+    "word": "考える",
+    "kana": "かんがえる",
+    "masu": "考えます",
+    "masuKana": "かんがえます",
+    "group": "ru-verb",
+    "groupNote": "おもう = have an opinion · かんがえる = think it through · in a shop, ちょっと かんがえます = a polite “I’ll pass”",
+    "meaning": "to think about / consider",
+    "examples": [
+      {
+        "jp": "ちょっと かんがえます。",
+        "kanji": "ちょっと考えます。",
+        "en": "Let me think about it."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408211",
+    "word": "決める",
+    "kana": "きめる",
+    "masu": "決めます",
+    "masuKana": "きめます",
+    "group": "ru-verb",
+    "groupNote": "X に きめる = decide on X · ordering: これに します / これに きめます",
+    "meaning": "to decide",
+    "examples": [
+      {
+        "jp": "ばんごはんは ラーメンに きめました。",
+        "kanji": "晩ご飯はラーメンに決めました。",
+        "en": "I decided on ramen for dinner."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408212",
+    "word": "頑張る",
+    "kana": "がんばる",
+    "masu": "頑張ります",
+    "masuKana": "がんばります",
+    "group": "u-verb",
+    "groupNote": "がんばって！ = good luck / go for it · がんばります = I’ll do my best",
+    "meaning": "to do your best / hang in there",
+    "examples": [
+      {
+        "jp": "しけん、がんばって ください！",
+        "kanji": "試験、頑張ってください！",
+        "en": "Good luck in your exam!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408213",
+    "word": "呼ぶ",
+    "kana": "よぶ",
+    "masu": "呼びます",
+    "masuKana": "よびます",
+    "group": "u-verb",
+    "groupNote": "て-form is the same as よむ (read) · タクシーを よぶ = call a taxi",
+    "meaning": "to call (someone) / invite",
+    "examples": [
+      {
+        "jp": "すみません、タクシーを よんで ください。",
+        "kanji": "すみません、タクシーを呼んでください。",
+        "en": "Excuse me, could you call a taxi?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408214",
+    "word": "頼む",
+    "kana": "たのむ",
+    "masu": "頼みます",
+    "masuKana": "たのみます",
+    "group": "u-verb",
+    "groupNote": "ask someone a favour, or order food · おねがい is the noun version",
+    "meaning": "to ask for / order",
+    "examples": [
+      {
+        "jp": "ラーメンを ふたつ たのみました。",
+        "kanji": "ラーメンを二つ頼みました。",
+        "en": "We ordered two ramen."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408215",
+    "word": "調べる",
+    "kana": "しらべる",
+    "masu": "調べます",
+    "masuKana": "しらべます",
+    "group": "ru-verb",
+    "groupNote": "じしょで しらべる = look it up in a dictionary",
+    "meaning": "to look up / check",
+    "examples": [
+      {
+        "jp": "わからない ことばを じしょで しらべます。",
+        "kanji": "分からない言葉を辞書で調べます。",
+        "en": "I look up words I don’t know in a dictionary."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408216",
+    "word": "見つける",
+    "kana": "みつける",
+    "masu": "見つけます",
+    "masuKana": "みつけます",
+    "group": "ru-verb",
+    "groupNote": "さがす = look for · みつける = actually find it",
+    "meaning": "to find",
+    "examples": [
+      {
+        "jp": "さいふを みつけました！",
+        "kanji": "財布を見つけました！",
+        "en": "I found my wallet!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408217",
+    "word": "遅れる",
+    "kana": "おくれる",
+    "masu": "遅れます",
+    "masuKana": "おくれます",
+    "group": "ru-verb",
+    "groupNote": "X に おくれる = be late for X · でんしゃが おくれて います = the train is delayed",
+    "meaning": "to be late / delayed",
+    "examples": [
+      {
+        "jp": "すみません、じゅっぷん おくれます。",
+        "kanji": "すみません、十分遅れます。",
+        "en": "Sorry, I’ll be ten minutes late."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408218",
+    "word": "間に合う",
+    "kana": "まにあう",
+    "masu": "間に合います",
+    "masuKana": "まにあいます",
+    "group": "u-verb",
+    "groupNote": "X に まにあう · まにあわない = won’t make it",
+    "meaning": "to make it in time",
+    "examples": [
+      {
+        "jp": "いそぎましょう！でんしゃに まにあいません！",
+        "kanji": "急ぎましょう！電車に間に合いません！",
+        "en": "Let’s hurry! We won’t make the train!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408219",
+    "word": "戻る",
+    "kana": "もどる",
+    "masu": "戻ります",
+    "masuKana": "もどります",
+    "group": "u-verb",
+    "groupNote": "すぐ もどります = back soon · かえる = go home",
+    "meaning": "to go back / come back (to a place)",
+    "examples": [
+      {
+        "jp": "ホテルに もどって、やすみます。",
+        "kanji": "ホテルに戻って、休みます。",
+        "en": "I’ll go back to the hotel and rest."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408220",
+    "word": "脱ぐ",
+    "kana": "ぬぐ",
+    "masu": "脱ぎます",
+    "masuKana": "ぬぎます",
+    "group": "u-verb",
+    "groupNote": "opposite of きる / はく · Japanese homes: くつを ぬいで ください",
+    "meaning": "to take off (clothes / shoes)",
+    "examples": [
+      {
+        "jp": "ここで くつを ぬいで ください。",
+        "kanji": "ここで靴を脱いでください。",
+        "en": "Please take your shoes off here."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408221",
+    "word": "押す",
+    "kana": "おす",
+    "masu": "押します",
+    "masuKana": "おします",
+    "group": "u-verb",
+    "groupNote": "ボタンを おす · on doors: 押 = push, 引 = pull (you know 引!)",
+    "meaning": "to push / press",
+    "examples": [
+      {
+        "jp": "この ボタンを おして ください。",
+        "kanji": "このボタンを押してください。",
+        "en": "Please press this button."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408222",
+    "word": "迷う",
+    "kana": "まよう",
+    "masu": "迷います",
+    "masuKana": "まよいます",
+    "group": "u-verb",
+    "groupNote": "みちに まよう = get lost · まよって います = I can’t decide",
+    "meaning": "to get lost / be unsure",
+    "examples": [
+      {
+        "jp": "とうきょうで みちに まよいました。",
+        "kanji": "東京で道に迷いました。",
+        "en": "I got lost in Tokyo."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408223",
+    "word": "勝つ",
+    "kana": "かつ",
+    "masu": "勝ちます",
+    "masuKana": "かちます",
+    "group": "u-verb",
+    "groupNote": "て-form is the same as かう (buy) · team に かつ = beat a team",
+    "meaning": "to win",
+    "examples": [
+      {
+        "jp": "きのうの しあい、かちました！",
+        "kanji": "昨日の試合、勝ちました！",
+        "en": "We won yesterday’s match!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408224",
+    "word": "負ける",
+    "kana": "まける",
+    "masu": "負けます",
+    "masuKana": "まけます",
+    "group": "ru-verb",
+    "groupNote": "team に まける = lose to a team · losing a thing is なくす",
+    "meaning": "to lose (a game)",
+    "examples": [
+      {
+        "jp": "ざんねん、まけました。",
+        "kanji": "残念、負けました。",
+        "en": "Unlucky, we lost."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796780408225",
+    "word": "滑る",
+    "kana": "すべる",
+    "masu": "滑ります",
+    "masuKana": "すべります",
+    "group": "u-verb",
+    "groupNote": "looks like a ru-verb but it’s a u-verb (like はしる) · スキーで すべる = ski",
+    "meaning": "to slide / ski / slip",
+    "examples": [
+      {
+        "jp": "ゆきの みちで すべりました。",
+        "kanji": "雪の道で滑りました。",
+        "en": "I slipped on the snowy road."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
