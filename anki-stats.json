@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-09",
   "vocab": {
-    "strong": 446,
-    "young": 182,
-    "new": 24
+    "strong": 453,
+    "young": 177,
+    "new": 34
   },
   "kanji": {
     "strong": 93,
-    "young": 123,
-    "new": 11
+    "young": 126,
+    "new": 8
   },
   "kanjiState": {
     "一": "strong",
@@ -231,18 +231,18 @@
     "線": "new",
     "改": "new",
     "札": "new",
-    "注": "new",
-    "意": "new",
+    "注": "young",
+    "意": "young",
     "禁": "new",
-    "煙": "new",
+    "煙": "young",
     "所": "new",
     "病": "new",
     "院": "new"
   },
   "grammar": {
     "strong": 41,
-    "young": 25,
-    "new": 10
+    "young": 27,
+    "new": 14
   },
   "grammarState": {
     "wa": "strong",
@@ -282,14 +282,14 @@
     "kara-because": "young",
     "ga-but": "strong",
     "masu": "strong",
-    "verb-groups": "new",
+    "verb-groups": "young",
     "masenka": "young",
     "frequency": "new",
     "mashita": "strong",
     "aru-iru": "strong",
     "event-arimasu": "young",
     "location": "young",
-    "suki": "new",
+    "suki": "young",
     "hoshii": "strong",
     "daisuki": "young",
     "sukina": "new",
@@ -320,6 +320,12 @@
     "mashouka": "strong",
     "counters": "young",
     "quote-to": "strong",
+    "short-form": "new",
+    "casual": "new",
+    "to-omoimasu": "new",
+    "to-itteimashita": "new",
+    "naidekudasai": "new",
+    "noga-suki": "new",
     "dates": "young"
   },
   "grammarCovered": [
@@ -358,6 +364,7 @@
     "kara-because",
     "ga-but",
     "masu",
+    "verb-groups",
     "masenka",
     "mashita",
     "aru-iru",

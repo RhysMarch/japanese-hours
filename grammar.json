@@ -2596,6 +2596,156 @@
           ]
         },
         {
+          "id": "short-form",
+          "title": "Short form: 〜る / 〜ない",
+          "gist": "Plain present and negative — for casual talk and inside other patterns",
+          "note": "Verbs: dictionary form / ru: drop る + ない, u: u → a + ない (う → わ), する → しない, くる → こない, ある → ない. い-adj: drop です (〜くない). な-adj / noun: です → だ, じゃないです → じゃない.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "きょうは がっこうに [いかない]。",
+                  "kj": "今日は学校に[行かない]。",
+                  "en": "I'm not going to school today."
+                },
+                {
+                  "jp": "この へやは [しずかじゃない]。",
+                  "kj": "この部屋は[静かじゃない]。",
+                  "en": "This room isn't quiet."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660761
+          ]
+        },
+        {
+          "id": "casual",
+          "title": "Casual speech",
+          "gist": "Talking to close friends and family",
+          "note": "Short form instead of です / ます. Questions drop か and use rising intonation; な-adj and nouns drop だ too. うん = yeah, ううん = nah. Long form with friends sounds distant; short form with strangers sounds rude.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "あした [ひま？] — うん、[ひま]。",
+                  "kj": "明日[暇？] — うん、[暇]。",
+                  "en": "Are you free tomorrow? — Yeah."
+                },
+                {
+                  "jp": "どんな おんがくを [きく？]",
+                  "kj": "どんな音楽を[聞く？]",
+                  "en": "What kind of music do you listen to?"
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660762
+          ]
+        },
+        {
+          "id": "to-omoimasu",
+          "title": "〜と おもいます",
+          "gist": "I think (that)…",
+          "note": "Short form + と おもいます. な-adj and nouns need だ before と (じょうずだと, がくせいだと). For negatives, use the short negative: こないと おもいます.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "メアリーさんは にほんごが じょうずだ[と おもいます]。",
+                  "kj": "メアリーさんは日本語が上手だ[と思います]。",
+                  "en": "I think Mary is good at Japanese."
+                },
+                {
+                  "jp": "あしたは あめが ふる[と おもいます]。",
+                  "kj": "明日は雨が降る[と思います]。",
+                  "en": "I think it will rain tomorrow."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660763
+          ]
+        },
+        {
+          "id": "to-itteimashita",
+          "title": "〜と いっていました",
+          "gist": "(Someone) said that…",
+          "note": "Short form + と いっていました, for passing on what someone said. Compare 「…」と いいました, which quotes the exact words.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "たけしさんは あした テストが ある[と いっていました]。",
+                  "kj": "たけしさんは明日テストがある[と言っていました]。",
+                  "en": "Takeshi said there's a test tomorrow."
+                },
+                {
+                  "jp": "メアリーさんは にくを たべない[と いっていました]。",
+                  "kj": "メアリーさんは肉を食べない[と言っていました]。",
+                  "en": "Mary said she doesn't eat meat."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660764
+          ]
+        },
+        {
+          "id": "naidekudasai",
+          "title": "〜ないで ください",
+          "gist": "Please don't…",
+          "note": "Short negative + で ください. With friends, 〜ないで on its own. The opposite of 〜てください.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "ここで しゃしんを とら[ないで ください]。",
+                  "kj": "ここで写真を撮ら[ないでください]。",
+                  "en": "Please don't take photos here."
+                },
+                {
+                  "jp": "わすれ[ないで ください]。",
+                  "kj": "忘れ[ないでください]。",
+                  "en": "Please don't forget."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660765
+          ]
+        },
+        {
+          "id": "noga-suki",
+          "title": "Verb + のが すきです",
+          "gist": "Like / dislike / be good or bad at doing…",
+          "note": "Short form + の turns the verb into a noun (\"doing X\"), then が すき, きらい, じょうず, へた, とくい, にがて.",
+          "uses": [
+            {
+              "examples": [
+                {
+                  "jp": "わたしは りょうりする[のが すき]です。",
+                  "kj": "私は料理する[のが好き]です。",
+                  "en": "I like cooking."
+                },
+                {
+                  "jp": "わたしは うたを うたう[のが へた]です。",
+                  "kj": "私は歌を歌う[のが下手]です。",
+                  "en": "I'm bad at singing."
+                }
+              ]
+            }
+          ],
+          "anki": [
+            1796842660766
+          ]
+        },
+        {
           "id": "dates",
           "title": "Dates: month → day → weekday",
           "gist": "Saying the date — biggest to smallest",
