@@ -8,7 +8,7 @@
   "kanji": {
     "strong": 93,
     "young": 123,
-    "new": 0
+    "new": 11
   },
   "kanjiState": {
     "一": "strong",
@@ -226,7 +226,18 @@
     "当": "strong",
     "着": "young",
     "風": "young",
-    "理": "young"
+    "理": "young",
+    "番": "new",
+    "線": "new",
+    "改": "new",
+    "札": "new",
+    "注": "new",
+    "意": "new",
+    "禁": "new",
+    "煙": "new",
+    "所": "new",
+    "病": "new",
+    "院": "new"
   },
   "grammar": {
     "strong": 41,

@@ -1782,5 +1782,104 @@
     "story": "The king (王) runs the village (里) with reason and logic.",
     "id": "anki-1795976484459",
     "added": "2026-11-29"
+  },
+  {
+    "k": "番",
+    "reading": "ばん",
+    "meaning": "Number / turn — as in 番号 (ばんごう)",
+    "parts": "釆 (seeds) + 田 (field)",
+    "story": "Seeds (釆) sown in the field (田) one row at a time, each row taking its turn and getting a number.",
+    "id": "anki-1796779027360",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "線",
+    "reading": "せん",
+    "meaning": "Line — as in 番線 (ばんせん)",
+    "parts": "糸 (thread) + 泉 (spring)",
+    "story": "A thread (糸) of water from a spring (泉) running in one long line, like a train line.",
+    "id": "anki-1796779027361",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "改",
+    "reading": "かい / あらた",
+    "meaning": "Renew / change — as in 改札 (かいさつ)",
+    "parts": "己 (self) + 攵 (whack)",
+    "story": "Give yourself (己) a whack (攵) to change your ways.",
+    "id": "anki-1796779027362",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "札",
+    "reading": "さつ / ふだ",
+    "meaning": "Ticket / banknote — as in 改札 (かいさつ)",
+    "parts": "木 (wood) + 乚 (hook)",
+    "story": "A wooden (木) tag hanging on a hook (乚): a ticket. At the 改札 your ticket gets checked.",
+    "id": "anki-1796779027363",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "注",
+    "reading": "ちゅう / そそ",
+    "meaning": "Pour / pay attention — as in 注意 (ちゅうい)",
+    "parts": "氵 (water) + 主 (master)",
+    "story": "The master (主) pours the water (氵) very carefully, paying full attention.",
+    "id": "anki-1796779027364",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "意",
+    "reading": "い",
+    "meaning": "Mind / meaning — as in 意味 (いみ)",
+    "parts": "音 (sound) + 心 (heart)",
+    "story": "The sound (音) of your heart (心): what you really mean.",
+    "id": "anki-1796779027365",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "禁",
+    "reading": "きん",
+    "meaning": "Forbidden — as in 禁煙 (きんえん)",
+    "parts": "林 (woods) + 示 (sign)",
+    "story": "A sign (示) at the edge of the sacred woods (林): entry forbidden.",
+    "id": "anki-1796779027366",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "煙",
+    "reading": "けむり / えん",
+    "meaning": "Smoke — as in 禁煙 (きんえん)",
+    "parts": "火 (fire) + 西 (west) + 土 (ground)",
+    "story": "A fire (火) on the ground (土) out west (西), smoke drifting up. 喫煙 shares 喫 with 喫茶店.",
+    "id": "anki-1796779027367",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "所",
+    "reading": "ところ / しょ / じょ",
+    "meaning": "Place — as in 案内所 (あんないじょ)",
+    "parts": "戸 (door) + 斤 (axe)",
+    "story": "The door (戸) where you hang your axe (斤): your own place.",
+    "id": "anki-1796779027368",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "病",
+    "reading": "びょう",
+    "meaning": "Sick — as in 病気 (びょうき)",
+    "parts": "疒 (sickness) + 丙",
+    "story": "The sickness radical (疒) is a bed leaning on the wall, with someone lying ill in it.",
+    "id": "anki-1796779027369",
+    "added": "2026-12-09"
+  },
+  {
+    "k": "院",
+    "reading": "いん",
+    "meaning": "Institution — as in 病院 (びょういん)",
+    "parts": "阝 (hill) + 完 (complete)",
+    "story": "A complete (完) building up on the hill (阝): a big institution like a hospital. Careful: びよういん (美容院) is a hair salon!",
+    "id": "anki-1796779027370",
+    "added": "2026-12-09"
   }
 ]
