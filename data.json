@@ -573,5 +573,10 @@
     "anki_vocab": 0.25,
     "reading": 1.5,
     "listening": 0.5
+  },
+  "2026-12-08": {
+    "anki_kanji": 0.25,
+    "anki_vocab": 0.25,
+    "reading": 0.25
   }
 }
