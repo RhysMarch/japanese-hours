@@ -1064,6 +1064,378 @@
     ]
   },
   {
+    "id": "weak-drill-1",
+    "section": "vocab",
+    "title": "{苦手|にがて}な ことば　ドリル　1",
+    "en": "Weak-spot drill: verb pairs, time words, positions",
+    "level": "Built from your Anki misses · Genki 1 up to lesson 7",
+    "added": "2026-12-09",
+    "minutes": 15,
+    "note": "Not a real JLPT layout. Every question targets a word you keep failing in Anki.",
+    "items": [
+      {
+        "label": "Part 1 · Verb pairs",
+        "intro": "もんだい１　（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "つぎの えきで でんしゃを（　）。",
+            "options": [
+              "のります",
+              "おります",
+              "おきます",
+              "つきます"
+            ],
+            "answer": 1,
+            "why": "おりる = get off, and it takes を: でんしゃを おります. のる = get on, and it takes に."
+          },
+          {
+            "q": "バスに（　）、がっこうへ いきます。",
+            "options": [
+              "すわって",
+              "まって",
+              "のって",
+              "おりて"
+            ],
+            "answer": 2,
+            "why": "バスに のる = get on the bus. Remember the particles: に のる, を おりる."
+          },
+          {
+            "q": "あついですね。まどを（　）ましょうか。",
+            "options": [
+              "あけ",
+              "しめ",
+              "けし",
+              "つけ"
+            ],
+            "answer": 0,
+            "why": "It’s hot, so open (あける) the window. しめる = close. けす / つける are for lights and TVs."
+          },
+          {
+            "q": "もう ねます。でんきを（　）ください。",
+            "options": [
+              "つけて",
+              "けして",
+              "あけて",
+              "しめて"
+            ],
+            "answer": 1,
+            "why": "Going to bed, so turn off (けす) the light. つける = turn on."
+          },
+          {
+            "q": "あした パーティーに ともだちを（　）。",
+            "options": [
+              "かってきます",
+              "もってきます",
+              "かしてきます",
+              "つれてきます"
+            ],
+            "answer": 3,
+            "why": "A person → つれてくる (bring someone along). A thing → もってくる."
+          },
+          {
+            "q": "としょかんで ほんを（　）。",
+            "options": [
+              "かしました",
+              "かりました",
+              "かいました",
+              "かきました"
+            ],
+            "answer": 1,
+            "why": "かりる = borrow (it comes to you). かす = lend (it goes from you). At a library, you borrow."
+          },
+          {
+            "q": "まいあさ 六時に（　）。",
+            "options": [
+              "あいます",
+              "おります",
+              "ねます",
+              "おきます"
+            ],
+            "answer": 3,
+            "why": "おきる = get up. Careful: おりる (get off) looks almost the same."
+          },
+          {
+            "q": "えきで ともだちに（　）。",
+            "options": [
+              "あいました",
+              "まちました",
+              "みました",
+              "ききました"
+            ],
+            "answer": 0,
+            "why": "あう takes に: ともだちに あう. まつ (wait) takes を: ともだちを まつ."
+          },
+          {
+            "q": "どうぞ、いすに（　）ください。",
+            "options": [
+              "たって",
+              "すわって",
+              "のって",
+              "おいて"
+            ],
+            "answer": 1,
+            "why": "いすに すわる = sit on a chair. たつ = stand up."
+          }
+        ]
+      },
+      {
+        "label": "Part 2 · Putting things on",
+        "intro": "もんだい２　（　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+        "questions": [
+          {
+            "q": "あたまに ぼうしを（　）います。",
+            "options": [
+              "きて",
+              "はいて",
+              "かぶって",
+              "かけて"
+            ],
+            "answer": 2,
+            "why": "Head → かぶる (hats, helmets)."
+          },
+          {
+            "q": "めがねを（　）います。",
+            "options": [
+              "かぶって",
+              "きて",
+              "はいて",
+              "かけて"
+            ],
+            "answer": 3,
+            "why": "Glasses → かける."
+          },
+          {
+            "q": "ここで くつを（　）ください。",
+            "options": [
+              "はいて",
+              "きて",
+              "かけて",
+              "かぶって"
+            ],
+            "answer": 0,
+            "why": "Legs and feet → はく (shoes, socks, trousers, skirts)."
+          },
+          {
+            "q": "さむいですから、セーターを（　）います。",
+            "options": [
+              "かぶって",
+              "きて",
+              "はいて",
+              "かけて"
+            ],
+            "answer": 1,
+            "why": "Body / above the waist → きる (shirts, jumpers, coats)."
+          }
+        ]
+      },
+      {
+        "label": "Part 3 · Time words",
+        "intro": "もんだい３　[　　]の ことばは ひらがなで どう かきますか。また、しつもんに こたえて ください。",
+        "questions": [
+          {
+            "q": "[来週]の 月曜日に テストが あります。",
+            "options": [
+              "らいしゅう",
+              "こんしゅう",
+              "せんしゅう",
+              "さらいしゅう"
+            ],
+            "answer": 0,
+            "why": "来 = next → らいしゅう. 先 = last, 今 = this, 再来 = the one after next."
+          },
+          {
+            "q": "[再来月]、にほんへ いきます。",
+            "options": [
+              "らいげつ",
+              "さらいげつ",
+              "さらいねん",
+              "せんげつ"
+            ],
+            "answer": 1,
+            "why": "再来 + 月 = さらいげつ, the month after next. 再来年 = さらいねん."
+          },
+          {
+            "q": "[一昨日]、えいがを みました。",
+            "options": [
+              "あさって",
+              "きのう",
+              "おととい",
+              "あした"
+            ],
+            "answer": 2,
+            "why": "おととい = the day before yesterday. あさって = the day after tomorrow. Odd readings — just memorise the pair."
+          },
+          {
+            "q": "[木曜日]は やすみです。",
+            "options": [
+              "きんようび",
+              "もくようび",
+              "すいようび",
+              "どようび"
+            ],
+            "answer": 1,
+            "why": "木 = wood → もく. 金 = gold → きん. 水 = water → すい. 土 = earth → ど."
+          },
+          {
+            "q": "きょうは 水曜日です。あさっては なんようびですか。",
+            "options": [
+              "きんようび",
+              "もくようび",
+              "どようび",
+              "にちようび"
+            ],
+            "answer": 0,
+            "why": "Wednesday + 2 days = Friday = きんようび."
+          },
+          {
+            "q": "こんげつは 七月です。さらいげつは なんがつですか。",
+            "options": [
+              "はちがつ",
+              "くがつ",
+              "じゅうがつ",
+              "ろくがつ"
+            ],
+            "answer": 1,
+            "why": "July → next month August → the month after next September = くがつ (not きゅうがつ)."
+          },
+          {
+            "q": "[せんしゅう]、ともだちと えいがを みました。",
+            "options": [
+              "来週",
+              "今週",
+              "先月",
+              "先週"
+            ],
+            "answer": 3,
+            "why": "せんしゅう = 先週 (last week). 先月 = せんげつ, last month."
+          }
+        ]
+      },
+      {
+        "label": "Part 4 · Where is it?",
+        "intro": "もんだい４　（　）に なにを いれますか。または、いちばん いい ものを えらんで ください。",
+        "questions": [
+          {
+            "q": "ぎんこうは ゆうびんきょくと スーパーの（　）に あります。",
+            "options": [
+              "となり",
+              "あいだ",
+              "うしろ",
+              "ちかく"
+            ],
+            "answer": 1,
+            "why": "A と B の あいだ = between A and B."
+          },
+          {
+            "q": "わたしの いえの [となり]に こうえんが あります。「となり」は？",
+            "options": [
+              "behind",
+              "between",
+              "next door / right next to",
+              "near"
+            ],
+            "answer": 2,
+            "why": "となり = right next to, usually the same kind of thing (houses, seats, people). よこ = beside, any two things."
+          },
+          {
+            "q": "ねこは いすの [うしろ]に います。",
+            "options": [
+              "前ろ",
+              "後ろ",
+              "役ろ",
+              "名ろ"
+            ],
+            "answer": 1,
+            "why": "うしろ = 後ろ. 後 also gives あと (後で = later) and ご (午後)."
+          },
+          {
+            "q": "えきの（　）に コンビニが あります。あるいて 一分です。",
+            "options": [
+              "ちかく",
+              "とおく",
+              "あいだ",
+              "なか"
+            ],
+            "answer": 0,
+            "why": "One minute on foot → close by: ちかく."
+          },
+          {
+            "q": "[やまださんは わたしの うしろに います。]　おなじ いみは？",
+            "options": [
+              "わたしは やまださんの うしろに います。",
+              "やまださんは わたしの まえに います。",
+              "やまださんは わたしの となりに います。",
+              "わたしは やまださんの まえに います。"
+            ],
+            "answer": 3,
+            "why": "If Yamada is behind me, I’m in front of Yamada: わたしは やまださんの まえに います."
+          }
+        ]
+      },
+      {
+        "label": "Part 5 · Say it in Japanese",
+        "intro": "もんだい５　えいごの いみに あう ことばを えらんで ください。",
+        "questions": [
+          {
+            "q": "to use: この ペンを（　）も いいですか。",
+            "options": [
+              "つくって",
+              "つかって",
+              "つかれて",
+              "ついて"
+            ],
+            "answer": 1,
+            "why": "つかう = use. つくる = make, つかれる = get tired, つく = arrive."
+          },
+          {
+            "q": "to make: ははは まいにち ばんごはんを（　）。",
+            "options": [
+              "とります",
+              "かきます",
+              "つかいます",
+              "つくります"
+            ],
+            "answer": 3,
+            "why": "つくる = make (food, things)."
+          },
+          {
+            "q": "to work (at a job): あには ぎんこうで（　）います。",
+            "options": [
+              "はたらいて",
+              "あるいて",
+              "きいて",
+              "ひいて"
+            ],
+            "answer": 0,
+            "why": "はたらく = work at a job. Te-form: はたらいて."
+          },
+          {
+            "q": "to exist (living things): こうえんに こどもが（　）。",
+            "options": [
+              "あります",
+              "います",
+              "おきます",
+              "いきます"
+            ],
+            "answer": 1,
+            "why": "People and animals → いる. Things → ある."
+          },
+          {
+            "q": "to hold / have on you: かさを（　）いますか。",
+            "options": [
+              "もって",
+              "まって",
+              "もらって",
+              "きって"
+            ],
+            "answer": 0,
+            "why": "もつ = hold / carry. もって いますか = do you have one (on you)? まつ = wait."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jlpt-n5-grammar-1",
     "section": "grammar",
     "title": "{文法|ぶんぽう}　れんしゅう　1",
