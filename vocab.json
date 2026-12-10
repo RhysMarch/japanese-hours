@@ -9879,5 +9879,33 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796861573732",
+    "word": "一番",
+    "kana": "いちばん",
+    "meaning": "number one / the most — 一番 + adjective = the most ___ · いちばん すきな ___ = your very favourite ___",
+    "examples": [
+      {
+        "jp": "すしが いちばん すきです。",
+        "kanji": "寿司が一番好きです。",
+        "en": "I like sushi the most."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1796861573733",
+    "word": "お気に入り",
+    "kana": "おきにいり",
+    "meaning": "a favourite (thing / place) — also the “Favourites” button in apps · for “favourite ___” use すきな ___",
+    "examples": [
+      {
+        "jp": "この カフェは わたしの おきにいりです。",
+        "kanji": "このカフェは私のお気に入りです。",
+        "en": "This café is my favourite."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
