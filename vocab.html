@@ -200,7 +200,7 @@ function conjugate(v) {
   if (v.group === 'irregular' && k.endsWith('くる')) return { neg: k.slice(0, -2) + 'こない', te: k.slice(0, -2) + 'きて' };
   if (v.group === 'u-verb') {
     if (k === 'ある') return { neg: 'ない', te: 'あって' };                     // ある → ない, not あらない
-    if (k === 'いく') return { neg: 'いかない', te: 'いって' };                  // いく → いって, not いいて
+    if (k === 'いく' || k.endsWith('ていく')) return { neg: k.slice(0, -2) + 'いかない', te: k.slice(0, -2) + 'いって' };  // いく → いって, not いいて (also つれていく)
     if (U_NAI[last]) return { neg: stem + U_NAI[last] + 'ない', te: stem + U_TE[last] };
   }
   if (v.adj === 'i') {
