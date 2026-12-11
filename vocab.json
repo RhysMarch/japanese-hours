@@ -11546,5 +11546,874 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011784",
+    "word": "真面目",
+    "kana": "まじめ",
+    "adj": "na",
+    "meaning": "serious / hard-working — a very common way to describe someone",
+    "examples": [
+      {
+        "jp": "かれは とても まじめです。",
+        "kanji": "彼はとても真面目です。",
+        "en": "He’s very serious and hard-working."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011785",
+    "word": "濃い",
+    "kana": "こい",
+    "adj": "i",
+    "meaning": "strong / thick / dark (taste, colour) — opposite: うすい",
+    "examples": [
+      {
+        "jp": "この コーヒーは こいです。",
+        "kanji": "このコーヒーは濃いです。",
+        "en": "This coffee is strong."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011786",
+    "word": "不安",
+    "kana": "ふあん",
+    "adj": "na",
+    "meaning": "worried / uneasy",
+    "examples": [
+      {
+        "jp": "あしたの しけんが ふあんです。",
+        "kanji": "明日の試験が不安です。",
+        "en": "I’m worried about tomorrow’s exam."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011787",
+    "word": "正直",
+    "kana": "しょうじき",
+    "adj": "na",
+    "meaning": "honest — しょうじきに いうと = to be honest",
+    "examples": [
+      {
+        "jp": "しょうじきな ひとが すきです。",
+        "kanji": "正直な人が好きです。",
+        "en": "I like honest people."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011788",
+    "word": "無駄",
+    "kana": "むだ",
+    "adj": "na",
+    "meaning": "waste / pointless — じかんの むだ = a waste of time",
+    "examples": [
+      {
+        "jp": "それは じかんの むだです。",
+        "kanji": "それは時間の無駄です。",
+        "en": "That’s a waste of time."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011789",
+    "word": "柔らかい",
+    "kana": "やわらかい",
+    "adj": "i",
+    "meaning": "soft / tender — opposite: かたい",
+    "examples": [
+      {
+        "jp": "この パンは やわらかいです。",
+        "kanji": "このパンは柔らかいです。",
+        "en": "This bread is soft."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011790",
+    "word": "新鮮",
+    "kana": "しんせん",
+    "adj": "na",
+    "meaning": "fresh — food, air",
+    "examples": [
+      {
+        "jp": "この さかなは しんせんです。",
+        "kanji": "この魚は新鮮です。",
+        "en": "This fish is fresh."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011791",
+    "word": "牛",
+    "kana": "うし",
+    "meaning": "cow — ぎゅうにく = beef · ぎゅうどん = beef bowl",
+    "examples": [
+      {
+        "jp": "ほっかいどうには うしが たくさん います。",
+        "kanji": "北海道には牛がたくさんいます。",
+        "en": "There are lots of cows in Hokkaido."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011792",
+    "word": "馬",
+    "kana": "うま",
+    "meaning": "horse",
+    "examples": [
+      {
+        "jp": "うまに のりました。",
+        "kanji": "馬に乗りました。",
+        "en": "I rode a horse."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011793",
+    "word": "自然",
+    "kana": "しぜん",
+    "meaning": "nature — also: natural (しぜんな)",
+    "examples": [
+      {
+        "jp": "にほんの しぜんは きれいです。",
+        "kanji": "日本の自然はきれいです。",
+        "en": "Japan’s nature is beautiful."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011794",
+    "word": "腰",
+    "kana": "こし",
+    "meaning": "lower back / hips — こしが いたい = my back hurts",
+    "examples": [
+      {
+        "jp": "こしが いたいです。",
+        "kanji": "腰が痛いです。",
+        "en": "My lower back hurts."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011795",
+    "word": "",
+    "kana": "ひざ",
+    "meaning": "knee — kanji: 膝",
+    "examples": [
+      {
+        "jp": "バレーボールの あとで ひざが いたいです。",
+        "kanji": "バレーボールの後で膝が痛いです。",
+        "en": "My knee hurts after volleyball."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011796",
+    "word": "骨",
+    "kana": "ほね",
+    "meaning": "bone — broken bone: こっせつ",
+    "examples": [
+      {
+        "jp": "さかなの ほねに ちゅういして ください。",
+        "kanji": "魚の骨に注意してください。",
+        "en": "Watch out for fish bones."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011797",
+    "word": "健康",
+    "kana": "けんこう",
+    "meaning": "health / healthy — also a な-adj: けんこうな",
+    "examples": [
+      {
+        "jp": "やさいは けんこうに いいです。",
+        "kanji": "野菜は健康にいいです。",
+        "en": "Vegetables are good for your health."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011798",
+    "word": "頭痛",
+    "kana": "ずつう",
+    "meaning": "headache — same as あたまが いたい",
+    "examples": [
+      {
+        "jp": "ずつうが します。",
+        "kanji": "頭痛がします。",
+        "en": "I have a headache."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011799",
+    "word": "体調",
+    "kana": "たいちょう",
+    "meaning": "physical condition — たいちょうが わるい = not feeling well",
+    "examples": [
+      {
+        "jp": "きょうは たいちょうが いいです。",
+        "kanji": "今日は体調がいいです。",
+        "en": "I’m feeling good today."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011800",
+    "word": "値段",
+    "kana": "ねだん",
+    "meaning": "price",
+    "examples": [
+      {
+        "jp": "この シャツの ねだんは いくらですか。",
+        "kanji": "このシャツの値段はいくらですか。",
+        "en": "How much is this shirt?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011801",
+    "word": "合計",
+    "kana": "ごうけい",
+    "meaning": "total — ごうけいで = in total",
+    "examples": [
+      {
+        "jp": "ごうけいで さんぜんえんです。",
+        "kanji": "合計で三千円です。",
+        "en": "That’s ¥3,000 in total."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011802",
+    "word": "注文",
+    "kana": "ちゅうもん",
+    "meaning": "order (food, goods) — ちゅうもんする = to order · staff ask: ごちゅうもんは？",
+    "examples": [
+      {
+        "jp": "ちゅうもんしても いいですか。",
+        "kanji": "注文してもいいですか。",
+        "en": "Can I order?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011803",
+    "word": "交換",
+    "kana": "こうかん",
+    "meaning": "exchange / swap — こうかんする = to swap · LINE を こうかんする = swap LINE",
+    "examples": [
+      {
+        "jp": "LINEを こうかんしましょう。",
+        "kanji": "LINEを交換しましょう。",
+        "en": "Let’s swap LINE."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011804",
+    "word": "品切れ",
+    "kana": "しなぎれ",
+    "meaning": "sold out / out of stock",
+    "examples": [
+      {
+        "jp": "すみません、それは しなぎれです。",
+        "kanji": "すみません、それは品切れです。",
+        "en": "Sorry, that’s sold out."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011805",
+    "word": "皿",
+    "kana": "さら",
+    "meaning": "plate / dish — おさら is the polite everyday form",
+    "examples": [
+      {
+        "jp": "おさらを あらいました。",
+        "kanji": "お皿を洗いました。",
+        "en": "I washed the dishes."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011806",
+    "word": "材料",
+    "kana": "ざいりょう",
+    "meaning": "ingredients / materials",
+    "examples": [
+      {
+        "jp": "カレーの ざいりょうを かいました。",
+        "kanji": "カレーの材料を買いました。",
+        "en": "I bought the ingredients for curry."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011807",
+    "word": "鍋",
+    "kana": "なべ",
+    "meaning": "pot / hot-pot dish — also the winter dish: なべ (everyone cooks at the table)",
+    "examples": [
+      {
+        "jp": "ふゆは なべを たべます。",
+        "kanji": "冬は鍋を食べます。",
+        "en": "In winter we eat hot-pot."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011808",
+    "word": "弁当",
+    "kana": "べんとう",
+    "meaning": "bento / packed lunch — usually おべんとう · えきべん = station bento",
+    "examples": [
+      {
+        "jp": "コンビニで おべんとうを かいました。",
+        "kanji": "コンビニでお弁当を買いました。",
+        "en": "I bought a bento at the convenience store."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011809",
+    "word": "禁煙席",
+    "kana": "きんえんせき",
+    "meaning": "non-smoking seat — smoking seat: きつえんせき",
+    "examples": [
+      {
+        "jp": "きんえんせきを おねがいします。",
+        "kanji": "禁煙席をお願いします。",
+        "en": "Non-smoking, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011810",
+    "word": "努力",
+    "kana": "どりょく",
+    "meaning": "effort — どりょくする = make an effort",
+    "examples": [
+      {
+        "jp": "まいにち どりょくして います。",
+        "kanji": "毎日努力しています。",
+        "en": "I’m putting in effort every day."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011811",
+    "word": "方法",
+    "kana": "ほうほう",
+    "meaning": "method / way",
+    "examples": [
+      {
+        "jp": "いい べんきょうの ほうほうは なんですか。",
+        "kanji": "いい勉強の方法は何ですか。",
+        "en": "What’s a good way to study?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011812",
+    "word": "結果",
+    "kana": "けっか",
+    "meaning": "result",
+    "examples": [
+      {
+        "jp": "しけんの けっかは よかったです。",
+        "kanji": "試験の結果は良かったです。",
+        "en": "The exam results were good."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011813",
+    "word": "情報",
+    "kana": "じょうほう",
+    "meaning": "information",
+    "examples": [
+      {
+        "jp": "インターネットで じょうほうを しらべました。",
+        "kanji": "インターネットで情報を調べました。",
+        "en": "I looked up information online."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011814",
+    "word": "確認",
+    "kana": "かくにん",
+    "meaning": "check / confirm — かくにんする = to check · staff say this a lot",
+    "examples": [
+      {
+        "jp": "よやくを かくにんしても いいですか。",
+        "kanji": "予約を確認してもいいですか。",
+        "en": "May I confirm your reservation?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011815",
+    "word": "目的",
+    "kana": "もくてき",
+    "meaning": "purpose / aim — りょこうの もくてきは？ = purpose of your trip? (asked at immigration)",
+    "examples": [
+      {
+        "jp": "りょこうの もくてきは かんこうです。",
+        "kanji": "旅行の目的は観光です。",
+        "en": "The purpose of my trip is sightseeing."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011816",
+    "word": "成功",
+    "kana": "せいこう",
+    "meaning": "success — せいこうする = to succeed · opposite: しっぱい",
+    "examples": [
+      {
+        "jp": "パーティーは せいこうでした。",
+        "kanji": "パーティーは成功でした。",
+        "en": "The party was a success."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011817",
+    "word": "相手",
+    "kana": "あいて",
+    "meaning": "the other person / opponent — in sport: the other team",
+    "examples": [
+      {
+        "jp": "あいての チームは つよかったです。",
+        "kanji": "相手のチームは強かったです。",
+        "en": "The other team was strong."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011818",
+    "word": "種類",
+    "kana": "しゅるい",
+    "meaning": "kind / type — 〜しゅるい = kinds of · いろいろな しゅるい = all kinds",
+    "examples": [
+      {
+        "jp": "ラーメンは いろいろな しゅるいが あります。",
+        "kanji": "ラーメンはいろいろな種類があります。",
+        "en": "There are lots of kinds of ramen."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011819",
+    "word": "数える",
+    "kana": "かぞえる",
+    "masu": "数えます",
+    "masuKana": "かぞえます",
+    "group": "ru-verb",
+    "groupNote": "",
+    "meaning": "to count",
+    "examples": [
+      {
+        "jp": "にほんごで かぞえて ください。",
+        "kanji": "日本語で数えてください。",
+        "en": "Please count in Japanese."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011820",
+    "word": "減る",
+    "kana": "へる",
+    "masu": "減ります",
+    "masuKana": "へります",
+    "group": "u-verb",
+    "groupNote": "X が へる · おなかが へった = I’m hungry",
+    "meaning": "to decrease / go down",
+    "examples": [
+      {
+        "jp": "おなかが へりました。",
+        "kanji": "お腹が減りました。",
+        "en": "I’m hungry."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011821",
+    "word": "順番",
+    "kana": "じゅんばん",
+    "meaning": "turn / order — じゅんばんに = in order, taking turns",
+    "examples": [
+      {
+        "jp": "つぎは わたしの じゅんばんです。",
+        "kanji": "次は私の順番です。",
+        "en": "It’s my turn next."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011822",
+    "word": "前半",
+    "kana": "ぜんはん",
+    "meaning": "first half",
+    "examples": [
+      {
+        "jp": "ぜんはんは まけて いました。",
+        "kanji": "前半は負けていました。",
+        "en": "We were losing in the first half."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011823",
+    "word": "後半",
+    "kana": "こうはん",
+    "meaning": "second half",
+    "examples": [
+      {
+        "jp": "こうはんで かちました。",
+        "kanji": "後半で勝ちました。",
+        "en": "We won in the second half."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011824",
+    "word": "船",
+    "kana": "ふね",
+    "meaning": "boat / ship",
+    "examples": [
+      {
+        "jp": "ふねで しまへ いきました。",
+        "kanji": "船で島へ行きました。",
+        "en": "I went to the island by boat."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011825",
+    "word": "信号",
+    "kana": "しんごう",
+    "meaning": "traffic light — しんごうを わたる = cross at the lights",
+    "examples": [
+      {
+        "jp": "つぎの しんごうを ひだりに まがって ください。",
+        "kanji": "次の信号を左に曲がってください。",
+        "en": "Turn left at the next lights."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011826",
+    "word": "",
+    "kana": "ホーム",
+    "meaning": "(train) platform — 〜ばんせん = platform number",
+    "examples": [
+      {
+        "jp": "さんばんせんの ホームで まって います。",
+        "kanji": "三番線のホームで待っています。",
+        "en": "I’m waiting on platform 3."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011827",
+    "word": "渋滞",
+    "kana": "じゅうたい",
+    "meaning": "traffic jam",
+    "examples": [
+      {
+        "jp": "みちが じゅうたいして います。",
+        "kanji": "道が渋滞しています。",
+        "en": "The road is jammed."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011828",
+    "word": "試す",
+    "kana": "ためす",
+    "masu": "試します",
+    "masuKana": "ためします",
+    "group": "u-verb",
+    "groupNote": "ためして みる = try and see",
+    "meaning": "to try (out)",
+    "examples": [
+      {
+        "jp": "この くつを ためしても いいですか。",
+        "kanji": "この靴を試してもいいですか。",
+        "en": "Can I try these shoes?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011829",
+    "word": "温度",
+    "kana": "おんど",
+    "meaning": "temperature — body temperature: たいおん",
+    "examples": [
+      {
+        "jp": "きょうの おんどは なんどですか。",
+        "kanji": "今日の温度は何度ですか。",
+        "en": "What’s the temperature today?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011830",
+    "word": "確かめる",
+    "kana": "たしかめる",
+    "masu": "確かめます",
+    "masuKana": "たしかめます",
+    "group": "ru-verb",
+    "groupNote": "",
+    "meaning": "to check / make sure",
+    "examples": [
+      {
+        "jp": "でんしゃの じかんを たしかめました。",
+        "kanji": "電車の時間を確かめました。",
+        "en": "I checked the train times."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011831",
+    "word": "届く",
+    "kana": "とどく",
+    "masu": "届きます",
+    "masuKana": "とどきます",
+    "group": "u-verb",
+    "groupNote": "X が とどく",
+    "meaning": "to arrive (a delivery) / reach",
+    "examples": [
+      {
+        "jp": "にもつが とどきました。",
+        "kanji": "荷物が届きました。",
+        "en": "My package arrived."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011832",
+    "word": "褒める",
+    "kana": "ほめる",
+    "masu": "褒めます",
+    "masuKana": "ほめます",
+    "group": "ru-verb",
+    "groupNote": "",
+    "meaning": "to praise / compliment",
+    "examples": [
+      {
+        "jp": "せんせいが わたしの にほんごを ほめました。",
+        "kanji": "先生が私の日本語を褒めました。",
+        "en": "My teacher praised my Japanese."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011833",
+    "word": "誘う",
+    "kana": "さそう",
+    "masu": "誘います",
+    "masuKana": "さそいます",
+    "group": "u-verb",
+    "groupNote": "person を さそう",
+    "meaning": "to invite / ask out",
+    "examples": [
+      {
+        "jp": "ともだちを えいがに さそいました。",
+        "kanji": "友達を映画に誘いました。",
+        "en": "I invited my friend to a film."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011834",
+    "word": "断る",
+    "kana": "ことわる",
+    "masu": "断ります",
+    "masuKana": "ことわります",
+    "group": "u-verb",
+    "groupNote": "",
+    "meaning": "to refuse / turn down",
+    "examples": [
+      {
+        "jp": "パーティーを ことわりました。",
+        "kanji": "パーティーを断りました。",
+        "en": "I turned down the party."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011835",
+    "word": "諦める",
+    "kana": "あきらめる",
+    "masu": "諦めます",
+    "masuKana": "あきらめます",
+    "group": "ru-verb",
+    "groupNote": "あきらめないで = don’t give up",
+    "meaning": "to give up",
+    "examples": [
+      {
+        "jp": "さいごまで あきらめませんでした。",
+        "kanji": "最後まで諦めませんでした。",
+        "en": "I didn’t give up until the end."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011836",
+    "word": "参加",
+    "kana": "さんか",
+    "meaning": "taking part — さんかする = to join / take part · event に さんかする",
+    "examples": [
+      {
+        "jp": "バレーボールの しあいに さんかしました。",
+        "kanji": "バレーボールの試合に参加しました。",
+        "en": "I took part in a volleyball match."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011837",
+    "word": "感動",
+    "kana": "かんどう",
+    "meaning": "being moved / touched — かんどうする = to be moved",
+    "examples": [
+      {
+        "jp": "その えいがに かんどうしました。",
+        "kanji": "その映画に感動しました。",
+        "en": "That film really moved me."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011838",
+    "word": "休憩",
+    "kana": "きゅうけい",
+    "meaning": "break / rest — きゅうけいする = take a break",
+    "examples": [
+      {
+        "jp": "じゅっぷん きゅうけいしましょう。",
+        "kanji": "十分休憩しましょう。",
+        "en": "Let’s take a ten-minute break."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011839",
+    "word": "遅刻",
+    "kana": "ちこく",
+    "meaning": "being late — ちこくする = to be late (for school, work, a meeting)",
+    "examples": [
+      {
+        "jp": "けさ がっこうに ちこくしました。",
+        "kanji": "今朝学校に遅刻しました。",
+        "en": "I was late for school this morning."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011840",
+    "word": "目標",
+    "kana": "もくひょう",
+    "meaning": "goal / target",
+    "examples": [
+      {
+        "jp": "わたしの もくひょうは N3です。",
+        "kanji": "私の目標はN3です。",
+        "en": "My goal is N3."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011841",
+    "word": "合格",
+    "kana": "ごうかく",
+    "meaning": "passing (an exam) — ごうかくする = to pass · しけんに ごうかくする",
+    "examples": [
+      {
+        "jp": "しけんに ごうかくしました！",
+        "kanji": "試験に合格しました！",
+        "en": "I passed the exam!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024011842",
+    "word": "修理",
+    "kana": "しゅうり",
+    "meaning": "repair — しゅうりする = to repair (bigger things than なおす)",
+    "examples": [
+      {
+        "jp": "くるまを しゅうりに だしました。",
+        "kanji": "車を修理に出しました。",
+        "en": "I took my car in for repair."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
