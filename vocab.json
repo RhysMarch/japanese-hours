@@ -12415,5 +12415,446 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123311",
+    "word": "新幹線",
+    "kana": "しんかんせん",
+    "meaning": "bullet train",
+    "examples": [
+      {
+        "jp": "しんかんせんで きょうとへ いきました。",
+        "kanji": "新幹線で京都へ行きました。",
+        "en": "I went to Kyoto by bullet train."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123312",
+    "word": "改札",
+    "kana": "かいさつ",
+    "meaning": "ticket gates — かいさつぐち = ticket gate exit · meet-up spot: かいさつの まえ",
+    "examples": [
+      {
+        "jp": "かいさつの まえで まって います。",
+        "kanji": "改札の前で待っています。",
+        "en": "I’m waiting in front of the ticket gates."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123313",
+    "word": "片道",
+    "kana": "かたみち",
+    "meaning": "one way (ticket)",
+    "examples": [
+      {
+        "jp": "おおさかまで かたみち ください。",
+        "kanji": "大阪まで片道ください。",
+        "en": "A one-way to Osaka, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123314",
+    "word": "往復",
+    "kana": "おうふく",
+    "meaning": "return / round trip",
+    "examples": [
+      {
+        "jp": "おうふくで いくらですか。",
+        "kanji": "往復でいくらですか。",
+        "en": "How much is a return?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123315",
+    "word": "終点",
+    "kana": "しゅうてん",
+    "meaning": "last stop / end of the line",
+    "examples": [
+      {
+        "jp": "この でんしゃの しゅうてんは どこですか。",
+        "kanji": "この電車の終点はどこですか。",
+        "en": "Where’s the last stop on this train?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123316",
+    "word": "満員",
+    "kana": "まんいん",
+    "meaning": "full (of people) / packed — まんいんでんしゃ = packed rush-hour train",
+    "examples": [
+      {
+        "jp": "あさの でんしゃは まんいんです。",
+        "kanji": "朝の電車は満員です。",
+        "en": "Morning trains are packed."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123317",
+    "word": "踏切",
+    "kana": "ふみきり",
+    "meaning": "railway crossing",
+    "examples": [
+      {
+        "jp": "ふみきりで とまって ください。",
+        "kanji": "踏切で止まってください。",
+        "en": "Stop at the railway crossing."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123318",
+    "word": "車掌",
+    "kana": "しゃしょう",
+    "meaning": "train conductor — the driver is うんてんし",
+    "examples": [
+      {
+        "jp": "しゃしょうさんに ききました。",
+        "kanji": "車掌さんに聞きました。",
+        "en": "I asked the conductor."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123319",
+    "word": "線路",
+    "kana": "せんろ",
+    "meaning": "railway track",
+    "examples": [
+      {
+        "jp": "せんろの ちかくは あぶないです。",
+        "kanji": "線路の近くは危ないです。",
+        "en": "It’s dangerous near the tracks."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123320",
+    "word": "屋台",
+    "kana": "やたい",
+    "meaning": "food stall — at festivals, and the ramen stalls in Fukuoka",
+    "examples": [
+      {
+        "jp": "やたいで ラーメンを たべました。",
+        "kanji": "屋台でラーメンを食べました。",
+        "en": "I ate ramen at a food stall."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123321",
+    "word": "割引",
+    "kana": "わりびき",
+    "meaning": "discount — がくせいわりびき (がくわり) = student discount",
+    "examples": [
+      {
+        "jp": "がくせいわりびきは ありますか。",
+        "kanji": "学生割引はありますか。",
+        "en": "Is there a student discount?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123322",
+    "word": "試食",
+    "kana": "ししょく",
+    "meaning": "free sample (food) — common in department-store food halls",
+    "examples": [
+      {
+        "jp": "ししょくしても いいですか。",
+        "kanji": "試食してもいいですか。",
+        "en": "Can I try a sample?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123323",
+    "word": "賞味期限",
+    "kana": "しょうみきげん",
+    "meaning": "best-before date",
+    "examples": [
+      {
+        "jp": "しょうみきげんは いつですか。",
+        "kanji": "賞味期限はいつですか。",
+        "en": "When’s the best-before date?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123324",
+    "word": "座敷",
+    "kana": "ざしき",
+    "meaning": "tatami seating area (in a restaurant) — you take your shoes off · the alternative is テーブルせき",
+    "examples": [
+      {
+        "jp": "ざしきと テーブル、どちらが いいですか。",
+        "kanji": "座敷とテーブル、どちらがいいですか。",
+        "en": "Tatami or table — which would you like?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123325",
+    "word": "包丁",
+    "kana": "ほうちょう",
+    "meaning": "kitchen knife",
+    "examples": [
+      {
+        "jp": "にほんの ほうちょうを かいました。",
+        "kanji": "日本の包丁を買いました。",
+        "en": "I bought a Japanese kitchen knife."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123326",
+    "word": "混ぜる",
+    "kana": "まぜる",
+    "masu": "混ぜます",
+    "masuKana": "まぜます",
+    "group": "ru-verb",
+    "groupNote": "",
+    "meaning": "to mix / stir",
+    "examples": [
+      {
+        "jp": "たまごと さとうを まぜて ください。",
+        "kanji": "卵と砂糖を混ぜてください。",
+        "en": "Mix the eggs and sugar."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123327",
+    "word": "煮る",
+    "kana": "にる",
+    "masu": "煮ます",
+    "masuKana": "にます",
+    "group": "ru-verb",
+    "groupNote": "",
+    "meaning": "to simmer / boil (food)",
+    "examples": [
+      {
+        "jp": "やさいを にじゅっぷん にます。",
+        "kanji": "野菜を二十分煮ます。",
+        "en": "Simmer the vegetables for 20 minutes."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123328",
+    "word": "羨ましい",
+    "kana": "うらやましい",
+    "adj": "i",
+    "meaning": "jealous / envious — いいなあ、うらやましい！ = lucky you!",
+    "examples": [
+      {
+        "jp": "にほんに すんで いますか。うらやましいです！",
+        "kanji": "日本に住んでいますか。羨ましいです！",
+        "en": "You live in Japan? I’m so jealous!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123329",
+    "word": "地味",
+    "kana": "じみ",
+    "adj": "na",
+    "meaning": "plain / low-key — opposite: はで",
+    "examples": [
+      {
+        "jp": "この ふくは ちょっと じみです。",
+        "kanji": "この服はちょっと地味です。",
+        "en": "These clothes are a bit plain."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123330",
+    "word": "派手",
+    "kana": "はで",
+    "adj": "na",
+    "meaning": "flashy / loud (colours, style) — opposite: じみ",
+    "examples": [
+      {
+        "jp": "はでな シャツですね。",
+        "kanji": "派手なシャツですね。",
+        "en": "That’s a loud shirt!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123331",
+    "word": "怪しい",
+    "kana": "あやしい",
+    "adj": "i",
+    "meaning": "suspicious / dodgy",
+    "examples": [
+      {
+        "jp": "あの ひとは ちょっと あやしいです。",
+        "kanji": "あの人はちょっと怪しいです。",
+        "en": "That person is a bit suspicious."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123332",
+    "word": "偉い",
+    "kana": "えらい",
+    "adj": "i",
+    "meaning": "great / admirable / important — said as praise: えらい！ = well done!",
+    "examples": [
+      {
+        "jp": "まいにち べんきょうして、えらいですね。",
+        "kanji": "毎日勉強して、偉いですね。",
+        "en": "You study every day — well done!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123333",
+    "word": "薬局",
+    "kana": "やっきょく",
+    "meaning": "pharmacy — also ドラッグストア",
+    "examples": [
+      {
+        "jp": "ちかくに やっきょくは ありますか。",
+        "kanji": "近くに薬局はありますか。",
+        "en": "Is there a pharmacy nearby?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123334",
+    "word": "通勤",
+    "kana": "つうきん",
+    "meaning": "commuting (to work) — つうきんする = to commute · school: つうがく",
+    "examples": [
+      {
+        "jp": "でんしゃで つうきんして います。",
+        "kanji": "電車で通勤しています。",
+        "en": "I commute by train."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123335",
+    "word": "後輩",
+    "kana": "こうはい",
+    "meaning": "junior (at school, work, club) — the opposite is せんぱい",
+    "examples": [
+      {
+        "jp": "こうはいに バレーボールを おしえました。",
+        "kanji": "後輩にバレーボールを教えました。",
+        "en": "I taught volleyball to a junior."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123336",
+    "word": "虹",
+    "kana": "にじ",
+    "meaning": "rainbow",
+    "examples": [
+      {
+        "jp": "あめの あとで にじが でました。",
+        "kanji": "雨の後で虹が出ました。",
+        "en": "A rainbow came out after the rain."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123337",
+    "word": "灰色",
+    "kana": "はいいろ",
+    "meaning": "grey — also グレー",
+    "examples": [
+      {
+        "jp": "はいいろの セーターを かいました。",
+        "kanji": "灰色のセーターを買いました。",
+        "en": "I bought a grey jumper."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123338",
+    "word": "",
+    "kana": "ピンク",
+    "meaning": "pink",
+    "examples": [
+      {
+        "jp": "ピンクの かさが すきです。",
+        "kanji": "ピンクの傘が好きです。",
+        "en": "I like the pink umbrella."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123339",
+    "word": "貯める",
+    "kana": "ためる",
+    "masu": "貯めます",
+    "masuKana": "ためます",
+    "group": "ru-verb",
+    "groupNote": "おかねを ためる",
+    "meaning": "to save (money)",
+    "examples": [
+      {
+        "jp": "りょこうの おかねを ためて います。",
+        "kanji": "旅行のお金を貯めています。",
+        "en": "I’m saving up money for my trip."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024123340",
+    "word": "増やす",
+    "kana": "ふやす",
+    "masu": "増やします",
+    "masuKana": "ふやします",
+    "group": "u-verb",
+    "groupNote": "X を ふやす · it increases: ふえる",
+    "meaning": "to increase (something)",
+    "examples": [
+      {
+        "jp": "あたらしい カードを ふやしました。",
+        "kanji": "新しいカードを増やしました。",
+        "en": "I increased my new cards."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
