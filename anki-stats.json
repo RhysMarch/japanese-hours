@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "vocab": {
-    "strong": 453,
-    "young": 177,
-    "new": 34
+    "strong": 483,
+    "young": 175,
+    "new": 16
   },
   "kanji": {
-    "strong": 93,
-    "young": 126,
-    "new": 8
+    "strong": 95,
+    "young": 132,
+    "new": 0
   },
   "kanjiState": {
     "一": "strong",
@@ -70,7 +70,7 @@
     "閉": "young",
     "間": "young",
     "聞": "strong",
-    "発": "young",
+    "発": "strong",
     "者": "young",
     "月": "strong",
     "火": "strong",
@@ -124,7 +124,7 @@
     "万": "young",
     "半": "young",
     "小": "strong",
-    "高": "young",
+    "高": "strong",
     "安": "young",
     "休": "young",
     "店": "young",
@@ -227,17 +227,17 @@
     "着": "young",
     "風": "young",
     "理": "young",
-    "番": "new",
-    "線": "new",
-    "改": "new",
-    "札": "new",
+    "番": "young",
+    "線": "young",
+    "改": "young",
+    "札": "young",
     "注": "young",
     "意": "young",
-    "禁": "new",
+    "禁": "young",
     "煙": "young",
-    "所": "new",
-    "病": "new",
-    "院": "new"
+    "所": "young",
+    "病": "young",
+    "院": "young"
   },
   "grammar": {
     "strong": 41,
