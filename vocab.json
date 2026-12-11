@@ -12856,5 +12856,553 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339067",
+    "word": "変わる",
+    "kana": "かわる",
+    "masu": "変わります",
+    "masuKana": "かわります",
+    "group": "u-verb",
+    "groupNote": "X が かわる · you change something: かえる",
+    "meaning": "to change (by itself)",
+    "examples": [
+      {
+        "jp": "てんきが かわりました。",
+        "kanji": "天気が変わりました。",
+        "en": "The weather changed."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339068",
+    "word": "楽しむ",
+    "kana": "たのしむ",
+    "masu": "楽しみます",
+    "masuKana": "たのしみます",
+    "group": "u-verb",
+    "groupNote": "X を たのしむ · たのしんで ください = enjoy!",
+    "meaning": "to enjoy",
+    "examples": [
+      {
+        "jp": "にほんの りょこうを たのしみました。",
+        "kanji": "日本の旅行を楽しみました。",
+        "en": "I enjoyed my trip to Japan."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339069",
+    "word": "浴びる",
+    "kana": "あびる",
+    "masu": "浴びます",
+    "masuKana": "あびます",
+    "group": "ru-verb",
+    "groupNote": "シャワーを あびる",
+    "meaning": "to take (a shower)",
+    "examples": [
+      {
+        "jp": "あさ シャワーを あびます。",
+        "kanji": "朝シャワーを浴びます。",
+        "en": "I shower in the morning."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339070",
+    "word": "笑う",
+    "kana": "わらう",
+    "masu": "笑います",
+    "masuKana": "わらいます",
+    "group": "u-verb",
+    "groupNote": "",
+    "meaning": "to laugh / smile",
+    "examples": [
+      {
+        "jp": "みんなで たくさん わらいました。",
+        "kanji": "みんなでたくさん笑いました。",
+        "en": "We all laughed a lot."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339071",
+    "word": "泣く",
+    "kana": "なく",
+    "masu": "泣きます",
+    "masuKana": "なきます",
+    "group": "u-verb",
+    "groupNote": "",
+    "meaning": "to cry",
+    "examples": [
+      {
+        "jp": "その えいがで なきました。",
+        "kanji": "その映画で泣きました。",
+        "en": "I cried at that film."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339072",
+    "word": "怒る",
+    "kana": "おこる",
+    "masu": "怒ります",
+    "masuKana": "おこります",
+    "group": "u-verb",
+    "groupNote": "person に おこる = get angry at someone",
+    "meaning": "to get angry",
+    "examples": [
+      {
+        "jp": "ちちは すぐ おこります。",
+        "kanji": "父はすぐ怒ります。",
+        "en": "My dad gets angry easily."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339073",
+    "word": "喜ぶ",
+    "kana": "よろこぶ",
+    "masu": "喜びます",
+    "masuKana": "よろこびます",
+    "group": "u-verb",
+    "groupNote": "about someone else’s reaction · for yourself use うれしい",
+    "meaning": "to be happy / delighted",
+    "examples": [
+      {
+        "jp": "ははは とても よろこびました。",
+        "kanji": "母はとても喜びました。",
+        "en": "My mum was really happy."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339074",
+    "word": "驚く",
+    "kana": "おどろく",
+    "masu": "驚きます",
+    "masuKana": "おどろきます",
+    "group": "u-verb",
+    "groupNote": "casual: びっくりする",
+    "meaning": "to be surprised",
+    "examples": [
+      {
+        "jp": "ねだんに おどろきました。",
+        "kanji": "値段に驚きました。",
+        "en": "I was surprised by the price."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339075",
+    "word": "集まる",
+    "kana": "あつまる",
+    "masu": "集まります",
+    "masuKana": "あつまります",
+    "group": "u-verb",
+    "groupNote": "people が あつまる · you collect things: あつめる",
+    "meaning": "to gather / meet up",
+    "examples": [
+      {
+        "jp": "えきの まえに あつまりましょう。",
+        "kanji": "駅の前に集まりましょう。",
+        "en": "Let’s meet up in front of the station."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339076",
+    "word": "拾う",
+    "kana": "ひろう",
+    "masu": "拾います",
+    "masuKana": "ひろいます",
+    "group": "u-verb",
+    "groupNote": "",
+    "meaning": "to pick up (from the ground)",
+    "examples": [
+      {
+        "jp": "みちで さいふを ひろいました。",
+        "kanji": "道で財布を拾いました。",
+        "en": "I picked up a wallet in the street."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339077",
+    "word": "落とす",
+    "kana": "おとす",
+    "masu": "落とします",
+    "masuKana": "おとします",
+    "group": "u-verb",
+    "groupNote": "X を おとす · it falls: おちる",
+    "meaning": "to drop / lose",
+    "examples": [
+      {
+        "jp": "スマホを おとしました！",
+        "kanji": "スマホを落としました！",
+        "en": "I dropped my phone!"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339078",
+    "word": "閉まる",
+    "kana": "しまる",
+    "masu": "閉まります",
+    "masuKana": "しまります",
+    "group": "u-verb",
+    "groupNote": "X が しまる · you close it: しめる",
+    "meaning": "to close (by itself)",
+    "examples": [
+      {
+        "jp": "みせは くじに しまります。",
+        "kanji": "店は九時に閉まります。",
+        "en": "The shop closes at nine."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339079",
+    "word": "消える",
+    "kana": "きえる",
+    "masu": "消えます",
+    "masuKana": "きえます",
+    "group": "ru-verb",
+    "groupNote": "X が きえる · you turn it off: けす",
+    "meaning": "to go out / disappear",
+    "examples": [
+      {
+        "jp": "でんきが きえました。",
+        "kanji": "電気が消えました。",
+        "en": "The lights went out."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339080",
+    "word": "足りる",
+    "kana": "たりる",
+    "masu": "足ります",
+    "masuKana": "たります",
+    "group": "ru-verb",
+    "groupNote": "たりない = not enough",
+    "meaning": "to be enough",
+    "examples": [
+      {
+        "jp": "おかねが たりません。",
+        "kanji": "お金が足りません。",
+        "en": "I don’t have enough money."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339081",
+    "word": "思い出",
+    "kana": "おもいで",
+    "meaning": "memory (of something)",
+    "examples": [
+      {
+        "jp": "にほんの りょこうは いい おもいでです。",
+        "kanji": "日本の旅行はいい思い出です。",
+        "en": "My trip to Japan is a great memory."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339082",
+    "word": "景色",
+    "kana": "けしき",
+    "meaning": "view / scenery",
+    "examples": [
+      {
+        "jp": "やまの けしきは すばらしかったです。",
+        "kanji": "山の景色は素晴らしかったです。",
+        "en": "The mountain view was amazing."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339083",
+    "word": "温泉",
+    "kana": "おんせん",
+    "meaning": "hot spring",
+    "examples": [
+      {
+        "jp": "ほっかいどうで おんせんに はいりました。",
+        "kanji": "北海道で温泉に入りました。",
+        "en": "I went in a hot spring in Hokkaido."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339084",
+    "word": "祭り",
+    "kana": "まつり",
+    "meaning": "festival — usually おまつり",
+    "examples": [
+      {
+        "jp": "なつに おまつりへ いきました。",
+        "kanji": "夏にお祭りへ行きました。",
+        "en": "I went to a festival in summer."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339085",
+    "word": "お寺",
+    "kana": "おてら",
+    "meaning": "(Buddhist) temple — shrine: じんじゃ",
+    "examples": [
+      {
+        "jp": "きょうとで おてらを みました。",
+        "kanji": "京都でお寺を見ました。",
+        "en": "I saw temples in Kyoto."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339086",
+    "word": "着物",
+    "kana": "きもの",
+    "meaning": "kimono",
+    "examples": [
+      {
+        "jp": "きものを きて しゃしんを とりました。",
+        "kanji": "着物を着て写真を撮りました。",
+        "en": "I put on a kimono and took photos."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339087",
+    "word": "浴衣",
+    "kana": "ゆかた",
+    "meaning": "yukata (light summer kimono) — worn at summer festivals and in onsen inns",
+    "examples": [
+      {
+        "jp": "りょかんで ゆかたを きました。",
+        "kanji": "旅館で浴衣を着ました。",
+        "en": "I wore a yukata at the inn."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339088",
+    "word": "忘れ物",
+    "kana": "わすれもの",
+    "meaning": "something left behind — わすれものは ありませんか = have you forgotten anything?",
+    "examples": [
+      {
+        "jp": "でんしゃに わすれものを しました。",
+        "kanji": "電車に忘れ物をしました。",
+        "en": "I left something on the train."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339089",
+    "word": "免税",
+    "kana": "めんぜい",
+    "meaning": "tax-free — めんぜいで おねがいします = tax-free, please",
+    "examples": [
+      {
+        "jp": "これは めんぜいですか。",
+        "kanji": "これは免税ですか。",
+        "en": "Is this tax-free?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339090",
+    "word": "旅館",
+    "kana": "りょかん",
+    "meaning": "Japanese-style inn",
+    "examples": [
+      {
+        "jp": "りょかんに とまりました。",
+        "kanji": "旅館に泊まりました。",
+        "en": "I stayed at a ryokan."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339091",
+    "word": "地震",
+    "kana": "じしん",
+    "meaning": "earthquake",
+    "examples": [
+      {
+        "jp": "きのう じしんが ありました。",
+        "kanji": "昨日地震がありました。",
+        "en": "There was an earthquake yesterday."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339092",
+    "word": "台風",
+    "kana": "たいふう",
+    "meaning": "typhoon",
+    "examples": [
+      {
+        "jp": "たいふうで でんしゃが とまりました。",
+        "kanji": "台風で電車が止まりました。",
+        "en": "The trains stopped because of the typhoon."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339093",
+    "word": "季節",
+    "kana": "きせつ",
+    "meaning": "season — どの きせつが すきですか = which season do you like?",
+    "examples": [
+      {
+        "jp": "どの きせつが いちばん すきですか。",
+        "kanji": "どの季節が一番好きですか。",
+        "en": "Which season do you like best?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339094",
+    "word": "春",
+    "kana": "はる",
+    "meaning": "spring",
+    "examples": [
+      {
+        "jp": "はるは さくらが きれいです。",
+        "kanji": "春は桜がきれいです。",
+        "en": "The cherry blossoms are beautiful in spring."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339095",
+    "word": "秋",
+    "kana": "あき",
+    "meaning": "autumn",
+    "examples": [
+      {
+        "jp": "あきは すずしいです。",
+        "kanji": "秋は涼しいです。",
+        "en": "Autumn is cool."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339096",
+    "word": "お釣り",
+    "kana": "おつり",
+    "meaning": "change (money back)",
+    "examples": [
+      {
+        "jp": "おつりを わすれました。",
+        "kanji": "お釣りを忘れました。",
+        "en": "I forgot my change."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339097",
+    "word": "試合",
+    "kana": "しあい",
+    "meaning": "match / game",
+    "examples": [
+      {
+        "jp": "あした バレーボールの しあいが あります。",
+        "kanji": "明日バレーボールの試合があります。",
+        "en": "I have a volleyball match tomorrow."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339098",
+    "word": "応援",
+    "kana": "おうえん",
+    "meaning": "cheering / support — おうえんする = to cheer for · がんばれ！ is what you shout",
+    "examples": [
+      {
+        "jp": "にほんの チームを おうえんしました。",
+        "kanji": "日本のチームを応援しました。",
+        "en": "I cheered for the Japanese team."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339099",
+    "word": "選手",
+    "kana": "せんしゅ",
+    "meaning": "player / athlete",
+    "examples": [
+      {
+        "jp": "あの せんしゅは とても たかいです。",
+        "kanji": "あの選手はとても高いです。",
+        "en": "That player is really tall."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339100",
+    "word": "恥ずかしい",
+    "kana": "はずかしい",
+    "adj": "i",
+    "meaning": "embarrassed / shy",
+    "examples": [
+      {
+        "jp": "みちで ころんで、はずかしかったです。",
+        "kanji": "道で転んで、恥ずかしかったです。",
+        "en": "I fell over in the street — so embarrassing."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797024339101",
+    "word": "悲しい",
+    "kana": "かなしい",
+    "adj": "i",
+    "meaning": "sad — opposite: うれしい",
+    "examples": [
+      {
+        "jp": "その ニュースは かなしかったです。",
+        "kanji": "そのニュースは悲しかったです。",
+        "en": "That news was sad."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
