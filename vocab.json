@@ -9907,5 +9907,551 @@
       }
     ],
     "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611206",
+    "word": "温かい",
+    "kana": "あたたかい",
+    "adj": "i",
+    "meaning": "warm (food, drinks, things) — warm weather is also あたたかい (written 暖かい) · opposite: つめたい",
+    "examples": [
+      {
+        "jp": "あたたかい コーヒーを ください。",
+        "kanji": "温かいコーヒーをください。",
+        "en": "A hot coffee, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611207",
+    "word": "涼しい",
+    "kana": "すずしい",
+    "adj": "i",
+    "meaning": "cool (weather, the nice kind) — cold is さむい",
+    "examples": [
+      {
+        "jp": "きょうは すずしいですね。",
+        "kanji": "今日は涼しいですね。",
+        "en": "It’s nice and cool today, isn’t it?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611208",
+    "word": "軽い",
+    "kana": "かるい",
+    "adj": "i",
+    "meaning": "light (not heavy) — opposite: おもい",
+    "examples": [
+      {
+        "jp": "この かばんは かるいです。",
+        "kanji": "このかばんは軽いです。",
+        "en": "This bag is light."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611209",
+    "word": "辛い",
+    "kana": "からい",
+    "adj": "i",
+    "meaning": "spicy — not spicy: からくない",
+    "examples": [
+      {
+        "jp": "この カレーは ちょっと からいです。",
+        "kanji": "このカレーはちょっと辛いです。",
+        "en": "This curry is a bit spicy."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611210",
+    "word": "薄い",
+    "kana": "うすい",
+    "adj": "i",
+    "meaning": "thin / weak (taste, colour) — weak coffee, thin paper, light colours",
+    "examples": [
+      {
+        "jp": "この コーヒーは うすいです。",
+        "kanji": "このコーヒーは薄いです。",
+        "en": "This coffee is weak."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611211",
+    "word": "太い",
+    "kana": "ふとい",
+    "adj": "i",
+    "meaning": "thick / fat (long, round things) — for trees, legs, lines · opposite: ほそい",
+    "examples": [
+      {
+        "jp": "この きは とても ふといです。",
+        "kanji": "この木はとても太いです。",
+        "en": "This tree is really thick."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611212",
+    "word": "細い",
+    "kana": "ほそい",
+    "adj": "i",
+    "meaning": "thin / narrow (long things) — for roads, legs, noodles · opposite: ふとい",
+    "examples": [
+      {
+        "jp": "この みちは ほそいです。",
+        "kanji": "この道は細いです。",
+        "en": "This road is narrow."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611213",
+    "word": "丈夫",
+    "kana": "じょうぶ",
+    "adj": "na",
+    "meaning": "strong / sturdy — things that last a long time · different from だいじょうぶ (OK)",
+    "examples": [
+      {
+        "jp": "この くつは じょうぶです。",
+        "kanji": "この靴は丈夫です。",
+        "en": "These shoes are sturdy."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611214",
+    "word": "鳥",
+    "kana": "とり",
+    "meaning": "bird — やきとり = grilled chicken skewers",
+    "examples": [
+      {
+        "jp": "こうえんに とりが います。",
+        "kanji": "公園に鳥がいます。",
+        "en": "There are birds in the park."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611215",
+    "word": "黄色",
+    "kana": "きいろ",
+    "meaning": "yellow — adjective form: きいろい",
+    "examples": [
+      {
+        "jp": "きいろの Tシャツを かいました。",
+        "kanji": "黄色のTシャツを買いました。",
+        "en": "I bought a yellow T-shirt."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611216",
+    "word": "茶色",
+    "kana": "ちゃいろ",
+    "meaning": "brown — adjective form: ちゃいろい",
+    "examples": [
+      {
+        "jp": "ちゃいろの いぬが います。",
+        "kanji": "茶色の犬がいます。",
+        "en": "There’s a brown dog."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611217",
+    "word": "半分",
+    "kana": "はんぶん",
+    "meaning": "half",
+    "examples": [
+      {
+        "jp": "ケーキを はんぶん たべました。",
+        "kanji": "ケーキを半分食べました。",
+        "en": "I ate half the cake."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611218",
+    "word": "塩",
+    "kana": "しお",
+    "meaning": "salt",
+    "examples": [
+      {
+        "jp": "しおを とって ください。",
+        "kanji": "塩を取ってください。",
+        "en": "Please pass the salt."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611219",
+    "word": "砂糖",
+    "kana": "さとう",
+    "meaning": "sugar — also a common surname (Satō)",
+    "examples": [
+      {
+        "jp": "コーヒーに さとうを いれますか。",
+        "kanji": "コーヒーに砂糖を入れますか。",
+        "en": "Do you put sugar in your coffee?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611220",
+    "word": "紅茶",
+    "kana": "こうちゃ",
+    "meaning": "black tea — おちゃ on its own usually means green tea",
+    "examples": [
+      {
+        "jp": "こうちゃを ください。",
+        "kanji": "紅茶をください。",
+        "en": "Black tea, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611221",
+    "word": "お酒",
+    "kana": "おさけ",
+    "meaning": "alcohol / sake — any alcohol · Japanese sake specifically: にほんしゅ",
+    "examples": [
+      {
+        "jp": "おさけを のみますか。",
+        "kanji": "お酒を飲みますか。",
+        "en": "Do you drink alcohol?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611222",
+    "word": "生",
+    "kana": "なま",
+    "meaning": "raw / draft (beer) — なまビール = draft beer · さしみは なまの さかなです",
+    "examples": [
+      {
+        "jp": "なまビールを ふたつ ください。",
+        "kanji": "生ビールを二つください。",
+        "en": "Two draft beers, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611223",
+    "word": "台所",
+    "kana": "だいどころ",
+    "meaning": "kitchen — also キッチン",
+    "examples": [
+      {
+        "jp": "ははは だいどころに います。",
+        "kanji": "母は台所にいます。",
+        "en": "Mum’s in the kitchen."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611224",
+    "word": "問題",
+    "kana": "もんだい",
+    "meaning": "problem / question (on a test) — もんだい ないです = no problem",
+    "examples": [
+      {
+        "jp": "この もんだいは むずかしいです。",
+        "kanji": "この問題は難しいです。",
+        "en": "This question is difficult."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611225",
+    "word": "手紙",
+    "kana": "てがみ",
+    "meaning": "letter",
+    "examples": [
+      {
+        "jp": "ともだちに てがみを かきました。",
+        "kanji": "友達に手紙を書きました。",
+        "en": "I wrote a letter to a friend."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611226",
+    "word": "庭",
+    "kana": "にわ",
+    "meaning": "garden / yard",
+    "examples": [
+      {
+        "jp": "にわに ねこが います。",
+        "kanji": "庭に猫がいます。",
+        "en": "There’s a cat in the garden."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611227",
+    "word": "玄関",
+    "kana": "げんかん",
+    "meaning": "entrance (where you take your shoes off) — the step inside the front door of a Japanese home",
+    "examples": [
+      {
+        "jp": "げんかんで くつを ぬいで ください。",
+        "kanji": "玄関で靴を脱いでください。",
+        "en": "Please take your shoes off at the entrance."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611228",
+    "word": "階段",
+    "kana": "かいだん",
+    "meaning": "stairs — lift / elevator: エレベーター",
+    "examples": [
+      {
+        "jp": "かいだんで さんがいに いきます。",
+        "kanji": "階段で三階に行きます。",
+        "en": "I’ll take the stairs to the third floor."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611229",
+    "word": "廊下",
+    "kana": "ろうか",
+    "meaning": "hallway / corridor",
+    "examples": [
+      {
+        "jp": "ろうかで せんせいに あいました。",
+        "kanji": "廊下で先生に会いました。",
+        "en": "I ran into my teacher in the hallway."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611230",
+    "word": "熱",
+    "kana": "ねつ",
+    "meaning": "fever — ねつが あります = I have a fever",
+    "examples": [
+      {
+        "jp": "きのうから ねつが あります。",
+        "kanji": "昨日から熱があります。",
+        "en": "I’ve had a fever since yesterday."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611231",
+    "word": "鼻水",
+    "kana": "はなみず",
+    "meaning": "runny nose — はなみずが でます = my nose is running",
+    "examples": [
+      {
+        "jp": "かぜで はなみずが でます。",
+        "kanji": "風邪で鼻水が出ます。",
+        "en": "I have a cold and my nose is running."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611232",
+    "word": "音",
+    "kana": "おと",
+    "meaning": "sound / noise — sounds of things · voices are こえ",
+    "examples": [
+      {
+        "jp": "あめの おとが すきです。",
+        "kanji": "雨の音が好きです。",
+        "en": "I like the sound of rain."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611233",
+    "word": "乗り場",
+    "kana": "のりば",
+    "meaning": "boarding area / stand — タクシーのりば = taxi rank · バスのりば = bus boarding area",
+    "examples": [
+      {
+        "jp": "タクシーのりばは どこですか。",
+        "kanji": "タクシー乗り場はどこですか。",
+        "en": "Where’s the taxi rank?"
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611234",
+    "word": "交差点",
+    "kana": "こうさてん",
+    "meaning": "intersection / crossing",
+    "examples": [
+      {
+        "jp": "つぎの こうさてんを みぎに まがって ください。",
+        "kanji": "次の交差点を右に曲がってください。",
+        "en": "Turn right at the next intersection."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611235",
+    "word": "",
+    "kana": "タクシー",
+    "meaning": "taxi",
+    "examples": [
+      {
+        "jp": "えきまで タクシーで いきました。",
+        "kanji": "駅までタクシーで行きました。",
+        "en": "I took a taxi to the station."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611236",
+    "word": "",
+    "kana": "キロ",
+    "meaning": "kilo (kilogram / kilometre) — used for both kg and km",
+    "examples": [
+      {
+        "jp": "えきまで にキロです。",
+        "kanji": "駅まで二キロです。",
+        "en": "It’s two kilometres to the station."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611237",
+    "word": "〜個",
+    "kana": "〜こ",
+    "meaning": "counter for small things — いっこ, にこ, さんこ, よんこ, ごこ… · apples, eggs, sweets · same idea as ひとつ, ふたつ",
+    "examples": [
+      {
+        "jp": "りんごを さんこ ください。",
+        "kanji": "りんごを三個ください。",
+        "en": "Three apples, please."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611238",
+    "word": "売る",
+    "kana": "うる",
+    "masu": "売ります",
+    "masuKana": "うります",
+    "group": "u-verb",
+    "groupNote": "opposite: かう (buy) · うりば = sales floor",
+    "meaning": "to sell",
+    "examples": [
+      {
+        "jp": "この みせで パンを うって います。",
+        "kanji": "この店でパンを売っています。",
+        "en": "This shop sells bread."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611239",
+    "word": "引く",
+    "kana": "ひく",
+    "masu": "引きます",
+    "masuKana": "ひきます",
+    "group": "u-verb",
+    "groupNote": "on doors: 引 = pull, 押 = push · かぜを ひく = catch a cold",
+    "meaning": "to pull",
+    "examples": [
+      {
+        "jp": "ドアを ひいて ください。",
+        "kanji": "ドアを引いてください。",
+        "en": "Please pull the door."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611240",
+    "word": "渡る",
+    "kana": "わたる",
+    "masu": "渡ります",
+    "masuKana": "わたります",
+    "group": "u-verb",
+    "groupNote": "place を わたる",
+    "meaning": "to cross (a road, bridge)",
+    "examples": [
+      {
+        "jp": "この みちを わたって、みぎに まがって ください。",
+        "kanji": "この道を渡って、右に曲がってください。",
+        "en": "Cross this road and turn right."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611241",
+    "word": "磨く",
+    "kana": "みがく",
+    "masu": "磨きます",
+    "masuKana": "みがきます",
+    "group": "u-verb",
+    "groupNote": "はを みがく = brush your teeth",
+    "meaning": "to brush (teeth) / polish",
+    "examples": [
+      {
+        "jp": "まいあさ はを みがきます。",
+        "kanji": "毎朝歯を磨きます。",
+        "en": "I brush my teeth every morning."
+      }
+    ],
+    "deck": "Vocab"
+  },
+  {
+    "id": "anki-1797021611242",
+    "word": "並ぶ",
+    "kana": "ならぶ",
+    "masu": "並びます",
+    "masuKana": "ならびます",
+    "group": "u-verb",
+    "groupNote": "very common in Japan · place に ならぶ",
+    "meaning": "to line up / queue",
+    "examples": [
+      {
+        "jp": "ラーメンやの まえに ならびました。",
+        "kanji": "ラーメン屋の前に並びました。",
+        "en": "I queued outside the ramen shop."
+      }
+    ],
+    "deck": "Vocab"
   }
 ]
